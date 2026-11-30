@@ -37,7 +37,7 @@ local imperial_bower = {
 					nil,
 					nil,
 					nil,
-					{ message = "Enhanced!", colour = G.C.FILTER }
+					{ message = localize('k_aij_enhanced_ex'), colour = G.C.FILTER }
 				)
 			end
 		end

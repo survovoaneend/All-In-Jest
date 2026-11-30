@@ -26,7 +26,7 @@ local paracosm = {
 			end
 		end
 		card.ability.extra.hand = most_played_hand or "None"
-		return { vars = { card.ability.extra.levels, card.ability.extra.hand } }
+		return { vars = { card.ability.extra.levels,  All_in_Jest.localize_display( card.ability.extra.hand  , 'poker_hands') } }
 	end,
 
 	calculate = function(self, card, context)

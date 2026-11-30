@@ -44,7 +44,7 @@ local family_tree = {
 		else
 			return {
 				vars = {
-					"None",
+					localize('k_none'),
 					colours = { G.C.UI.TEXT_INACTIVE },
 				},
 			}

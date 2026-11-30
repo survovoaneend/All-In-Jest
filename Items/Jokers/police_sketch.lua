@@ -46,7 +46,7 @@ local police_sketch = {
 
 			if triggered then
 				return {
-					message = "Canvas!",
+					message = localize('k_aij_canvas_ex'),
 					card = card,
 				}
 			end

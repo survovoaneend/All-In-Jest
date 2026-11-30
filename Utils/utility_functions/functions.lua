@@ -666,7 +666,7 @@ function All_in_Jest.reroll_joker(card, key, append, temp_key, extra)
 	end
 
 	if #replacement_pool == 0 and not key then
-		card_eval_status_text(card, "extra", nil, nil, nil, { message = "No replacement found!", colour = G.C.RED })
+		card_eval_status_text(card, "extra", nil, nil, nil, { message = localize("k_aij_no_replacement_ex"), colour = G.C.RED })
 		return false
 	end
 
