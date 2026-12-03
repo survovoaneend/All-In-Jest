@@ -781,8 +781,8 @@ return {
 			bl_aij_the_ash = {
 				name = "尘埃",
 				text = {
-					"完整牌组中每有一张牌点数小于#1#",
-					"得分要求+0.2X基础分值",
+					"{C:attention}完整牌组{}不足{C:attention}#1#{}张时",
+					"每少{C:attention}1{}张，基础分{C:attention}+0.25X",
 				},
 			},
 			bl_aij_the_clay = {
@@ -801,8 +801,8 @@ return {
 			bl_aij_the_evergreen = {
 				name = "常青",
 				text = {
-					"完整牌组每超过#1#一张",
-					"基础得分要求+0.2X",
+					"{C:attention}完整牌组{}超过{C:attention}#1#{}张后",
+					"每多出{C:attention}1{}张，基础分{C:attention}+0.25X",
 				},
 			},
 			bl_aij_the_enigma = {
@@ -1473,14 +1473,14 @@ return {
 				},
 			},
 			bl_aij_the_ash_GL = {
-				name = "灰",
+				name = "尘埃",
 				text = {
-					"完整牌组中每少于{C:attention}#1#{}张牌",
-					"基础分{C:attention}+0.25X",
+					"{C:attention}完整牌组{}不足{C:attention}#1#{}张时",
+					"每少{C:attention}1{}张，基础分{C:attention}+0.25X",
 				},
 			},
 			bl_aij_the_aspen_GL = {
-				name = "白杨",
+				name = "山杨",
 				text = {
 					"本底注每击败{C:attention}1{}个盲注",
 					"基础分{C:attention}+2X",
@@ -1489,8 +1489,8 @@ return {
 			bl_aij_the_evergreen_GL = {
 				name = "常青",
 				text = {
-					"完整牌组中每多于{C:attention}#1#{}张牌",
-					"基础分{C:attention}+0.25X",
+					"{C:attention}完整牌组{}超过{C:attention}#1#{}张后",
+					"每多出{C:attention}1{}张，基础分{C:attention}+0.25X",
 				},
 			},
 			bl_aij_the_clay_GL = {
@@ -6776,9 +6776,8 @@ return {
 			j_aij_crab_in_a_bucket = {
 				name = "桶中蟹",
 				text = {
-					"{C:attention}完整牌组{}中每有{C:attention}1{}张",
-					"大于{C:attention}#2#{}的牌，获得",
-					"{C:chips}+#1#{}筹码",
+					"{C:attention}完整牌组{}超过{C:attention}#2#{}张后",
+					"每多出{C:attention}1{}张，获得{C:chips}+#1#{}筹码",
 					"{C:inactive}（当前{C:chips}+#3#{C:inactive}筹码）{}",
 				},
 			},
@@ -7043,9 +7042,8 @@ return {
 			j_aij_sam_mcgee = {
 				name = "山姆·麦吉",
 				text = {
-					"{C:attention}打出的牌{}中每有{C:attention}1{}张",
-					"超过{C:attention}#1#{}的牌，给予",
-					"{X:mult,C:white}X#2#{}倍率",
+					"{C:attention}打出的牌{}超过{C:attention}#1#{}张后",
+					"每多出{C:attention}1{}张，给予{X:mult,C:white}X#2#{}倍率",
 				},
 			},
 			j_aij_kingmaker = {
@@ -11201,8 +11199,8 @@ return {
 			c_aij_cubic_stone = {
 				name = "立方石",
 				text = {
-					"Enhances {C:attention}#1#{} selected",
-					"card into a",
+					"将{C:attention}#1#{}张选中的",
+					"牌变为",
 					"{C:attention}#2#{}",
 				},
 			},
@@ -11653,10 +11651,10 @@ return {
 				},
 			},
 			m_aij_dyscalcular_numbered_rank = {
-				name = "数字点",
+				name = "数字点牌",
 				text = {
 					"{C:attention}2{}、{C:attention}3{}、{C:attention}4{}、{C:attention}5{}、{C:attention}6{}、",
-					"{C:attention}7{}、{C:attention}8{}、{C:attention}9{}、{C:attention}10",
+					"{C:attention}7{}、{C:attention}8{}、{C:attention}9{}和{C:attention}10{}",
 				},
 			},
 			palindrome = {
