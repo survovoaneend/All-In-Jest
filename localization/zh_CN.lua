@@ -93,7 +93,7 @@ return {
 			b_aij_astral_cards = "星界牌",
 			k_aij_inherent = "固有",
 			aij_gladiator_blinds = "角斗士盲注",
-			aij_pc_stickers = "扑克牌贴纸",
+			aij_pc_stickers = "游戏牌贴纸",
 			aij_astral_grades_collection_label = "星界等级",
 			aij_button_content = "内容",
 			aij_button_moons = "卫星",
@@ -148,7 +148,7 @@ return {
 				"小丑被摧毁",
 				"使用弃牌次数",
 				"在商店重掷",
-				"扑克牌加入牌组",
+				"游戏牌加入牌组",
 				"获得利息",
 				"幸运牌触发",
 				"钢铁牌触发",
@@ -515,7 +515,7 @@ return {
 			b_aij_melded = {
 				name = "熔合牌组",
 				text = {
-					"每张扑克牌可拥有",
+					"每张游戏牌可拥有",
 					"{C:attention}2{}种增强",
 				},
 				unlock = {
@@ -689,7 +689,7 @@ return {
 			sleeve_aij_melded = {
 				name = "熔合牌袖",
 				text = {
-					"每张扑克牌可拥有",
+					"每张游戏牌可拥有",
 					"{C:attention}2{}种增强",
 				},
 			},
@@ -1887,14 +1887,14 @@ return {
 			v_aij_wax_stamp = {
 				name = "蜡封印",
 				text = {
-					"{C:attention}标准包{}中的{C:attention}扑克牌{}带有",
+					"{C:attention}标准包{}中的{C:attention}游戏牌{}带有",
 					"{C:attention}蜡封{}的几率翻{C:attention}倍",
 				},
 			},
 			v_aij_seal_of_the_realm = {
 				name = "王权之印",
 				text = {
-					"{C:attention}扑克牌{}可能带有{C:attention}蜡封{}出现,",
+					"{C:attention}游戏牌{}可能带有{C:attention}蜡封{}出现,",
 					"且蜡封带有其{C:attention}自身{}的",
 					"{C:dark_edition}版本",
 				},
@@ -3758,8 +3758,8 @@ return {
 			j_aij_spiders_georg = {
 				name = "蜘蛛乔治",
 				text = {
-					"将{C:mult}倍率{}乘以{X:mult,C:white}X#2#{}再加上",
-					"本赛局每手牌计分的{C:attention}8{}的",
+					"将{C:mult}倍率{}乘以{X:mult,C:white}X#2#{}，再加上",
+					"本赛局每手牌计分{C:attention}8{}的",
 					"{C:attention}平均{}数量",
 					"{C:inactive}（当前{X:mult,C:white}X#1#{}{C:inactive}倍率）",
 				},
@@ -7141,7 +7141,7 @@ return {
 			j_aij_beelzebub = {
 				name = "别西卜",
 				text = {
-					"任何{C:attention}扑克牌{}被加入",
+					"任何{C:attention}游戏牌{}被加入",
 					"{C:attention}牌组{}时，本小丑获得",
 					"{C:mult}+#1#{}倍率",
 					"{C:inactive}（当前{C:mult}+#2#{C:inactive}倍率）",
@@ -8219,7 +8219,7 @@ return {
 					"花费{C:money}$#2#{}，有{C:attention}#1#%",
 					"几率创建一个",
 					"{C:attention}完全随机{}的小丑、",
-					"消耗牌、扑克牌或标签",
+					"消耗牌、游戏牌或标签",
 				},
 			},
 			j_aij_ftus = {
@@ -10426,10 +10426,10 @@ return {
 				text = {
 					{
 						"创建一张自选{C:attention}点数{},",
-						"{C:attention}花色{}和{C:attention}增强{}的扑克牌",
+						"{C:attention}花色{}和{C:attention}增强{}的游戏牌",
 					},
 					{
-						"创建{C:attention}4{}张{C:attention}随机{}扑克牌",
+						"创建{C:attention}4{}张{C:attention}随机{}游戏牌",
 						"并加入牌组",
 					},
 				},
