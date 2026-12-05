@@ -119,7 +119,7 @@ local error_404 = {
 			}
 		end
 
-		return { vars = { "None" } }
+		return { vars = { localize('k_none') } }
 	end,
 
 	calculate = function(self, card, context)

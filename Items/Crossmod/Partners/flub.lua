@@ -12,9 +12,9 @@ local flub = {
 	link_config = { j_aij_mistake = 1 },
 	loc_vars = function(self, info_queue, card)
 		local link_level = self:get_link_level()
-		local benefits = "half price"
+		local benefits = localize('k_aij_half_price')
 		if link_level == 1 then
-			benefits = "free"
+			benefits = localize('k_aij_free')
 		end
 		return {
 			vars = {

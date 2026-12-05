@@ -40,7 +40,7 @@ local propaganda = {
 		end
 		return {
 			vars = {
-				target_suit,
+				 All_in_Jest.localize_display( target_suit , 'suits_plural') ,
 				card.ability.extra.mult,
 			},
 		}
