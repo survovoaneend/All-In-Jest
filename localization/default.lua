@@ -5597,7 +5597,8 @@ return {
 				text = {
 					"Create a random {C:uncommon}Uncommon{}",
 					"Joker every {C:attention}#1#{} Jokers sold",
-					"{C:inactive}({C:attention}#2#{}{C:inactive}/#1#)",
+					"{C:inactive}(Must have room){}",
+					"{C:inactive}({C:attention}#2#{}{C:inactive}/#1#){}",
 				},
 			},
 			j_aij_pure_baseball_card = {
