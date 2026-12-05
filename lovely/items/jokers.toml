@@ -15,30 +15,14 @@ pattern = '''
 card.lucky_trigger = nil
 '''
 payload = '''
-local bullet_kings = SMODS.find_card('j_aij_bullet_king')
-if next(bullet_kings) and context.cardarea == G.play and card:get_id() == 13 then
-    context.cardarea = G.hand
-    card.bullet_king = bullet_kings[1]
-    SMODS.score_card(card, context)
-    context.cardarea = G.play
-end
--- For Bouffon
-if next(SMODS.find_card("j_aij_bouffon")) and context.cardarea == G.deck then
-    for k, v in pairs(SMODS.find_card("j_aij_bouffon")) do
-        for i = 1, v.ability.extra.cards do
-            local bouf_card = G.deck.cards[#G.deck.cards-(v.ability.extra.cards-i)]
-            if bouf_card and bouf_card == card then
-                context.cardarea = G.hand
-                SMODS.score_card(card, context)
-                context.cardarea = G.deck
-            end
-        end
+do
+    local bullet_kings = SMODS.find_card('j_aij_bullet_king')
+    if next(bullet_kings) and context.cardarea == G.play and card:get_id() == 13 then
+        context.cardarea = G.hand
+        card.bullet_king = bullet_kings[1]
+        SMODS.score_card(card, context)
+        context.cardarea = G.play
     end
-end
-if card.seal and card.seal == 'aij_eye' and context.cardarea == G.deck then
-    context.cardarea = G.hand
-    SMODS.score_card(card, context)
-    context.cardarea = G.deck
 end
 if next(SMODS.find_card("j_aij_ninja")) and context.cardarea == G.play and not context.j_aij_ninja_triggered and #context.scoring_hand > 1 then
     for k, v in pairs(SMODS.find_card("j_aij_ninja")) do

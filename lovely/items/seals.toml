@@ -3,7 +3,8 @@ version = "1.0.0"
 dump_lua = true
 priority = 214748364
 
-# Eye Seal, For end of round scoring
+# Eye Seal (1/2)
+# Trigger eye sealed cards during scoring
 # SMODS.score_card()
 [[patches]]
 [patches.pattern]
@@ -11,24 +12,40 @@ target = '=[SMODS _ "src/utils.lua"]'
 match_indent = true
 position = "after"
 pattern = '''
-card.repetition_trigger = nil
+card.lucky_trigger = nil
 '''
 payload = '''
-if next(SMODS.find_card("j_aij_bouffon")) and context.cardarea == G.deck then
-    for k, v in pairs(SMODS.find_card("j_aij_bouffon")) do
-        for _i = 1, v.ability.extra.cards do
-            local bouf_card = G.deck.cards[#G.deck.cards-(v.ability.extra.cards-_i)]
-            if bouf_card and bouf_card == card then
-                context.cardarea = G.hand
-                aij_calculate_end_of_round_effects(context, i, card)
-                context.cardarea = G.deck
-            end
-        end
+if context.cardarea == G.deck then
+    local effects = {}
+    SMODS.calculate_context({all_in_jest = {trigger_in_deck = true, other_card = card}}, effects)
+    local flags = SMODS.trigger_effects(effects, card)
+    if flags and flags.aij_trigger_in_deck then 
+        context.cardarea = G.hand
+        SMODS.score_card(card, context)
+        context.cardarea = G.deck
     end
 end
-if card.seal and card.seal == 'aij_eye' and context.cardarea == G.deck then
-    context.cardarea = G.hand
-    aij_calculate_end_of_round_effects(context, i, card)
-    context.cardarea = G.deck
+'''
+
+# Eye Seal (2/2)
+# Trigger eye sealed cards at end of round
+# SMODS.calculate_end_of_round_effects()
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/utils.lua"]'
+position = "after"
+pattern = 'function SMODS\.calculate_end_of_round_effects\(context\)(?:\n|.)*?(?<indent>[\t ]*)card\.repetition_trigger = nil'
+line_prepend = "$indent"
+payload = '''
+
+if context.cardarea == G.deck then
+    local effects = {}
+    SMODS.calculate_context({all_in_jest = {trigger_in_deck = true, other_card = card}}, effects)
+    local flags = SMODS.trigger_effects(effects, card)
+    if flags and flags.aij_trigger_in_deck then 
+        context.cardarea = G.hand
+        aij_calculate_end_of_round_effects(context, i, card)
+        context.cardarea = G.deck
+    end
 end
 '''

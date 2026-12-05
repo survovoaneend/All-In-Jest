@@ -16,6 +16,10 @@ local eye = {
 		-- Its normally 10 for seals
 		return 3
 	end,
-	calculate = function(self, card, context) end,
+	calculate = function(self, card, context)
+		if context.all_in_jest and context.all_in_jest.trigger_in_deck and context.all_in_jest.other_card == card then
+			return { aij_trigger_in_deck = true }
+		end
+	end,
 }
 return { name = { "Seals" }, items = { eye } }
