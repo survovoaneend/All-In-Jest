@@ -11,13 +11,22 @@ SMODS.ConsumableType({
 
 local aij_SMODS_card_collection_UIBox = SMODS.card_collection_UIBox
 SMODS.card_collection_UIBox = function(_pool, rows, args)
+	local indices_to_remove = {}
+
 	if _pool == G.P_CENTER_POOLS.Tarot then
 		for _, v in ipairs(G.P_CENTER_POOLS.aij_hex_tarot) do
 			if v.discovered then
 				table.insert(_pool, v)
+				table.insert(indices_to_remove, #_pool)
 			end
 		end
 	end
 
-	return aij_SMODS_card_collection_UIBox(_pool, rows, args)
+	local ret = aij_SMODS_card_collection_UIBox(_pool, rows, args)
+
+	for i = #indices_to_remove, 1, -1 do
+		table.remove(_pool, indices_to_remove[i])
+	end
+
+	return ret
 end
