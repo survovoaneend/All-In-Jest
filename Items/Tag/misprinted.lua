@@ -109,8 +109,10 @@ local misprinted = {
 
 			create_shop_card_ui(card, "Joker", context.area)
 			card.states.visible = false
+			card.temp_edition = true
 			tag:yep("+", G.C.GREEN, function()
 				card:set_edition({ aij_misprint = true })
+				card.temp_edition = nil
 				card:start_materialize()
 				card.ability.couponed = true
 				card:set_cost()
