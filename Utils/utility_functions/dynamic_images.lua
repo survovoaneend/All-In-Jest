@@ -78,7 +78,7 @@ function aij_recolour_atlas(old_colour, new_colour, base_atlas, front, args)
 
 		-- idk why SMODs does this but it does
 		if atlas_type == "STATE_ATLAS" then
-			atlas_type = "ANIMATION_ATLAS
+			atlas_type = "ANIMATION_ATLAS"
 		end
 
 		G[atlas_type][new_atlas_name] = {}
