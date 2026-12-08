@@ -54,6 +54,14 @@ local cheese_squigglies = {
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.RED,
+					func = function()
+						G.E_MANAGER:add_event(Event({
+							func = function()
+								save_run()
+								return true
+							end,
+						}))
+					end,
 				}
 			end
 		end
