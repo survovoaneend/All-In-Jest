@@ -29,7 +29,7 @@ local tilty_joker = {
 	end,
 
 	calculate = function(self, card, context)
-		if context.before and G.play then
+		if context.before and G.play and G.playing_cards then
 			for _, temp_card in ipairs(G.play.cards) do
 				jest_ability_calculate(
 					temp_card,
@@ -47,7 +47,7 @@ local tilty_joker = {
 			return nil, true
 		end
 
-		if context.after and G.playing_cards then
+		if context.after and G.play and G.playing_cards then
 			for _, temp_card in ipairs(G.playing_cards) do
 				if temp_card.ability.all_in_jest and temp_card.ability.all_in_jest.tilty_joker_affected then
 					jest_ability_calculate(
