@@ -2880,7 +2880,7 @@ return {
 				name = "Sundae Doble",
 				text = {
 					{
-						"{C:chips}+#1#{} Fichas y Ganas {C:money}$#2#{}",
+						"{C:chips}+#1#{} Fichas y Ganas {C:money}$#3#{}",
 						"al final de la {C:attention}ronda",
 					},
 					{
@@ -2894,7 +2894,7 @@ return {
 				name = "Sundae Doble",
 				text = {
 					{
-						"{C:mult}+#1#{} Multi y Ganas {C:money}$#2#{}",
+						"{C:mult}+#2#{} Multi y Ganas {C:money}$#3#{}",
 						"al final de la {C:attention}ronda",
 					},
 					{
@@ -2920,7 +2920,7 @@ return {
 				name = "Sundae",
 				text = {
 					{
-						"{C:mult}+#1#{} Multi",
+						"{C:mult}+#2#{} Multi",
 					},
 					{
 						"Se consume {C:attention}parcialmente{}",
@@ -2932,7 +2932,7 @@ return {
 				name = "Sundae",
 				text = {
 					{
-						"Ganas {C:money}$#1#{} al final",
+						"Ganas {C:money}$#3#{} al final",
 						"de la {C:attention}ronda",
 					},
 					{
