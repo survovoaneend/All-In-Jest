@@ -6628,7 +6628,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per {C:green}reroll{} in the Shop,",
-					"{C:attention}eaten{} after {C:attention}#4#{} rerolls",
+					"{C:red}self-destructs{} after {C:attention}#4#{} rerolls",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}){}",
 				},
 			},
