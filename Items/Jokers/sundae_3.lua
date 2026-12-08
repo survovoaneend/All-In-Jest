@@ -42,7 +42,7 @@ local sundae = {
 				colour = G.C.FILTER,
 			})
 			if card.ability.extra.rounds <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.MONEY,

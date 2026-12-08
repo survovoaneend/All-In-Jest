@@ -50,7 +50,7 @@ local cheese_squigglies = {
 			})
 
 			if card.ability.extra.rolls >= card.ability.extra.limit then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.RED,

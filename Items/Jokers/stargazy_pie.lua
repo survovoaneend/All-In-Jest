@@ -52,7 +52,7 @@ local stargazy_pie = {
 					context.consumeable:use_consumeable(context.area)
 					if not context.blueprint then
 						if card.ability.extra.triggers - 1 <= 0 then
-							SMODS.destroy_cards(card, nil, nil, true)
+							SMODS.destroy_cards(card, { pinch_anim = true })
 							return {
 								message = localize("k_eaten_ex"),
 							}

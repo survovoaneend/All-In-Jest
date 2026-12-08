@@ -72,7 +72,7 @@ local tortilla_chips = {
 		if context.final_scoring_step and context.cardarea == G.jokers and not context.blueprint then
 			if hand_chips > mult then
 				if ((1 + card.ability.extra.xmult) - card.ability.extra.xmult_minus_mod) <= 1 then
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 					return {
 						message = localize("k_eaten_ex"),
 					}

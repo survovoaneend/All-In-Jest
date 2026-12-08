@@ -36,7 +36,7 @@ local mandrake = {
 			and not context.blueprint
 		then
 			if G.hand and G.hand.cards then
-				SMODS.destroy_cards(G.hand.cards, nil, true)
+				SMODS.destroy_cards(G.hand.cards, { immediate = true })
 			end
 		end
 		if context.end_of_round and context.game_over == false and context.main_eval and not context.blueprint then

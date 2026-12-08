@@ -31,7 +31,7 @@ local introverted = {
 					return true
 				end,
 			}))
-			SMODS.destroy_cards(card, nil, nil, true)
+			SMODS.destroy_cards(card, { pinch_anim = true })
 			return {
 				message = localize("k_aij_destroyed_ex"),
 				message_colour = G.C.RED,

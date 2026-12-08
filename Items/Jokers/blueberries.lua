@@ -72,7 +72,7 @@ local blueberries = {
 		if context.aij_retriggered_card and context.times > 0 and not context.blueprint then
 			for i = 1, context.times do
 				if ((1 + card.ability.extra.xmult) - card.ability.extra.xmult_minus_mod) <= 1 then
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 					return {
 						message = localize("k_eaten_ex"),
 					}

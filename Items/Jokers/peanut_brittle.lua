@@ -73,7 +73,7 @@ local peanut_brittle = {
 			for k, v in pairs(context.glass_shattered or context.removed) do
 				if SMODS.has_enhancement(v, "m_glass") and v.glass_trigger then
 					if ((1 + card.ability.extra.xmult) - card.ability.extra.xmult_minus_mod) < 1 then
-						SMODS.destroy_cards(card, nil, nil, true)
+						SMODS.destroy_cards(card, { pinch_anim = true })
 						return {
 							message = localize("k_eaten_ex"),
 						}

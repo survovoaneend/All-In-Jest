@@ -35,7 +35,7 @@ local chips_n_dip = {
 	calculate = function(self, card, context)
 		if context.end_of_round and not context.blueprint and context.main_eval then
 			if (card.ability.extra.xchips - card.ability.extra.xchips_mod) <= 1 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.BLUE,

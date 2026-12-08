@@ -48,7 +48,7 @@ local the_mycologists = {
 						if cards[2].edition ~= nil then
 							cards[1]:set_edition(cards[2].edition, true, true)
 						end
-						SMODS.destroy_cards(cards[2], nil, true)
+						SMODS.destroy_cards(cards[2], { immediate = true })
 						return true
 					end,
 				}))
