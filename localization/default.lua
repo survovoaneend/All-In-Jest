@@ -7315,7 +7315,7 @@ return {
 				text = {
 					"{C:attention}Unenhanced{} cards have",
 					"a {C:green}#1# in #2#{} chance to",
-					"{C:attention}retrigger{} when {C:attention}scored{}"
+					"{C:attention}retrigger{} when {C:attention}scored{}",
 				},
 			},
 			j_aij_bon_vivant = {
