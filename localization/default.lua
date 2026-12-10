@@ -7313,8 +7313,9 @@ return {
 			j_aij_quantum_foam = {
 				name = "Quantum Foam",
 				text = {
-					"{C:attention}Unenhanced{} cards have a",
-					"{C:green}#1# in #2#{} chance to {C:attention}retrigger",
+					"{C:attention}Unenhanced{} cards have",
+					"a {C:green}#1# in #2#{} chance to",
+					"{C:attention}retrigger{} when {C:attention}scored{}"
 				},
 			},
 			j_aij_bon_vivant = {
