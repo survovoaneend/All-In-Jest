@@ -2054,6 +2054,23 @@ return {
 					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult)",
 				},
 			},
+			m_aij_soda = {
+				name = "Soda Card",
+				text = {
+					"Creates a tag",
+					"when {C:attention}discarded{}",
+					"{S:1.1,C:red,E:2}self destructs{}",
+					"{C:inactive,E:1}(Placeholder Art){}",
+				},
+			},
+			m_aij_soda_no_disclaimer = {
+				name = "Soda Card",
+				text = {
+					"Creates a tag",
+					"when {C:attention}discarded{}",
+					"{S:1.1,C:red,E:2}self destructs{}",
+				},
+			},
 			m_aij_lunar = {
 				name = "Lunar Card",
 				text = {

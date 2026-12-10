@@ -2,7 +2,7 @@ local seigaiha = {
 	object_type = "Enhancement",
 	key = "seigaiha",
 	atlas = "enhancements_atlas",
-	order = 14,
+	order = 15,
 	pos = { x = 8, y = 4 },
 	-- no_collection = true,
 	config = {

@@ -2,7 +2,7 @@ local cloud = {
 	object_type = "Enhancement",
 	key = "cloud",
 	atlas = "enhancements_atlas",
-	order = 15,
+	order = 16,
 	pos = { x = 9, y = 5 },
 	-- no_collection = true,
 	config = {

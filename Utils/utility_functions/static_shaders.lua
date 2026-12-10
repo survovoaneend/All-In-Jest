@@ -29,6 +29,8 @@ All_in_Jest.load_shaders = function()
 		love.graphics.newShader(load_file_content("assets/shaders/spritesheet_shaders/agate_spritesheet.fs"))
 	G.SHADERS["aij_lunar_spritesheet"] =
 		love.graphics.newShader(load_file_content("assets/shaders/spritesheet_shaders/lunar_spritesheet.fs"))
+	G.SHADERS["aij_soda_spritesheet"] =
+		love.graphics.newShader(load_file_content("assets/shaders/spritesheet_shaders/soda_spritesheet.fs"))
 	G.SHADERS["aij_burnt_spritesheet"] =
 		love.graphics.newShader(load_file_content("assets/shaders/spritesheet_shaders/burnt_spritesheet.fs"))
 	G.SHADERS["aij_fusion_spritesheet"] =
