@@ -57,7 +57,7 @@ function SMODS.poll_rarity(_pool_key, _rand_key)
 	local rarity_counts = {}
 	local max_count = 0
 
-	if G.jokers and #G.jokers.cards >= 1 and G.GAME then
+	if G.jokers and #G.jokers.cards >= 1 then
 		if next(SMODS.find_card("j_aij_bobblehead")) then
 			for k, v in pairs(G.jokers.cards) do
 				if v.config.center.rarity and v.config.center.key ~= "j_aij_bobblehead" then
@@ -81,7 +81,7 @@ function SMODS.poll_rarity(_pool_key, _rand_key)
 
 	local ret = aij_smods_poll_rarity_ref(_pool_key, _rand_key)
 
-	if G.jokers and #G.jokers.cards >= 1 and G.GAME then
+	if G.jokers and #G.jokers.cards >= 1 then
 		if next(SMODS.find_card("j_aij_bobblehead")) then
 			for rarity, count in pairs(rarity_counts) do
 				local mod_key = rarity:lower()

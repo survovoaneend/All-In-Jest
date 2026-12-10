@@ -27,7 +27,16 @@ local bouffon = {
 		}
 	end,
 
-	calculate = function(self, card, context) end,
+	calculate = function(self, card, context)
+		if context.all_in_jest and context.all_in_jest.trigger_in_deck then
+			for i = #G.deck.cards, #G.deck.cards - card.ability.extra.cards + 1, -1 do
+				local card_to_check = G.deck.cards[i]
+				if card_to_check and card_to_check == context.all_in_jest.other_card then
+					return { aij_trigger_in_deck = true, juice_card = card }
+				end
+			end
+		end
+	end,
 }
 
 return { name = { "Jokers" }, items = { bouffon } }

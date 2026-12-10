@@ -932,44 +932,53 @@ end
 All_in_Jest.change_card = function(suit, rank, cards)
 	-- Using same code as suit tarots, stolen from old read em and weep
 	for i = 1, #cards do
+		local other_card = cards[i]
 		local percent = 1.15 - (i - 0.999) / (#cards - 0.998) * 0.3
 		G.E_MANAGER:add_event(Event({
 			trigger = "after",
 			delay = 0.15,
 			func = function()
-				cards[i]:flip()
-				play_sound("card1", percent)
-				cards[i]:juice_up(0.3, 0.3)
+				if other_card then
+					other_card:flip()
+					play_sound("card1", percent)
+					other_card:juice_up(0.3, 0.3)
+				end
 				return true
 			end,
 		}))
 	end
 	delay(0.2)
 	for i = 1, #cards do
+		local other_card = cards[i]
 		G.E_MANAGER:add_event(Event({
 			trigger = "after",
 			delay = 0.2,
 			func = function()
-				if cards[i].ability then -- This stuff is here bc its used in read em and weep and i dont think it matters much for other things that use it
-					cards[i].ability.played_this_ante = false
-				end
-				SMODS.change_base(cards[i], suit, rank)
-				if cards[i].ability then
-					cards[i].ability.played_this_ante = true
+				if other_card then
+					if other_card.ability then -- This stuff is here bc its used in read em and weep and i dont think it matters much for other things that use it
+						other_card.ability.played_this_ante = false
+					end
+					SMODS.change_base(other_card, suit, rank)
+					if other_card.ability then
+						other_card.ability.played_this_ante = true
+					end
 				end
 				return true
 			end,
 		}))
 	end
 	for i = 1, #cards do
+		local other_card = cards[i]
 		local percent = 0.85 + (i - 0.999) / (#cards - 0.998) * 0.3
 		G.E_MANAGER:add_event(Event({
 			trigger = "after",
 			delay = 0.15,
 			func = function()
-				cards[i]:flip()
-				play_sound("tarot2", percent, 0.6)
-				cards[i]:juice_up(0.3, 0.3)
+				if other_card then
+					other_card:flip()
+					play_sound("tarot2", percent, 0.6)
+					other_card:juice_up(0.3, 0.3)
+				end
 				return true
 			end,
 		}))
@@ -1619,7 +1628,11 @@ local get_next_reroll_tag_key = function(args, current_tag)
 					end
 				end
 
-				if G.P_TAGS[upgraded_tag_key].in_pool and type(G.P_TAGS[upgraded_tag_key].in_pool) == "function" then
+				if
+					G.P_TAGS[upgraded_tag_key]
+					and G.P_TAGS[upgraded_tag_key].in_pool
+					and type(G.P_TAGS[upgraded_tag_key].in_pool) == "function"
+				then
 					if not G.P_TAGS[upgraded_tag_key]:in_pool() then
 						upgraded_tag_key = nil
 					end
@@ -1655,6 +1668,7 @@ function aij_reroll_tags(blind, args)
 		then
 			G.GAME.round_resets.blind_tags[k] = get_next_reroll_tag_key(args, G.GAME.round_resets.blind_tags[k])
 			if G.GAME.all_in_jest.blind_tags.has_multiple and G.GAME.all_in_jest.blind_tags.amt > 1 then
+				G.GAME.all_in_jest.blind_tags[k] = G.GAME.all_in_jest.blind_tags[k] or {}
 				for i = 1, G.GAME.all_in_jest.blind_tags.amt do
 					if i == 1 then -- Leftmost tag matches vanilla skip tag
 						G.GAME.all_in_jest.blind_tags[k][i] = G.GAME.round_resets.blind_tags[k]
@@ -1740,4 +1754,21 @@ function aij_change_shop_size_advanced(mod, remove_tag, type, rarity, key)
 			end
 		end
 	end
+end
+
+function All_in_Jest.has_blind_drawn()
+	return (next(SMODS.find_card("j_aij_blind_drawn")) ~= nil)
+		or (G.GAME.aij_poly_chips and G.GAME.aij_poly_chips["aij_blindness"] > 0)
+end
+
+function All_in_Jest.is_real_playing_card(card)
+	if not card or not G.playing_cards then
+		return false
+	end
+	for _, v in ipairs(G.playing_cards) do
+		if v == card then
+			return true
+		end
+	end
+	return false
 end

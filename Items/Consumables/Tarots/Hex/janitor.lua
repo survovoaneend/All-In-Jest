@@ -23,7 +23,7 @@ local janitor = {
 		end
 	end,
 	use = function(self, card)
-		SMODS.destroy_cards(G.hand.cards, nil, true)
+		SMODS.destroy_cards(G.hand.cards, { immediate = true })
 	end,
 }
 return { name = { "Tarots" }, items = { janitor } }

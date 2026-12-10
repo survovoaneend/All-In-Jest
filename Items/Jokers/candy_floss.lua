@@ -35,7 +35,7 @@ local candy_floss = {
 	calculate = function(self, card, context)
 		if context.end_of_round and not context.blueprint and context.main_eval then
 			if (card.ability.extra.percent - card.ability.extra.percent_mod) <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = { 0.8, 0.45, 0.85, 1 },

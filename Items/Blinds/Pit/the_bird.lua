@@ -2,7 +2,6 @@ local the_bird = {
 	object_type = "Blind",
 	key = "the_bird",
 	boss = {
-		min = 4,
 		all_in_jest = {
 			pit = true,
 		},
@@ -27,18 +26,19 @@ local the_bird = {
 
 		if context.before and G.jokers.cards and not temp then
 			blind.triggered = false
-			if #G.jokers.cards > 1 then
+			local joker_count = #G.jokers.cards
+			if joker_count > 1 then
 				blind.triggered = true
 				local joker = pseudorandom_element(G.jokers.cards, "tbjk")
 				local old_index = 0
-				for i = 1, #G.jokers.cards do
+				for i = 1, joker_count do
 					if joker == G.jokers.cards[i] then
 						old_index = i
 					end
 				end
-				local new_index = pseudorandom("bl_aij_the_bird", 1, #G.jokers.cards)
-				while joker == G.jokers.cards[new_index] do
-					new_index = pseudorandom("bl_aij_the_bird", 1, #G.jokers.cards)
+				local new_index = pseudorandom("bl_aij_the_bird", 1, joker_count - 1)
+				if new_index >= old_index then
+					new_index = new_index + 1
 				end
 				G.E_MANAGER:add_event(Event({
 					type = "after",
@@ -46,7 +46,7 @@ local the_bird = {
 					func = function()
 						blind:wiggle()
 						table.remove(G.jokers.cards, old_index)
-						table.insert(G.jokers.cards, new_index, joker)
+						table.insert(G.jokers.cards, math.min(new_index, joker_count), joker)
 						play_sound("cardSlide1", 0.85)
 						return true
 					end,

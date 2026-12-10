@@ -67,11 +67,15 @@ local function reset_the_auroch_blind()
 	local common_suit, common_rank = nil, nil
 	local temp_suit_val, temp_rank_val = 0, 0
 	local suit_table, rank_table = {}, {}
-	for _, v in pairs(G.deck.cards) do
-		suit_table[v.base.suit] = suit_table[v.base.suit] or 0
-		suit_table[v.base.suit] = suit_table[v.base.suit] + 1
-		rank_table[v.base.value] = rank_table[v.base.value] or 0
-		rank_table[v.base.value] = rank_table[v.base.value] + 1
+	for _, v in pairs(G.playing_cards) do
+		if not SMODS.has_no_suit(v) then
+			suit_table[v.base.suit] = suit_table[v.base.suit] or 0
+			suit_table[v.base.suit] = suit_table[v.base.suit] + 1
+		end
+		if not SMODS.has_no_rank(v) then
+			rank_table[v.base.value] = rank_table[v.base.value] or 0
+			rank_table[v.base.value] = rank_table[v.base.value] + 1
+		end
 	end
 	for k, v in pairs(suit_table) do -- TODO nondeterministic, breaks seeding
 		if v >= temp_suit_val then
@@ -85,7 +89,13 @@ local function reset_the_auroch_blind()
 			common_rank = k
 		end
 	end
-	G.GAME.current_round.aij_the_auroch = { suit = common_suit or "Spades", rank = common_rank or "Ace" }
+	common_suit = common_suit or "Spades"
+	common_rank = common_rank or "Ace"
+	G.GAME.current_round.aij_the_auroch = {
+		suit = common_suit,
+		rank = common_rank,
+		id = SMODS.Ranks[common_rank].id,
+	}
 end
 local function reset_jest_lavatch_card()
 	G.GAME.current_round.jest_lavatch_card = G.GAME.current_round.jest_lavatch_card or { suit = "Spades" }
@@ -175,7 +185,9 @@ function All_in_Jest.reset_game_globals(run_start)
 		G.GAME.all_in_jest.pit_blind_ante = pseudorandom_element(index, pseudoseed("pit_blinds"))
 
 		-- Reset Aureate Coin
-		G.P_BLINDS["bl_aij_aureate_coin"].boss.spent_money = 0
+		if G.P_BLINDS["bl_aij_aureate_coin"] then
+			G.P_BLINDS["bl_aij_aureate_coin"].boss.spent_money = 0
+		end
 	end
 end
 
@@ -277,6 +289,10 @@ function All_in_Jest.calculate(self, context)
 			end,
 		}))
 	end
+	if context.before then
+		G.GAME.aij_score_reduction = 1
+		G.GAME.aij_apply_score_reduction = false
+	end
 	if context.using_consumeable then
 		for i = 1, #G.GAME.tags do
 			local args = {}
@@ -353,6 +369,10 @@ function All_in_Jest.calculate(self, context)
 				}))
 			end
 		end
+	end
+	if context.pre_discard and not context.hook then
+		local text, disp_text = G.FUNCS.get_poker_hand_info(context.full_hand)
+		G.GAME.all_in_jest.discarded_poker_hands_ante[text] = true
 	end
 end
 

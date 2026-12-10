@@ -7,8 +7,8 @@ local the_bullion = {
 	in_pool = function(self)
 		if G.playing_cards then
 			local count = 0
-			for k, v in ipairs(G.playing_cards) do
-				if next(SMODS.get_enhancements(v)) then
+			for _, v in ipairs(G.playing_cards) do
+				if v.ability.set == "Enhanced" then
 					count = count + 1
 				end
 			end
@@ -27,8 +27,8 @@ local the_bullion = {
 
 	press_play = function(self)
 		local triggered = false
-		for i = 1, #G.play.cards do
-			if next(SMODS.get_enhancements(G.play.cards[i])) then
+		for _, c in ipairs(G.hand.highlighted) do
+			if c.ability.set == "Enhanced" then
 				triggered = true
 				break
 			end
@@ -38,11 +38,11 @@ local the_bullion = {
 				trigger = "after",
 				delay = 0.2,
 				func = function()
-					for i = 1, #G.play.cards do
-						if next(SMODS.get_enhancements(G.play.cards[i])) then
+					for _, c in ipairs(G.play.cards) do
+						if c.ability.set == "Enhanced" then
 							G.E_MANAGER:add_event(Event({
 								func = function()
-									G.play.cards[i]:juice_up()
+									c:juice_up()
 									return true
 								end,
 							}))

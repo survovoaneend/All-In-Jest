@@ -40,7 +40,7 @@ local turrn = {
 	calculate = function(self, card, context)
 		if context.end_of_round and context.game_over == false and context.main_eval and not context.blueprint then
 			if card.ability.extra.slots - card.ability.extra.slots_mod <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.FILTER,

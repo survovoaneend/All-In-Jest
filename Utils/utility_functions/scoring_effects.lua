@@ -18,6 +18,11 @@ if SMODS.scoring_parameter_keys then
 	table.insert(SMODS.Scoring_Parameters["chips"], "aij_set_chips")
 end
 
+-- Eye seal effect
+table.insert(SMODS.calculation_keys, "aij_trigger_in_deck")
+table.insert(SMODS.other_calculation_keys, "aij_trigger_in_deck")
+table.insert(SMODS.silent_calculation, "aij_trigger_in_deck")
+
 -- Simulated card effect
 table.insert(SMODS.calculation_keys, "aij_return_to_hand")
 table.insert(SMODS.other_calculation_keys, "aij_return_to_hand")
@@ -160,6 +165,9 @@ SMODS.calculate_individual_effect = function(effect, scored_card, key, amount, f
 		return true
 	end
 	if key == "aij_return_to_hand" then
+		return key
+	end
+	if key == "aij_trigger_in_deck" then
 		return key
 	end
 

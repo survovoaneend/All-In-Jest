@@ -48,7 +48,12 @@ local pretzel_sticks = {
 	end,
 
 	calculate = function(self, card, context)
-		if context.setting_ability and not context.unchanged and not context.blueprint then
+		if
+			context.setting_ability
+			and not context.unchanged
+			and not context.blueprint
+			and All_in_Jest.is_real_playing_card(context.other_card)
+		then
 			local enhancements = get_current_pool("Enhanced")
 			local can_proceed = false
 			for k, v in pairs(enhancements) do
@@ -66,7 +71,7 @@ local pretzel_sticks = {
 		end
 		if context.aij_held_effect_triggered and not context.blueprint then
 			if ((1 + card.ability.extra.xmult) - card.ability.extra.xmult_minus_mod) <= 1 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 				}

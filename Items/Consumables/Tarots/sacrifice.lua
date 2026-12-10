@@ -28,7 +28,7 @@ local sacrifice = {
 		end
 	end,
 	use = function(self, card)
-		SMODS.destroy_cards(G.hand.highlighted, nil, true)
+		SMODS.destroy_cards(G.hand.highlighted, { immediate = true })
 		G.E_MANAGER:add_event(Event({
 			func = function()
 				local front = pseudorandom_element(G.P_CARDS, pseudoseed("sacrifice"))

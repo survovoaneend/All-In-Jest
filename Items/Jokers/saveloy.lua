@@ -13,7 +13,7 @@ local saveloy = {
 	rarity = 1,
 	pos = { x = 16, y = 43 },
 	atlas = "joker_atlas",
-	cost = 4,
+	cost = 5,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = true,
@@ -33,7 +33,7 @@ local saveloy = {
 		if context.reroll_shop and not context.blueprint then
 			card.ability.extra.mult = card.ability.extra.mult - card.ability.extra.mult_loss
 			if card.ability.extra.mult <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.RED,

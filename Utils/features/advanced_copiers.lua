@@ -658,7 +658,8 @@ All_in_Jest.multi_copier = SMODS.Joker:extend({
 		local abilities_to_display = {}
 
 		if
-			card.ability[card.config.center.key]
+			not card.fake_card
+			and card.ability[card.config.center.key]
 			and card.ability[card.config.center.key].copied_joker_abilities
 			and #card.ability[card.config.center.key].copied_joker_abilities > 0
 		then
