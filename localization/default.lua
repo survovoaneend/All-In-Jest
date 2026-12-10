@@ -2021,6 +2021,31 @@ return {
 				},
 			},
 			-- Weird Enhancements
+			m_aij_feather = {
+				name = "Feather Card",
+				text = {
+					"{C:chips}+#1#{} extra chips",
+					"{X:chips,C:white}X#2#{} Chips if scored",
+					"with a {C:attention}#3#{}",
+					"{C:inactive,E:1}(Placeholder Art){}",
+				},
+			},
+			m_aij_feather_no_disclaimer = {
+				name = "Feather Card",
+				text = {
+					"{C:chips}+#1#{} extra chips",
+					"{X:chips,C:white}X#2#{} Chips if scored",
+					"with a {C:attention}#3#{}",
+				},
+			},
+			m_aij_bone = {
+				name = "Bone Card",
+				text = {
+					"{C:mult}+#1#{} Mult",
+					"{X:mult,C:white}X#2#{} Mult if scored",
+					"with a {C:attention}#3#{}",
+				},
+			},
 			m_aij_memphis = {
 				name = "Memphis Card",
 				text = {

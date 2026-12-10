@@ -2,7 +2,7 @@ local lunar = {
 	object_type = "Enhancement",
 	key = "lunar",
 	atlas = "enhancements_atlas",
-	order = 9,
+	order = 12,
 	pos = { x = 7, y = 5 },
 	-- no_collection = true,
 	config = {

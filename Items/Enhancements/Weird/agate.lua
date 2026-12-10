@@ -2,7 +2,7 @@ local agate = {
 	object_type = "Enhancement",
 	key = "agate",
 	atlas = "enhancements_atlas",
-	order = 10,
+	order = 13,
 	pos = { x = 8, y = 5 },
 	-- no_collection = true,
 	config = {

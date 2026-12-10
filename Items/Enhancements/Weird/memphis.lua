@@ -2,7 +2,7 @@ local memphis = {
 	object_type = "Enhancement",
 	key = "memphis",
 	atlas = "enhancements_atlas",
-	order = 8,
+	order = 11,
 	pos = { x = 6, y = 5 },
 	-- no_collection = true,
 	config = {
