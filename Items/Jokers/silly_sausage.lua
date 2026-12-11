@@ -56,7 +56,7 @@ local silly_sausage = {
 				G.GAME.round_resets.reroll_cost = G.GAME.round_resets.reroll_cost + card.ability.extra.discount_loss
 				calculate_reroll_cost(true)
 				return {
-					message = "-$" .. card.ability.extra.discount_loss .. " Discount",
+					message = localize{type = 'variable', key = 'a_aij_reroll_discount_loss', vars = { card.ability.extra.discount_loss }},
 					colour = G.C.RED,
 				}
 			end

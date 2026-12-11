@@ -21,13 +21,13 @@ local the_heart = {
 	loc_vars = function(self)
 		return {
 			vars = {
-				G.GAME.current_round.aij_the_heart and G.GAME.current_round.aij_the_heart.hand or "[hand]",
+				 All_in_Jest.localize_display(( G.GAME.current_round.aij_the_heart or {}).hand , 'poker_hands', 'k_aij_hand_placeholder'),
 			},
 		}
 	end,
 
 	collection_loc_vars = function(self)
-		local hand_text = "[hand]"
+		local hand_text = localize('k_aij_hand_placeholder')
 		return {
 			vars = {
 				hand_text,

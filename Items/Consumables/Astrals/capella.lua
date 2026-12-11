@@ -16,7 +16,7 @@ local capella = {
 		local numerator, denominator = SMODS.get_probability_vars(card, 1, card.ability.extra.odds)
 		return {
 			vars = {
-				card.ability.astral_hand or "(hand)",
+				 All_in_Jest.localize_display( card.ability.astral_hand , "poker_hands", "k_aij_hand_placeholder"),
 				numerator,
 				denominator,
 			},
@@ -47,7 +47,7 @@ local capella_pin = {
 
 		return {
 			vars = {
-				card.ability.extra.hand,
+				 All_in_Jest.localize_display( card.ability.extra.hand , "poker_hands", "k_aij_hand_placeholder") ,
 				numerator,
 				denominator,
 			},

@@ -15,15 +15,14 @@ local the_journey = {
 	loc_vars = function(self)
 		return {
 			vars = {
-				G.GAME.current_round.aij_the_journey_blind
-					and localize(G.GAME.current_round.aij_the_journey_blind.selected_suit, "suits_singular"),
+				All_in_Jest.localize_display((G.GAME.current_round.aij_the_journey_blind or {}) .selected_suit, "suits_singular" , 'k_aij_suit_placeholder' ),
 			},
 		}
 	end,
 
 	collection_loc_vars = function(self)
 		return {
-			vars = { "[X]" },
+			vars = { localize('k_aij_suit_placeholder') },
 		}
 	end,
 

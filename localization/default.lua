@@ -1,4 +1,4 @@
-return {
+local localization = {
 	misc = {
 		dictionary = {
 			k_coder_badge = "Coder",
@@ -12315,3 +12315,76 @@ return {
 		},
 	},
 }
+
+-- Display localization and fallback keys.
+
+localization["descriptions"] = localization["descriptions"] or {}
+localization["descriptions"]["Joker"] = localization["descriptions"]["Joker"] or {}
+localization["descriptions"]["Joker"]["j_aij_majordomo"] = localization["descriptions"]["Joker"]["j_aij_majordomo"] or {}
+localization["descriptions"]["Joker"]["j_aij_majordomo"]["text"] = {
+	{
+		"On shop entry or reroll, {C:attention}Jokers{} costing",
+		"more than {C:money}$#1#{} gain the {C:money}Rental{} sticker",
+	},
+	{
+		"On acquisition, rental fees decrease by {C:money}$#2#{}",
+		"to a minimum of {C:money}$0{}; removal adds back {C:money}$#2#{}",
+		"{C:inactive}(Clamping at 0 can make removal raise fees above their original value)",
+	},
+}
+localization["descriptions"]["Joker"]["j_aij_master_of_pegs"] = localization["descriptions"]["Joker"]["j_aij_master_of_pegs"] or {}
+localization["descriptions"]["Joker"]["j_aij_master_of_pegs"]["text"] = {
+	"Gives {X:mult,C:white}X(#4# + #1# x enhanced cards){} Mult",
+	"Counts {C:attention}enhanced{} cards in {C:attention}full deck{}",
+	"Only triggers if none are in {C:attention}remaining deck{}",
+	"{C:inactive}(Currently {X:mult,C:white}X#2#{}{C:inactive} Mult)",
+	"{C:inactive}#3#",
+}
+localization["descriptions"]["Spectral"] = localization["descriptions"]["Spectral"] or {}
+localization["descriptions"]["Spectral"]["c_aij_tetragrammaton"] = localization["descriptions"]["Spectral"]["c_aij_tetragrammaton"] or {}
+localization["descriptions"]["Spectral"]["c_aij_tetragrammaton"]["text"] = {
+	{
+		"Create a playing card with",
+		"a chosen {C:attention}rank{}, {C:attention}suit{},",
+		"and {C:attention}enhancement{}",
+	},
+	{
+		"Also create {C:attention}#1#{} random base playing cards",
+		"All cards are added to your deck",
+	},
+}
+localization["misc"] = localization["misc"] or {}
+localization["misc"]["dictionary"] = localization["misc"]["dictionary"] or {}
+localization["misc"]["dictionary"]["k_aij_canvas_ex"] = "Canvas!"
+localization["misc"]["dictionary"]["k_aij_edition_label"] = "Edition"
+localization["misc"]["dictionary"]["k_aij_enhanced_ex"] = "Enhanced!"
+localization["misc"]["dictionary"]["k_aij_enhancement_label"] = "Enhancement"
+localization["misc"]["dictionary"]["k_aij_enhancement_placeholder"] = "[enhancement]"
+localization["misc"]["dictionary"]["k_aij_free"] = "free"
+localization["misc"]["dictionary"]["k_aij_half_price"] = "half price"
+localization["misc"]["dictionary"]["k_aij_hand_placeholder"] = "(hand)"
+localization["misc"]["dictionary"]["k_aij_holographic_ex"] = "Holographic!"
+localization["misc"]["dictionary"]["k_aij_killed"] = "Killed"
+localization["misc"]["dictionary"]["k_aij_lucky_ex"] = "Lucky!"
+localization["misc"]["dictionary"]["k_aij_most_common_rank_placeholder"] = "(Most common rank)"
+localization["misc"]["dictionary"]["k_aij_most_common_suit_placeholder"] = "(Most common suit)"
+localization["misc"]["dictionary"]["k_aij_most_played_hand_placeholder"] = "[most played hand]"
+localization["misc"]["dictionary"]["k_aij_no_replacement_ex"] = "No replacement found!"
+localization["misc"]["dictionary"]["k_aij_paperclips_label"] = "Paperclips"
+localization["misc"]["dictionary"]["k_aij_rank_placeholder"] = "[rank]"
+localization["misc"]["dictionary"]["k_aij_return_ex"] = "Return!"
+localization["misc"]["dictionary"]["k_aij_seal_label"] = "Seal"
+localization["misc"]["dictionary"]["k_aij_set_rank_label"] = "Set Rank"
+localization["misc"]["dictionary"]["k_aij_set_suit_label"] = "Set Suit"
+localization["misc"]["dictionary"]["k_aij_starting_size_placeholder"] = "[Starting size]"
+localization["misc"]["dictionary"]["k_aij_steel_ex"] = "Steel!"
+localization["misc"]["dictionary"]["k_aij_stone"] = "Stone"
+localization["misc"]["dictionary"]["k_aij_suit_placeholder"] = "[suit]"
+localization["misc"]["v_dictionary"] = localization["misc"]["v_dictionary"] or {}
+localization["misc"]["v_dictionary"]["a_aij_reroll_discount_loss"] = "-$#1# Discount"
+
+localization["misc"] = localization["misc"] or {}
+localization["misc"]["dictionary"] = localization["misc"]["dictionary"] or {}
+localization["misc"]["dictionary"]["k_aij_applied_rules"] = "Applied stakes"
+
+return localization

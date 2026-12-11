@@ -20,7 +20,7 @@ local the_evergreen = {
 
 	collection_loc_vars = function(self)
 		return {
-			vars = { "[Starting size]" },
+			vars = { localize('k_aij_starting_size_placeholder') },
 		}
 	end,
 

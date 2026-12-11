@@ -53,7 +53,7 @@ local taillefer = {
 			if card.ability.extra.current_boss_blinds >= card.ability.extra.boss_blinds then
 				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
-					message = "Killed",
+					message = localize('k_aij_killed'),
 					colour = G.C.RED,
 				}
 			else

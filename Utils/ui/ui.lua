@@ -631,7 +631,7 @@ function jest_create_select_playing_card_ui(card, area, extra_data)
 			hover = true,
 		},
 		nodes = {
-			{ n = G.UIT.T, config = { text = "Select", colour = G.C.WHITE, scale = 0.5 } },
+			{ n = G.UIT.T, config = { text = localize("k_aij_select"), colour = G.C.WHITE, scale = 0.5 } },
 		},
 	}
 
