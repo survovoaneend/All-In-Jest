@@ -7,7 +7,7 @@ local veiled_lamp = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 8,
+	order = 9,
 	config = { mod_conv = "m_aij_ice", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

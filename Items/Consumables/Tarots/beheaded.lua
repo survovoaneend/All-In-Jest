@@ -7,7 +7,7 @@ local beheaded_tarot = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 15,
+	order = 16,
 	config = {
 		max_highlighted = 1,
 	},

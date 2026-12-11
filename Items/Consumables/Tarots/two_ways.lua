@@ -7,7 +7,7 @@ local two_ways = {
 
 	unlocked = true,
 	discovered = false,
-	order = 5,
+	order = 6,
 	config = { max_highlighted = 1 },
 	attributes = { "modify_card", "playing_card", "rank" },
 	atlas = "consumable_atlas",

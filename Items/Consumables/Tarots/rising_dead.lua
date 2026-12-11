@@ -6,7 +6,7 @@ local rising_dead_tarot = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 18,
+	order = 20,
 	config = { max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements", "seals", "position" },
 	atlas = "consumable_atlas",

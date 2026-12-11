@@ -6,7 +6,7 @@ local sanctuary_gate = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 1,
+	order = 2,
 	config = { mod_conv = "m_aij_wood", max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

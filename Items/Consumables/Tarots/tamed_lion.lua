@@ -6,7 +6,7 @@ local tamed_lion = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 10,
+	order = 11,
 	config = { mod_conv = "m_aij_canvas", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

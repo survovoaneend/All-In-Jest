@@ -7,7 +7,7 @@ local balance_and_blade = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 7,
+	order = 8,
 	config = { max_highlighted = 3 },
 	attributes = { "modify_card", "patches" },
 	atlas = "consumable_atlas",

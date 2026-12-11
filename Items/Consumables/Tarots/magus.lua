@@ -6,7 +6,7 @@ local magus_tarot = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 0,
+	order = 1,
 	lite = true,
 	config = { mod_conv = "m_aij_fervent", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },

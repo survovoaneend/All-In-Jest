@@ -9,7 +9,7 @@ local golem = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 24,
+	order = 101,
 	config = { max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

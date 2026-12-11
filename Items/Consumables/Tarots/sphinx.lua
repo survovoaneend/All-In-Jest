@@ -6,7 +6,7 @@ local sphinx = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 9,
+	order = 10,
 	config = { mod_conv = "m_aij_simulated", max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

@@ -7,7 +7,7 @@ local isis_urania = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 2,
+	order = 3,
 	config = { mod_conv = "m_aij_charged", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },
 	atlas = "consumable_atlas",

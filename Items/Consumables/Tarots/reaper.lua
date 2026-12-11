@@ -6,7 +6,7 @@ local reaper = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 12,
+	order = 13,
 	config = { max_highlighted = 3 },
 	attributes = { "modify_card" },
 	atlas = "consumable_atlas",

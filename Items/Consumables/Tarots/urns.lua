@@ -6,7 +6,7 @@ local urns = {
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 13,
+	order = 14,
 	config = { max_highlighted = 1, ran_cards = 3 },
 	attributes = { "modify_card", "destroy_card", "enhancements" },
 	atlas = "consumable_atlas",
