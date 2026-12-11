@@ -209,6 +209,25 @@ if card.config.center.set == 'Spectral' and next(SMODS.find_card("j_aij_dark_mag
         end
     }))
 end
+if card.config.center.set == 'Tarot' then 
+    if #G.hand.highlighted > 0 then
+        local affected_card = G.hand.highlighted[#G.hand.highlighted]
+        G.E_MANAGER:add_event(Event({
+            trigger = 'immediate',
+            func = function()
+                G.E_MANAGER:add_event(Event({
+                    trigger = 'immediate',
+                    func = function()
+                        G.GAME.all_in_jest.last_taroted_card = affected_card:save()
+                        G.GAME.all_in_jest.last_taroted_card.facing = "front"
+                        return true
+                    end
+                }))
+                return true
+            end
+        }))
+    end
+end
 '''
 
 # Infuriating Note (1/2)

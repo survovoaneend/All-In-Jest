@@ -2021,6 +2021,14 @@ return {
 					"{C:attention}poker hand{} by {C:attention}#3#{} level",
 				},
 			},
+			m_aij_platinum = {
+				name = "Platinum Card",
+				text = {
+					"Gives {C:money}money{} equal to",
+					"{C:attention}rank{} when scored,",
+					"then {C:red}self destructs{}",
+				},
+			},
 			m_aij_memphis = {
 				name = "Memphis Card",
 				text = {
@@ -11235,7 +11243,7 @@ return {
 				name = "The Veiled Lamp",
 				text = {
 					"Enhances {C:attention}#1#{} selected",
-					"card into a",
+					"card into an",
 					"{C:attention}#2#{}",
 				},
 			},
@@ -11312,12 +11320,36 @@ return {
 					"{C:inactive}(Currently {C:money}$#3#{C:inactive} - #4#)",
 				},
 			},
+			c_aij_dazzling_light = {
+				name = "Dazzling Light",
+				text = {
+					"Enhances {C:attention}#1#{} selected",
+					"card into a",
+					"{C:attention}#2#{}",
+				},
+			},
 			c_aij_rising_dead = {
 				name = "The Rising of the Dead",
 				text = {
 					"Select {C:attention}#1#{} cards, give the",
 					"{C:attention}left{} card the {C:attention}Enhancement",
 					"and {C:attention}Seal{} of the {C:attention}right",
+				},
+			},
+			c_aij_crown_magi = {
+				name = "Crown of the Magi",
+				text = {
+					"Add {C:money}$#1#{} of {C:attention}sell value",
+					"to each owned {C:attention}Joker{}",
+				},
+			},
+			c_aij_crocodile = {
+				name = "Crocodile",
+				text = {
+					"Convert {C:attention}#1#{} selected",
+					"card into a copy of the",
+					"last card that a {C:attention}tarot{}",
+					"card was used on.",
 				},
 			},
 			c_aij_broken_fate = {

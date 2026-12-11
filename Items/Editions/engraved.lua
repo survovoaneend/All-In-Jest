@@ -4,7 +4,7 @@ local engraved_shader = {
 	path = "engraved.fs",
 	send_vars = function(sprite)
 		local atlas = G.ASSET_ATLAS["aij_enhancements_atlas"]
-		local pos = { x = 6, y = 0 }
+		local pos = { x = 9, y = 6 }
 		local w, h = 71, 95
 		local texW, texH = atlas.image:getDimensions()
 
