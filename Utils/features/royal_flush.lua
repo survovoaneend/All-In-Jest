@@ -68,14 +68,17 @@ function SMODS.upgrade_poker_hands(args)
 		local new_args = {
 			hands = "aij_Royal Flush",
 			parameters = args.parameters,
-			func = function(base, hand, parameter, level_up)
-				return args.func(base, "Straight Flush", parameter, level_up)
-			end,
+			func = nil
 			level_up = args.level_up,
 			instant = true,
 			from = nil,
 			aij_level_with = true, -- Removes context call
 		}
+		if args.func then
+			new_args.func = function(base, hand, parameter, level_up)
+				return args.func(base, "Straight Flush", parameter, level_up)
+			end
+		end
 		aij_SMODS_upgrade_poker_hands_ref(new_args)
 	end
 	return ret
