@@ -2,14 +2,14 @@ local typhon_tarot = {
 	object_type = "Consumable",
 	key = "typhon",
 	set = "Tarot",
-	pos = { x = 10, y = 8 },
+	pos = { x = 3, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 15,
 	config = { mod_conv = "m_aij_scorched", max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = G.P_CENTERS.m_aij_scorched
 		return {

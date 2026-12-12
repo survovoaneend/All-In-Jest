@@ -2,14 +2,14 @@ local crocodile_tarot = {
 	object_type = "Consumable",
 	key = "crocodile",
 	set = "Tarot",
-	pos = { x = 9, y = 9 },
+	pos = { x = 0, y = 0 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 0,
 	config = { max_highlighted = 1 },
 	attributes = { "modify_card", "tarot" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

@@ -2,14 +2,14 @@ local star_magi_tarot = {
 	object_type = "Consumable",
 	key = "star_magi",
 	set = "Tarot",
-	pos = { x = 12, y = 8 },
+	pos = { x = 5, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 17,
 	config = {},
 	attributes = { "generation", "astral" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = { key = "astral_grade_aij_passigrade", set = "Other" }
 		return {

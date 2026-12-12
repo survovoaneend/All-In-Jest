@@ -3,8 +3,8 @@ local melted = {
 	key = "melted",
 	config = {},
 	attributes = { "modify_card", "seals" },
-	atlas = "enhancements_atlas",
-	pos = { x = 8, y = 2 },
+	atlas = "seals_atlas",
+	pos = { x = 1, y = 0 },
 	badge_colour = HEX("a28b8b"),
 	order = 1,
 	loc_vars = function(self, info_queue, card)

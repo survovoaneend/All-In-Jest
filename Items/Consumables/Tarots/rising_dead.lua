@@ -2,14 +2,14 @@ local rising_dead_tarot = {
 	object_type = "Consumable",
 	key = "rising_dead",
 	set = "Tarot",
-	pos = { x = 15, y = 8 },
+	pos = { x = 2, y = 3 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 20,
 	config = { max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements", "seals", "position" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

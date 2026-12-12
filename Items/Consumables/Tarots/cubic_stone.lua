@@ -3,14 +3,14 @@ local cubic_stone_tarot = {
 	key = "cubic_stone",
 	set = "Tarot",
 
-	pos = { x = 3, y = 6 },
+	pos = { x = 4, y = 0 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	ignore = true,
-	order = 3,
+	order = 4,
 	config = { mod_conv = "m_aij_dyscalcular", max_highlighted = 1 },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = G.P_CENTERS.m_aij_dyscalcular
 		return {

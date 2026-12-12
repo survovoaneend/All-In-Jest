@@ -3,7 +3,7 @@ local master_arcanes = {
 	key = "master_arcanes",
 	set = "Tarot",
 
-	pos = { x = 4, y = 6 },
+	pos = { x = 5, y = 0 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -14,7 +14,7 @@ local master_arcanes = {
 		},
 	},
 	attributes = { "generation", "spectral", "consumable", "chance" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

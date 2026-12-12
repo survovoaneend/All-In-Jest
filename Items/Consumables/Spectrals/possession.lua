@@ -2,14 +2,14 @@ local possession = {
 	object_type = "Consumable",
 	key = "possession",
 	set = "Spectral",
-	pos = { x = 6, y = 3 },
+	pos = { x = 6, y = 0 },
 	cost = 4,
 	unlocked = true,
 	discovered = false,
 	order = 1,
 	config = { max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements", "editions" },
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.max_highlighted } }
 	end,

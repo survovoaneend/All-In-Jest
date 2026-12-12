@@ -4,7 +4,7 @@ G.Astral = {} -- stores Astral pins
 All_in_Jest.Astral = SMODS.Tag:extend({
 	set = "aij_astral",
 	is_pin = true,
-	atlas = "consumable_atlas",
+	atlas = "astral_atlas",
 	class_prefix = "c",
 	in_pool = function()
 		return false
@@ -18,9 +18,9 @@ All_in_Jest.Astral = SMODS.Tag:extend({
 All_in_Jest.Astral_Grades = {}
 All_in_Jest.Astral_Grade = SMODS.Sticker:extend({
 	obj_table = All_in_Jest.Astral_Grades,
-	atlas = "stickers_atlas",
+	atlas = "astral_grades_atlas",
 	class_prefix = "astral_grade",
-	atlas = "stickers_atlas",
+	atlas = "astral_grades_atlas",
 	badge_colour = HEX("87a5c9"),
 	pos = { x = 0, y = 0 },
 	sets = { aij_astral = true },
@@ -157,9 +157,9 @@ SMODS.ConsumableType({
 
 SMODS.UndiscoveredSprite({
 	key = "aij_astral",
-	atlas = "consumable_atlas",
-	pos = { x = 15, y = 4 },
-	overlay_pos = { x = 16, y = 4 },
+	atlas = "astral_atlas",
+	pos = { x = 8, y = 0 },
+	overlay_pos = { x = 8, y = 1 },
 })
 
 --Sets an Astral cards grade

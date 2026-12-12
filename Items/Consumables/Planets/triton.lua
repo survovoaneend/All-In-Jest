@@ -13,7 +13,7 @@ local triton_planet = {
 	jest_spec_moon = true,
 	config = { hand_type = "Straight Flush", moon = true, mult = true },
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

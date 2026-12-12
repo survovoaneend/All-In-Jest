@@ -2,14 +2,14 @@ local urns = {
 	object_type = "Consumable",
 	key = "urns",
 	set = "Tarot",
-	pos = { x = 16, y = 2 },
+	pos = { x = 2, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 14,
 	config = { max_highlighted = 1, ran_cards = 3 },
 	attributes = { "modify_card", "destroy_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

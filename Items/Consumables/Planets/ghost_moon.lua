@@ -2,7 +2,7 @@ local ghost_moon = {
 	object_type = "Consumable",
 	key = "ghost_moon",
 	set = "Planet",
-	pos = { x = 5, y = 8 },
+	pos = { x = 6, y = 2 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_moon"), G.C.SECONDARY_SET.Planet, G.C.WHITE, 1.2)
 	end,
@@ -14,7 +14,7 @@ local ghost_moon = {
 	order = 35,
 	config = {},
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {},

@@ -3,14 +3,14 @@ local isis_urania = {
 	key = "isis_urania",
 	set = "Tarot",
 
-	pos = { x = 2, y = 6 },
+	pos = { x = 3, y = 0 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 3,
 	config = { mod_conv = "m_aij_charged", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = G.P_CENTERS.m_aij_charged
 		return {

@@ -2,14 +2,14 @@ local tamed_lion = {
 	object_type = "Consumable",
 	key = "tamed_lion",
 	set = "Tarot",
-	pos = { x = 7, y = 5 },
+	pos = { x = 5, y = 1 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 11,
 	config = { mod_conv = "m_aij_canvas", max_highlighted = 1 },
 	attributes = { "modify_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = G.P_CENTERS.m_aij_canvas
 		return {

@@ -2,7 +2,7 @@ local twilight_tarot = {
 	object_type = "Consumable",
 	key = "twilight",
 	set = "Tarot",
-	pos = { x = 13, y = 8 },
+	pos = { x = 0, y = 3 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -15,7 +15,7 @@ local twilight_tarot = {
 		},
 	},
 	attributes = { "economy", "hand_type" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		local level = 1
 		local most_played_hand = nil

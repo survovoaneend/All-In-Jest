@@ -3,7 +3,7 @@ local cloud = {
 	key = "cloud",
 	atlas = "enhancements_atlas",
 	order = 12,
-	pos = { x = 9, y = 5 },
+	pos = { x = 7, y = 2 },
 	ignore = true,
 	config = {
 		extra = {},

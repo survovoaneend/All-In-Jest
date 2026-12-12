@@ -2,7 +2,7 @@ local two_ways = {
 	object_type = "Consumable",
 	key = "two_ways",
 	set = "Tarot",
-	pos = { x = 5, y = 6 },
+	pos = { x = 0, y = 1 },
 	cost = 3,
 
 	unlocked = true,
@@ -10,7 +10,7 @@ local two_ways = {
 	order = 6,
 	config = { max_highlighted = 1 },
 	attributes = { "modify_card", "playing_card", "rank" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.max_highlighted } }
 	end,

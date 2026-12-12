@@ -2,14 +2,14 @@ local reaper = {
 	object_type = "Consumable",
 	key = "reaper",
 	set = "Tarot",
-	pos = { x = 15, y = 2 },
+	pos = { x = 1, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 13,
 	config = { max_highlighted = 3 },
 	attributes = { "modify_card" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

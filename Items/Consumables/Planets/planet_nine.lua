@@ -14,7 +14,7 @@ local planet_nine_planet = {
 	config = { hand_type = "Five of a Kind", softlock = true, moon = true, mult = true },
 	attributes = { "hand_type", "hand_level", "space" },
 	hand_type = "Five of a Kind", -- Why is this here
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

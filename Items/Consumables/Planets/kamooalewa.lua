@@ -13,7 +13,7 @@ local kamooalewa_planet = {
 	discovered = false,
 	order = 14,
 	jest_spec_moon = true,
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

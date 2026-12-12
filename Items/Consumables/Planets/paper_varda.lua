@@ -5,7 +5,7 @@ local paper_varda_planet = {
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_asteroid"), G.C.SECONDARY_SET.Planet, G.C.WHITE, 1.2)
 	end,
-	pos = { x = 5, y = 5 },
+	pos = { x = 6, y = 3 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -14,7 +14,7 @@ local paper_varda_planet = {
 	jest_spec_moon = true,
 	config = { hand_type = "paperback_Spectrum House", softlock = true, moon = true, chips = true },
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

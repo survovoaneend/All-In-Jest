@@ -2,14 +2,14 @@ local shade_spectral = {
 	object_type = "Consumable",
 	key = "shade",
 	set = "Spectral",
-	pos = { x = 4, y = 4 },
+	pos = { x = 3, y = 0 },
 	cost = 4,
 	unlocked = true,
 	discovered = false,
 	order = 1,
 	config = { extra = 1 },
 	attributes = { "modify_card", "editions", "negative" },
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card)
 		if All_in_Jest.config and All_in_Jest.config.no_copy_neg then
 			info_queue[#info_queue + 1] = {

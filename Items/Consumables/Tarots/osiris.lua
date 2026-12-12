@@ -2,7 +2,7 @@ local osiris = {
 	object_type = "Consumable",
 	key = "osiris",
 	set = "Tarot",
-	pos = { x = 6, y = 0 },
+	pos = { x = 1, y = 1 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -13,7 +13,7 @@ local osiris = {
 		},
 	},
 	attributes = { "destroy_card", "economy", "sell_value" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 
 	loc_vars = function(self, info_queue, card)
 		local victim_card = nil

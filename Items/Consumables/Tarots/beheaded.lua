@@ -3,7 +3,7 @@ local beheaded_tarot = {
 	key = "beheaded",
 	set = "Tarot",
 
-	pos = { x = 11, y = 8 },
+	pos = { x = 4, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -12,7 +12,7 @@ local beheaded_tarot = {
 		max_highlighted = 1,
 	},
 	attributes = { "modify_card", "stickers" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = { set = "Other", key = "aij_bomb" }
 		return {

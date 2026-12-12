@@ -2,7 +2,7 @@ local sol = {
 	object_type = "Consumable",
 	key = "sol",
 	set = "Planet",
-	pos = { x = 7, y = 0 },
+	pos = { x = 6, y = 0 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_star"), G.C.SECONDARY_SET.Planet, G.C.WHITE, 1.2)
 	end,
@@ -12,7 +12,7 @@ local sol = {
 	order = 32,
 	config = { hand_type = "aij_Royal Flush" },
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

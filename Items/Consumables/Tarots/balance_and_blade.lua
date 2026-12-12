@@ -3,14 +3,14 @@ local balance_and_blade = {
 	key = "balance_and_blade",
 	set = "Tarot",
 
-	pos = { x = 6, y = 1 },
+	pos = { x = 2, y = 1 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
 	order = 8,
 	config = { max_highlighted = 3 },
 	attributes = { "modify_card", "patches" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

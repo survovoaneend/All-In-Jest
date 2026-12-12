@@ -5,8 +5,8 @@ local eye = {
 		extra = {},
 	},
 	attributes = { "trigger_cards" },
-	atlas = "enhancements_atlas",
-	pos = { x = 7, y = 4 },
+	atlas = "seals_atlas",
+	pos = { x = 2, y = 0 },
 	badge_colour = HEX("5c6284"),
 	order = 2,
 	loc_vars = function(self, info_queue, card)

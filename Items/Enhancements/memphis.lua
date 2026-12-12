@@ -3,7 +3,7 @@ local memphis = {
 	key = "memphis",
 	atlas = "enhancements_atlas",
 	order = 8,
-	pos = { x = 6, y = 5 },
+	pos = { x = 0, y = 2 },
 	ignore = true,
 	config = {
 		extra = {

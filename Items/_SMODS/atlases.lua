@@ -113,9 +113,41 @@ local atlases = {
 		lite = true,
 	},
 
+	-- {
+	-- 	key = "consumable_atlas",
+	-- 	path = "consumables.png",
+	-- 	px = 71,
+	-- 	py = 95,
+	-- 	lite = true,
+	-- },
+
 	{
-		key = "consumable_atlas",
-		path = "consumables.png",
+		key = "tarot_atlas",
+		path = "tarots.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "planet_atlas",
+		path = "planets.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "spectral_atlas",
+		path = "spectrals.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "astral_atlas",
+		path = "astrals.png",
 		px = 71,
 		py = 95,
 		lite = true,
@@ -150,6 +182,30 @@ local atlases = {
 	{
 		key = "multi_enhancements_foregrounds_atlas",
 		path = "fusion_parts/foregrounds.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "patches_atlas",
+		path = "patches.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "rankless_atlas",
+		path = "rankless.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "seals_atlas",
+		path = "seals.png",
 		px = 71,
 		py = 95,
 		lite = true,
@@ -202,14 +258,6 @@ local atlases = {
 		py = 95,
 		lite = true,
 	},
-
-	-- {
-	-- 	key = "modicon",
-	-- 	px = 32,
-	-- 	py = 32,
-	-- 	path = "modicon.png",
-	-- 	lite = true,
-	-- },
 
 	{
 		key = "blind_drawn_replacement",

@@ -3,7 +3,7 @@ local lunar = {
 	key = "lunar",
 	atlas = "enhancements_atlas",
 	order = 9,
-	pos = { x = 7, y = 5 },
+	pos = { x = 5, y = 2 },
 	ignore = true,
 	config = {
 		extra = {},

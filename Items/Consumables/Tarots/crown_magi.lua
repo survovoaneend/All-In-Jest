@@ -2,7 +2,7 @@ local crown_magi_tarot = {
 	object_type = "Consumable",
 	key = "crown_magi",
 	set = "Tarot",
-	pos = { x = 8, y = 9 },
+	pos = { x = 3, y = 3 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
@@ -13,7 +13,7 @@ local crown_magi_tarot = {
 		},
 	},
 	attributes = { "economy", "joker", "consumable", "sell_value" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.extra_sell_value } }
 	end,

@@ -2,7 +2,7 @@ local broken_fate = {
 	object_type = "Consumable",
 	key = "broken_fate",
 	set = "Tarot",
-	pos = { x = 6, y = 5 },
+	pos = { x = 4, y = 3 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_tarot_q"), G.C.SECONDARY_SET.Tarot, G.C.WHITE, 1.2)
 	end,
@@ -12,7 +12,7 @@ local broken_fate = {
 	order = 100,
 	config = {},
 	attributes = { "multiplier" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card) end,
 	can_use = function(self, card, area, copier)
 		if G.consumeables and #G.consumeables.cards > 0 then

@@ -2,7 +2,7 @@ local golem = {
 	object_type = "Consumable",
 	key = "golem",
 	set = "Tarot",
-	pos = { x = 7, y = 8 },
+	pos = { x = 5, y = 3 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_tarot_q"), G.C.SECONDARY_SET.Tarot, G.C.WHITE, 1.2)
 	end,
@@ -12,7 +12,7 @@ local golem = {
 	order = 101,
 	config = { max_highlighted = 2 },
 	attributes = { "modify_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

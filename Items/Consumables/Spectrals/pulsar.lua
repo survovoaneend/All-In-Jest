@@ -2,7 +2,7 @@ local pulsar_spectral = {
 	object_type = "Consumable",
 	key = "pulsar",
 	set = "Spectral",
-	pos = { x = 2, y = 4 },
+	pos = { x = 1, y = 0 },
 	cost = 4,
 	hidden = true,
 	soul_rate = 0.003,
@@ -12,7 +12,7 @@ local pulsar_spectral = {
 	order = 100,
 	config = { moon = true },
 	-- no attributes yet, soulable objects not yet supported by SMODS
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card) end,
 	can_use = function(self, card)
 		return true

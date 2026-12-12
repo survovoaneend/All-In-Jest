@@ -2,7 +2,7 @@ local rogue_planet = {
 	object_type = "Consumable",
 	key = "rogue",
 	set = "Planet",
-	pos = { x = 6, y = 6 },
+	pos = { x = 8, y = 0 },
 	cost = 3,
 	weight = 10 / 9,
 	unlocked = true,
@@ -10,7 +10,7 @@ local rogue_planet = {
 	order = 33,
 	config = {},
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {},
