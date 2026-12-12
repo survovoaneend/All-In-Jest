@@ -285,3 +285,20 @@ if from and card.playing_card then -- AIJ Patch
     end
 end
 '''
+
+# Patches to stop the "use" button from going through the hole in Lacuna
+# G.UIDEF.use_and_sell_buttons()
+[[patches]]
+[patches.regex]
+target = "functions/UI_definitions.lua"
+pattern = '(?<pre>.*) 0\.8\*card\.T\.h(?<post>.*)'
+position = "at"
+payload = "$pre 0.3*card.T.h$post"
+
+# G.UIDEF.use_and_sell_buttons()
+[[patches]]
+[patches.regex]
+target = "functions/UI_definitions.lua"
+pattern = '(?<pre>.*) 0\.45\*card\.T\.h(?<post>.*)'
+position = "at"
+payload = "$pre 0.3*card.T.h$post"
