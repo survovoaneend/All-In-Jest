@@ -928,28 +928,6 @@ payload = ''',
 (G.GAME.aij_tag_rerolls and G.GAME.aij_tag_rerolls > 0) and UIBox_button({label = {localize('b_aij_reroll_tags'), localize('$')..(G.GAME.current_round.reroll_cost or 5)}, button = "aij_reroll_tag", func = 'aij_reroll_tag_button'}) or nil,
 '''
 
-# Numbertaker (1/1)
-# Set rankless status when copying card
-# copy_card() (before setting sprites)
-[[patches]]
-[patches.pattern]
-target = "functions/common_events.lua"
-pattern = "if new_card.ability and (new_card.ability.set == 'Default' or new_card.ability.set == 'Enhanced') then"
-position = "before"
-match_indent = true
-payload = '''
-if other.ability.numbertaker_rankless and other.config.card then
-    new_card.ability.numbertaker_rankless = true
-    if new_card.base.nominal > 0 then new_card.base.nominal = 1 end
-    new_card:set_sprites(nil, other.config.card)
-end
-if other.ability.deadwood_blank and other.config.card then
-    new_card.ability.deadwood_blank = true
-    if new_card.base.nominal > 0 then new_card.base.nominal = 1 end
-    new_card:set_sprites(nil, other.config.card)
-end
-'''
-
 # The Mermaid Booster pack discard (1/2)
 # SMODS.Booster.create_UIBox()
 [[patches]]

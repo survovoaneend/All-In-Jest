@@ -1,0 +1,275 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 214748364
+
+# Patch G.FUNCS.your_suits_page to be consistent with G.UIDEF.view_deck, basically bug fixing SMODs here
+# This makes future patches easier
+# I don't know why SMODs uses two functions at all but whatever
+# G.FUNCS.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if v.base.suit then suit_tallies[v.base.suit] = *"
+position = "before"
+payload = "local v_nr, v_ns = SMODS.has_no_rank(v), SMODS.has_no_suit(v)"
+match_indent = true
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = '(?<pre>.*)if v.base.suit then suit_tallies\[v.base.suit\] = (?<post>.*)'
+line_prepend = "$pre"
+position = "at"
+payload = "if v.base.suit and not v_ns then suit_tallies[v.base.suit] = $post"
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "(?<pre>.*)if v.base.value then face_tally = (?<post>.*)"
+line_prepend = "$pre"
+position = "at"
+payload = "if v.base.value and not v_nr then face_tally = $post"
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = '(?<pre>.*)if v.base.value and not SMODS.Ranks\[v.base.value\].face (?<post>.*)'
+line_prepend = "$pre"
+position = "at"
+payload = "if v.base.value and not v_nr and not SMODS.Ranks[v.base.value].face $post"
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = '(?<pre>.*)if v.base.value then rank_tallies\[v.base.value\] = (?<post>.*)'
+line_prepend = "$pre"
+position = "at"
+payload = "if v.base.value and not v_nr then rank_tallies[v.base.value] = $post"
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = '(?<pre>.*)if v.base.value and not v.debuff then mod_rank_tallies\[v.base.value\] = (?<post>.*)'
+line_prepend = "$pre"
+position = "at"
+payload = "if v.base.value and not v_nr and not v.debuff then mod_rank_tallies[v.base.value] = $post"
+
+# Count suitless cards instead of just stone cards
+# G.UIDEF.deck_preview()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if v.ability.effect == 'Stone Card' then"
+position = "at"
+payload = "if SMODS.has_no_suit(v) then -- AIJ Override"
+match_indent = true
+
+# Count rankless cards as their own "rank"
+# G.UIDEF.deck_preview()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if not v_nr then"
+position = "before"
+payload = """
+if v_nr and not v_ns then
+    rank_counts["aij_rankless"] = (rank_counts["aij_rankless"] or 0) + 1
+    if (SUITS[v.base.suit] or {})["aij_rankless"] then
+        table.insert(SUITS[v.base.suit]["aij_rankless"], v)
+    end
+end
+"""
+match_indent = true
+
+# Replace "Stone:" label with a "Suitless:" label
+# G.UIDEF.deck_preview()
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "(?<pre>.*) localize\\('ph_deck_preview_stones'\\)(?<post>.*)"
+position = "at"
+payload = "$pre localize('ph_aij_deck_preview_suitless')$post"
+
+# Count suitless cards as their own "suit"
+# G.UIDEF.view_deck()
+# G.FUNCS.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if v.base.suit then table.insert(SUITS[v.base.suit], v) end"
+times = 2
+position = "before"
+payload = """
+if SMODS.has_no_suit(v) then table.insert(SUITS["aij_suitless"], v) else
+"""
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if v.base.suit then table.insert(SUITS[v.base.suit], v) end"
+times = 2
+position = "after"
+payload = """
+end
+"""
+match_indent = true
+
+# Fit 5 suits to a page instead of 4
+# G.UIDEF.view_deck()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if (j >= 1 and j <= 4) or num_suits <= 4 then"
+position = "at"
+payload = "if (j >= 1 and j <= 5) or num_suits <= 5 then -- AIJ Override"
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "while i <= math.min(4, #visible_suit) do"
+position = "at"
+payload = "while i <= math.min(5, #visible_suit) do -- AIJ Override"
+match_indent = true
+
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "(?<pre>.*)#visible_suit > 4 and (?<post>.*)"
+position = "at"
+payload = "$pre#visible_suit > 5 and $post"
+
+# Fit 5 suits to a page instead of 4
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = """
+local deck_start_index = (args.cycle_config.current_option - 1) * 4 + 1
+local deck_end_index = math.min(deck_start_index + 4 - 1, #visible_suit)
+"""
+position = "at"
+payload = """
+local deck_start_index = (args.cycle_config.current_option - 1) * 5 + 1  -- AIJ Override
+local deck_end_index = math.min(deck_start_index + 5 - 1, #visible_suit)  -- AIJ Override
+"""
+match_indent = true
+
+# Fit 5 suits to a page instead of 4
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "for i = 1, math.ceil(#visible_suit / 4) do"
+times = 2
+position = "at"
+payload = "for i = 1, math.ceil(#visible_suit / 5) do"
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "localize('k_page') .. ' ' .. tostring(i) .. '/' .. tostring(math.ceil(#visible_suit / 4)))"
+times = 2
+position = "at"
+payload = "localize('k_page') .. ' ' .. tostring(i) .. '/' .. tostring(math.ceil(#visible_suit / 5)))"
+match_indent = true
+
+# Make cards smaller if there are 5 rows in the deck preview (to ensure UI doesn't become larger than the screen)
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "(0.6) * G.CARD_H,"
+times = 2
+position = "at"
+payload = "(0.6) * G.CARD_H * (num_suits >= 5 and 0.8 or 1), -- AIJ Override"
+match_indent = true
+
+# Organise suit count icons into rows of size 3 if there are 5 "suits" on a page
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "local suits_per_row = 2"
+times = 2
+position = "at"
+payload = "local suits_per_row = num_suits_shown > 4 and 3 or 2 -- AIJ Override"
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "local greyed, _scale = nil, 0.7"
+times = 2
+position = "at"
+payload = "local greyed, _scale = nil, 0.7 * (num_suits >= 5 and 0.8 or 1) -- AIJ Override"
+match_indent = true
+
+# Add a tally for rankless cards
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "local mod_ace_tally = 0"
+times = 2
+position = "after"
+payload = """
+local aij_rankless_tally = 0
+local mod_aij_rankless_tally = 0
+"""
+match_indent = true
+
+# Add UI element to list number of rankless cards
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "), --Numbers"
+times = 2
+position = "after"
+payload = """
+aij_rankless_tally > 0 and tally_sprite(
+    { x = 9, y = 9 },
+    { { string = '' .. aij_rankless_tally, colour = flip_col }, { string = '' .. mod_aij_rankless_tally, colour = G.C.BLUE } },
+    { "Rankless" }
+) or nil, --Rankless All In Jest
+"""
+match_indent = true
+
+# Count suitless and rankless card in deck preview menu
+# This is regex cause all regex patches go after regular patches, and this relies on a previous regex patch
+# G.UIDEF.view_deck()
+# G.UIDEF.your_suits_page()
+[[patches]]
+[patches.regex]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = '(?<pre>.*)if v\.base\.suit and not v_ns then .*'
+line_prepend = "$pre"
+times = 2
+position = "after"
+payload = """
+if v_ns then suit_tallies["aij_suitless"] = (suit_tallies["aij_suitless"] or 0) + 1 end
+if v_ns then mod_suit_tallies["aij_suitless"] = (mod_suit_tallies["aij_suitless"] or 0) + 1 end
+"""
+
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/overrides.lua"]'
+pattern = "if card_id == 14 then"
+times = 2
+position = "before"
+payload = """
+if v_nr then 
+    aij_rankless_tally = aij_rankless_tally + 1
+    mod_aij_rankless_tally = mod_aij_rankless_tally + 1
+end
+"""
+match_indent = true

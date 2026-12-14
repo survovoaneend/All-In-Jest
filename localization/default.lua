@@ -230,6 +230,7 @@ return {
 			k_aij_all_time = "All Time",
 			k_aij_disable_all = "Disable All",
 			run_select_aij_polychrome_settings = "Customize",
+			ph_aij_deck_preview_suitless = "Suitless",
 		},
 		v_dictionary = {
 			a_aij_exp_mult = "^#1# Mult",
@@ -387,6 +388,15 @@ return {
 			astral_grade_aij_prograde = "Prograde",
 			astral_grade_aij_retrograde = "Retrograde",
 			astral_grade_aij_omnigrade = "Omnigrade",
+		},
+		ranks = {
+			aij_rankless = "Rankless Cards", -- Should not be seen normally
+		},
+		suits_singular = {
+			aij_suitless = "Suitless", -- Should not be seen normally
+		},
+		suits_plural = {
+			aij_suitless = "Suitless", -- Should not be seen normally
 		},
 		poker_hands = {
 			["aij_Royal Flush"] = "Royal Flush",
@@ -11606,6 +11616,11 @@ return {
 			aij_suit_only_playing_card = {
 				text = {
 					" {V:1}#1# ",
+				},
+			},
+			aij_rank_only_playing_card = {
+				text = {
+					" #1# Card ",
 				},
 			},
 			aij_blank_playing_card = {

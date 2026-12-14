@@ -2,7 +2,8 @@ function aij_remove_rank(card)
 	G.E_MANAGER:add_event(Event({
 		trigger = "immediate",
 		func = function()
-			card.ability.numbertaker_rankless = true
+			-- card.ability.numbertaker_rankless = true
+			SMODS.change_base(card, nil, "aij_rankless")
 			card:set_sprites(nil, card.config.card)
 			card:juice_up()
 			return true
@@ -10,48 +11,65 @@ function aij_remove_rank(card)
 	}))
 end
 
-local get_front_spriteinfo_ref = get_front_spriteinfo
-function get_front_spriteinfo(_front)
-	if _front.card and _front.card.ability and _front.card.ability.numbertaker_rankless and _front.suit then
-		if
-			G.SETTINGS.colour_palettes[_front.suit] == "hc" and G.all_in_jest.numbertaker_rankless["hc_" .. _front.suit]
-		then
-			return G.ASSET_ATLAS[G.all_in_jest.numbertaker_rankless["hc_" .. _front.suit].atlas],
-				G.all_in_jest.numbertaker_rankless["hc_" .. _front.suit].pos
-		elseif G.all_in_jest.numbertaker_rankless[_front.suit] then
-			return G.ASSET_ATLAS[G.all_in_jest.numbertaker_rankless[_front.suit].atlas],
-				G.all_in_jest.numbertaker_rankless[_front.suit].pos
-		else
-			return SMODS.get_atlas(
-				G.SETTINGS.colour_palettes[_front.suit] == "hc" and _front.hc_atlas or _front.lc_atlas or {}
-			) or SMODS.get_atlas(_front.atlas) or SMODS.get_atlas(
-				"cards_" .. (G.SETTINGS.colour_palettes[_front.suit] == "hc" and 2 or 1)
-			),
-				{ x = 12, y = _front.pos.y }
-		end
-	elseif _front.card and _front.card.ability and _front.card.ability.deadwood_blank then
-		return G.ASSET_ATLAS["aij_rankless_atlas"], { x = 0, y = 0 }
-	else
-		return get_front_spriteinfo_ref(_front)
-	end
-end
+SMODS.Rank({
+	key = "rankless",
+	card_key = "rankless",
+	shorthand = "-",
+
+	lc_atlas = "rankless_lc_atlas",
+	hc_atlas = "rankless_hc_atlas",
+	pos = { x = 0 },
+
+	strength_effect = { ignore = true },
+
+	nominal = 1,
+
+	suit_map = {
+		aij_suitless = 0,
+		Hearts = 1,
+		Clubs = 2,
+		Diamonds = 3,
+		Spades = 4,
+		paperback_Stars = 6,
+		paperback_Crowns = 5,
+	},
+
+	in_pool = function(self, args)
+		return false
+	end,
+})
+
+SMODS.Suit({
+	key = "suitless",
+	card_key = "suitless",
+
+	lc_atlas = "rankless_lc_atlas",
+	hc_atlas = "rankless_hc_atlas",
+	pos = { y = 99 },
+	ui_pos = { x = 9, y = 9 },
+	sort_id = 0,
+
+	in_pool = function(self, args)
+		return false
+	end,
+})
 
 local set_spritesref = Card.set_sprites
 function Card:set_sprites(_center, _front)
 	set_spritesref(self, _center, _front)
 
 	-- For rankless cards
-	if self.ability and self.ability.numbertaker_rankless and _front and _front.suit then
-		if not G.all_in_jest.numbertaker_rankless[_front.suit] then
+	if self.base and self.base.id == SMODS.Ranks["aij_rankless"].id and _front and _front.suit then
+		if not SMODS.Ranks["aij_rankless"].suit_map[_front.suit] then
 			local name = self.children.front.atlas.name
-			local base = G.ASSET_ATLAS[name].image_data:clone()
+			local atlas = SMODS.get_atlas(name)
+			local rankless_atlas = SMODS.get_atlas("aij_rankless_atlas")
+			local base = atlas.image_data:clone()
 			local pos = { x = 12, y = self.children.front.sprite_pos.y }
-			local layer = G.ASSET_ATLAS[G.all_in_jest.numbertaker_rankless["Other"].atlas].image_data:clone()
+			local layer = rankless_atlas.image_data:clone()
 			local posl = G.all_in_jest.numbertaker_rankless["Other"].pos
-			local bpx, bpy = G.ASSET_ATLAS[name].px, G.ASSET_ATLAS[name].py
-			local lpx, lpy =
-				G.ASSET_ATLAS[G.all_in_jest.numbertaker_rankless["Other"].atlas].px,
-				G.ASSET_ATLAS[G.all_in_jest.numbertaker_rankless["Other"].atlas].py
+			local bpx, bpy = atlas.px, atlas.py
+			local lpx, lpy = rankless_atlas.px, rankless_atlas.py
 			local new_color = aij_get_mcc_pixel(base, pos, { bpx = bpx, bpy = bpy })
 			aij_pasteAlpha(
 				base,

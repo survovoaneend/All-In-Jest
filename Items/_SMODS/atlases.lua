@@ -204,6 +204,22 @@ local atlases = {
 	},
 
 	{
+		key = "rankless_lc_atlas",
+		path = "rankless_lc.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
+		key = "rankless_hc_atlas",
+		path = "rankless_hc.png",
+		px = 71,
+		py = 95,
+		lite = true,
+	},
+
+	{
 		key = "seals_atlas",
 		path = "seals.png",
 		px = 71,

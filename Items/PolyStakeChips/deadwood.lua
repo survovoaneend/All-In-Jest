@@ -13,18 +13,15 @@ local deadwood = {
 	apply = function(self, stack)
 		for i = 1, 6 * stack do
 			G.playing_card = (G.playing_card and G.playing_card + 1) or 1
-			local _s = pseudorandom_element({ "S", "H", "C", "D" }, pseudoseed("deadwood_suit"))
 			local _card = Card(
 				G.deck.T.x,
 				G.deck.T.y,
 				G.CARD_W,
 				G.CARD_H,
-				G.P_CARDS[_s .. "_A"],
+				G.P_CARDS["aij_suitless_aij_rankless"],
 				G.P_CENTERS["c_base"],
 				{ playing_card = G.playing_card }
 			)
-			_card.ability.deadwood_blank = true
-			_card:set_sprites(nil, _card.config.card)
 			_card:add_to_deck()
 			G.deck:emplace(_card)
 			table.insert(G.playing_cards, _card)
