@@ -36,7 +36,7 @@ local lucina = {
 				G.E_MANAGER:add_event(Event({
 					func = function()
 						card:juice_up(0.8, 0.8)
-						SMODS.destroy_cards(sliced_card, false, true)
+						SMODS.destroy_cards(sliced_card, { immediate = true })
 						play_sound("slice1", 0.96 + math.random() * 0.08)
 						if G.jokers.cards[my_pos + 1] then
 							local edition = poll_edition("lucina", nil, false, true)

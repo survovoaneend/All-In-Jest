@@ -46,7 +46,7 @@ local plain_packaging = {
 
 			for _ = 1, times do
 				if (card.ability.extra.mult - card.ability.extra.mult_decrease) <= 0 then
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 					return {
 						message = localize("k_aij_empty_ex"),
 						colour = G.C.FILTER,

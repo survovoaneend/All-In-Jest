@@ -41,7 +41,7 @@ local doctors_orders = {
 		end
 		if context.after and not context.blueprint then
 			if card.ability.extra.nine_tally == 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 				}

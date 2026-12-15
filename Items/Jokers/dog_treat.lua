@@ -32,7 +32,7 @@ local dog_treat = {
 		if context.end_of_round and context.game_over == false and context.main_eval then
 			if G.GAME.current_round.hands_played == 1 then
 				if not context.blueprint then
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 				end
 				return {
 					dollars = card.ability.extra.dollars,

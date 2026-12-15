@@ -38,7 +38,7 @@ local tumbler = {
 			and not context.blueprint
 		then
 			if card.ability.extra.Xmult - card.ability.extra.Xmult_loss <= 1 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_aij_empty_ex"),
 					colour = G.C.FILTER,

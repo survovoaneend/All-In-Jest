@@ -24,9 +24,16 @@ local adoring_joker = {
 		}
 	end,
 
+	update = function(self, card, dt)
+		if card and card.ability and mult then
+			card.ability.highest_mult = math.max(card.ability.highest_mult, mult)
+		end
+	end,
+
 	calculate = function(self, card, context)
 		-- BUG:
 		-- final_scoring_step isn't actually final
+		-- update method fixes this for balance effects, do we want Adoring to go after plasma?
 		if context.final_scoring_step and context.cardarea == G.jokers and not context.blueprint then
 			card.ability.highest_mult = math.max(card.ability.highest_mult, mult)
 			if card.ability.highest_mult > mult then

@@ -2,7 +2,7 @@ local gegenschein = {
 	object_type = "Consumable",
 	key = "gegenschein",
 	set = "Spectral",
-	pos = { x = 7, y = 2 },
+	pos = { x = 5, y = 0 },
 	cost = 4,
 	hidden = true,
 	soul_rate = 0.003,
@@ -12,7 +12,7 @@ local gegenschein = {
 	order = 102,
 	config = {},
 	-- no attributes yet, soulable objects not yet supported by SMODS
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card) end,
 	can_use = function(self, card)
 		for hand_key, hand_data in pairs(G.GAME.hands) do

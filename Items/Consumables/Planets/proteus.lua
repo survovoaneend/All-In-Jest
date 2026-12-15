@@ -14,7 +14,7 @@ local proteus_planet = {
 	config = { hand_type = "Straight Flush", moon = true },
 	chips = true,
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {

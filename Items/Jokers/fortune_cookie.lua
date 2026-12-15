@@ -64,7 +64,7 @@ local fortune_cookie = {
 			remaining_mod.num = 1
 			if not context.blueprint then
 				if (card.ability.extra.packs_remaining - 1) <= 0 then
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 					return {
 						message = localize("k_eaten_ex"),
 						colour = G.C.RED,

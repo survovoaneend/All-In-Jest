@@ -2,7 +2,7 @@ local trefle_spectral = {
 	object_type = "Consumable",
 	key = "trefle",
 	set = "Spectral",
-	pos = { x = 1, y = 4 },
+	pos = { x = 0, y = 0 },
 	cost = 4,
 	lite = true,
 	unlocked = true,
@@ -10,7 +10,7 @@ local trefle_spectral = {
 	order = 0.5,
 	config = {},
 	attributes = { "joker" },
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = { set = "Other", key = "reroll_joker" }
 		return { key = G.CONTROLLER.HID.controller and "c_aij_trefle_controller" or "c_aij_trefle" }

@@ -1,3 +1,29 @@
+local reverse_number_format = function(string_input)
+	if not string_input or type(string_input) ~= "string" then
+		return 0
+	end
+
+	local e_index = string.find(string_input, "e")
+	if e_index then
+		local sign = 1
+		if string.sub(string_input, 1, 1) == "-" then
+			sign = -1
+		end
+
+		local mantissa = string.sub(string_input, 1, e_index)
+		local fac = string.sub(string_input, e_index + 1)
+
+		return sign * (mantissa ^ fac)
+	elseif string.find(string_input, ",") then
+		local commaless_string_input = string.gsub(string_input, ",", "")
+		return tonumber(commaless_string_input)
+	else
+		return tonumber(string_input)
+	end
+
+	return 0
+end
+
 local calculate_crayon_rubbing_chips = function(card)
 	local chips = 0
 	if G.jokers then
@@ -20,9 +46,9 @@ local calculate_crayon_rubbing_chips = function(card)
 				local new_chips = 0 -- For dynatext check
 
 				-- If you want to sum each digit instead, use following regex: "%d"
-				local number_regex = "%d+"
+				local number_regex = "[%d*,*]*%.?%d+e?%d*"
 				for num in string.gmatch(text, number_regex) do
-					new_chips = new_chips + tonumber(num)
+					new_chips = new_chips + reverse_number_format(num)
 				end
 
 				-- Dynatext comes up as nothing in some situations
@@ -30,7 +56,7 @@ local calculate_crayon_rubbing_chips = function(card)
 				if new_chips == 0 then
 					text = retrieve_joker_text(right_joker)
 					for num in string.gmatch(text, number_regex) do
-						new_chips = new_chips + tonumber(num)
+						new_chips = new_chips + reverse_number_format(num)
 					end
 				end
 

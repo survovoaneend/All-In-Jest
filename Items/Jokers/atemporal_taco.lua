@@ -34,7 +34,7 @@ local atemporal_taco = {
 	calculate = function(self, card, context)
 		if context.end_of_round and context.game_over == false and context.main_eval and not context.blueprint then
 			if SMODS.pseudorandom_probability(card, "atemporal_taco", 1, card.ability.extra.odds) then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 				}

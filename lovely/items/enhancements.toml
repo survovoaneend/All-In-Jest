@@ -50,11 +50,15 @@ match_indent = true
 payload = '''
 elseif _c.key == 'm_aij_canvas' and specific_vars.front_hidden then full_UI_table.name = true
 elseif (card and card:should_hide_front()) then full_UI_table.name = true
-elseif (card and card.ability and card.ability.numbertaker_rankless) then
+elseif specific_vars.playing_card and (SMODS.has_no_rank(card) and not SMODS.has_no_suit(card)) then
     full_UI_table.name = {}
     localize{type = 'other', key = 'aij_suit_only_playing_card', set = 'Other', nodes = full_UI_table.name, vars = {localize(specific_vars.suit, 'suits_plural'), colours = {specific_vars.colour}}}
     full_UI_table.name = full_UI_table.name[1]
-elseif (card and card.ability and card.ability.deadwood_blank) then
+elseif specific_vars.playing_card and (not SMODS.has_no_rank(card) and SMODS.has_no_suit(card)) then
+    full_UI_table.name = {}
+    localize{type = 'other', key = 'aij_rank_only_playing_card', set = 'Other', nodes = full_UI_table.name, vars = {localize(specific_vars.value, 'ranks')}}
+    full_UI_table.name = full_UI_table.name[1]
+elseif specific_vars.playing_card and (SMODS.has_no_rank(card) and SMODS.has_no_suit(card)) then
     full_UI_table.name = {}
     localize{type = 'other', key = 'aij_blank_playing_card', set = 'Other', nodes = full_UI_table.name}
     full_UI_table.name = full_UI_table.name[1]

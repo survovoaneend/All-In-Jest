@@ -230,6 +230,7 @@ return {
 			k_aij_all_time = "All Time",
 			k_aij_disable_all = "Disable All",
 			run_select_aij_polychrome_settings = "Customize",
+			ph_aij_deck_preview_suitless = "Suitless",
 		},
 		v_dictionary = {
 			a_aij_exp_mult = "^#1# Mult",
@@ -387,6 +388,15 @@ return {
 			astral_grade_aij_prograde = "Prograde",
 			astral_grade_aij_retrograde = "Retrograde",
 			astral_grade_aij_omnigrade = "Omnigrade",
+		},
+		ranks = {
+			aij_rankless = "Rankless Cards", -- Should not be seen normally
+		},
+		suits_singular = {
+			aij_suitless = "Suitless", -- Should not be seen normally
+		},
+		suits_plural = {
+			aij_suitless = "Suitless", -- Should not be seen normally
 		},
 		poker_hands = {
 			["aij_Royal Flush"] = "Royal Flush",
@@ -2019,6 +2029,14 @@ return {
 					"When discarded, {C:green}#1# in #2#",
 					"chance to {C:attention}upgrade{} discarded",
 					"{C:attention}poker hand{} by {C:attention}#3#{} level",
+				},
+			},
+			m_aij_platinum = {
+				name = "Platinum Card",
+				text = {
+					"Gives {C:money}money{} equal to",
+					"{C:attention}rank{} when scored,",
+					"then {C:red}self destructs{}",
 				},
 			},
 			m_aij_memphis = {
@@ -5597,7 +5615,8 @@ return {
 				text = {
 					"Create a random {C:uncommon}Uncommon{}",
 					"Joker every {C:attention}#1#{} Jokers sold",
-					"{C:inactive}({C:attention}#2#{}{C:inactive}/#1#)",
+					"{C:inactive}(Must have room){}",
+					"{C:inactive}({C:attention}#2#{}{C:inactive}/#1#){}",
 				},
 			},
 			j_aij_pure_baseball_card = {
@@ -6627,7 +6646,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per {C:green}reroll{} in the Shop,",
-					"{C:attention}eaten{} after {C:attention}#4#{} rerolls",
+					"{C:red}self-destructs{} after {C:attention}#4#{} rerolls",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}){}",
 				},
 			},
@@ -6731,6 +6750,80 @@ return {
 					},
 				},
 			},
+			j_aij_double_sundae_1 = {
+				name = "Double Sundae",
+				text = {
+					{
+						"{C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult",
+					},
+					{
+						"{C:attention}Partly{} consumed after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
+			j_aij_double_sundae_2 = {
+				name = "Double Sundae",
+				text = {
+					{
+						"{C:chips}+#1#{} Chips,",
+						"Earn {C:money}$#3#{} at end of {C:attention}round",
+					},
+					{
+						"{C:attention}Partly{} consumed after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
+			j_aij_double_sundae_3 = {
+				name = "Double Sundae",
+				text = {
+					{
+						"{C:mult}+#2#{} Mult,",
+						"Earn {C:money}$#3#{} at end of {C:attention}round",
+					},
+					{
+						"{C:attention}Partly{} consumed after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
+			j_aij_sundae_1 = {
+				name = "Sundae",
+				text = {
+					{
+						"{C:chips}+#1#{} Chips",
+					},
+					{
+						"{C:attention}Consumed{} after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
+			j_aij_sundae_2 = {
+				name = "Sundae",
+				text = {
+					{
+						"{C:mult}+#2#{} Mult",
+					},
+					{
+						"{C:attention}Consumed{} after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
+			j_aij_sundae_3 = {
+				name = "Sundae",
+				text = {
+					{
+						"Earn {C:money}$#3#{} at end of {C:attention}round",
+					},
+					{
+						"{C:attention}Consumed{} after {C:attention}#4#",
+						"Rounds",
+					},
+				},
+			},
 			j_aij_identity_theif = {
 				name = "Identity Theif",
 				text = {
@@ -6776,80 +6869,6 @@ return {
 				name = "Scarecrow",
 				text = {
 					"",
-				},
-			},
-			j_aij_double_sundae_1 = {
-				name = "Double Sundae",
-				text = {
-					{
-						"{C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult",
-					},
-					{
-						"{C:attention}Partly{} consumed after {C:attention}#3#",
-						"Rounds",
-					},
-				},
-			},
-			j_aij_double_sundae_2 = {
-				name = "Double Sundae",
-				text = {
-					{
-						"{C:chips}+#1#{} Chips,",
-						"Earn {C:money}$#2#{} at end of {C:attention}round",
-					},
-					{
-						"{C:attention}Partly{} consumed after {C:attention}#3#",
-						"Rounds",
-					},
-				},
-			},
-			j_aij_double_sundae_3 = {
-				name = "Double Sundae",
-				text = {
-					{
-						"{C:mult}+#1#{} Mult,",
-						"Earn {C:money}$#2#{} at end of {C:attention}round",
-					},
-					{
-						"{C:attention}Partly{} consumed after {C:attention}#3#",
-						"Rounds",
-					},
-				},
-			},
-			j_aij_sundae_1 = {
-				name = "Sundae",
-				text = {
-					{
-						"{C:chips}+#1#{} Chips",
-					},
-					{
-						"{C:attention}Consumed{} after {C:attention}#2#",
-						"Rounds",
-					},
-				},
-			},
-			j_aij_sundae_2 = {
-				name = "Sundae",
-				text = {
-					{
-						"{C:mult}+#1#{} Mult",
-					},
-					{
-						"{C:attention}Consumed{} after {C:attention}#2#",
-						"Rounds",
-					},
-				},
-			},
-			j_aij_sundae_3 = {
-				name = "Sundae",
-				text = {
-					{
-						"Earn {C:money}$#1#{} at end of {C:attention}round",
-					},
-					{
-						"{C:attention}Consumed{} after {C:attention}#2#",
-						"Rounds",
-					},
 				},
 			},
 			j_aij_elder = {
@@ -7312,8 +7331,9 @@ return {
 			j_aij_quantum_foam = {
 				name = "Quantum Foam",
 				text = {
-					"{C:attention}Unenhanced{} cards have a",
-					"{C:green}#1# in #2#{} chance to {C:attention}retrigger",
+					"{C:attention}Unenhanced{} cards have",
+					"a {C:green}#1# in #2#{} chance to",
+					"{C:attention}retrigger{} when {C:attention}scored{}",
 				},
 			},
 			j_aij_bon_vivant = {
@@ -11233,7 +11253,7 @@ return {
 				name = "The Veiled Lamp",
 				text = {
 					"Enhances {C:attention}#1#{} selected",
-					"card into a",
+					"card into an",
 					"{C:attention}#2#{}",
 				},
 			},
@@ -11310,12 +11330,36 @@ return {
 					"{C:inactive}(Currently {C:money}$#3#{C:inactive} - #4#)",
 				},
 			},
+			c_aij_dazzling_light = {
+				name = "Dazzling Light",
+				text = {
+					"Enhances {C:attention}#1#{} selected",
+					"card into a",
+					"{C:attention}#2#{}",
+				},
+			},
 			c_aij_rising_dead = {
 				name = "The Rising of the Dead",
 				text = {
 					"Select {C:attention}#1#{} cards, give the",
 					"{C:attention}left{} card the {C:attention}Enhancement",
 					"and {C:attention}Seal{} of the {C:attention}right",
+				},
+			},
+			c_aij_crown_magi = {
+				name = "Crown of the Magi",
+				text = {
+					"Add {C:money}$#1#{} of {C:attention}sell value",
+					"to each owned {C:attention}Joker{}",
+				},
+			},
+			c_aij_crocodile = {
+				name = "Crocodile",
+				text = {
+					"Convert {C:attention}#1#{} selected",
+					"card into a copy of the",
+					"last card that a {C:attention}tarot{}",
+					"card was used on.",
 				},
 			},
 			c_aij_broken_fate = {
@@ -11572,6 +11616,11 @@ return {
 			aij_suit_only_playing_card = {
 				text = {
 					" {V:1}#1# ",
+				},
+			},
+			aij_rank_only_playing_card = {
+				text = {
+					" #1# Card ",
 				},
 			},
 			aij_blank_playing_card = {

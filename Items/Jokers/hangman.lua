@@ -104,7 +104,7 @@ local hangman = {
 						}))
 					end
 
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 					return {
 						message = localize("k_plus_tarot"),
 						colour = G.C.SECONDARY_SET.Tarot,

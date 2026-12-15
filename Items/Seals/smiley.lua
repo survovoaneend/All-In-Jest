@@ -7,8 +7,8 @@ local smiley = {
 		},
 	},
 	attributes = { "on_destroy", "editions", "joker" },
-	atlas = "enhancements_atlas",
-	pos = { x = 7, y = 2 },
+	atlas = "seals_atlas",
+	pos = { x = 0, y = 0 },
 	badge_colour = HEX("83b8c0"),
 	order = 0,
 	loc_vars = function(self, info_queue, card)

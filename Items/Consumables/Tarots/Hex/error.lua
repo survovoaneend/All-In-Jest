@@ -2,7 +2,7 @@ local error = {
 	object_type = "Consumable",
 	key = "error",
 	set = "aij_hex_tarot",
-	pos = { x = 0, y = 8 },
+	pos = { x = 0, y = 4 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_tarot_hex"), HEX("4f6367"), G.C.WHITE, 1.2)
 	end,
@@ -15,7 +15,7 @@ local error = {
 	order = 501,
 	config = { max_highlight = 5 },
 	attributes = { "modify_card", "chaotic" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = { set = "Other", key = "aij_jest_chaotic_card", vars = { 1.5 } }
 		return {

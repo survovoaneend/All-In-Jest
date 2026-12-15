@@ -33,7 +33,7 @@ local phoney_baloney = {
 		if context.reroll_shop and not context.blueprint and not G.aij_phoney_baloney_triggered then
 			G.aij_phoney_baloney_triggered = true
 			if card.ability.extra.rerolls_remaining <= 1 and context.cost == 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.FILTER,

@@ -35,7 +35,7 @@ local corndog = {
 					message = localize("k_aij_change_ex"),
 					func = function()
 						if card.ability.extra.hands <= 0 then
-							SMODS.destroy_cards(card, nil, nil, true)
+							SMODS.destroy_cards(card, { pinch_anim = true })
 							card_eval_status_text(card, "extra", nil, nil, nil, {
 								message = localize("k_eaten_ex"),
 								colour = G.C.RED,

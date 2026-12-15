@@ -45,7 +45,7 @@ local silly_sausage = {
 	calculate = function(self, card, context)
 		if context.ending_shop then
 			if card.ability.extra.current_discount - card.ability.extra.discount_loss <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.RED,

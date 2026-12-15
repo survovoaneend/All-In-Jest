@@ -30,7 +30,7 @@ local cheerio = {
 		if context.reroll_shop and not context.blueprint then
 			card.ability.extra.chips = card.ability.extra.chips - context.cost
 			if card.ability.extra.chips <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.RED,

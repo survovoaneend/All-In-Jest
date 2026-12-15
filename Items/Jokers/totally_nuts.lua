@@ -35,7 +35,7 @@ local totally_nuts = {
 						nil,
 						{ message = localize("k_eaten_ex"), colour = G.C.FILTER }
 					)
-					SMODS.destroy_cards(card, nil, nil, true)
+					SMODS.destroy_cards(card, { pinch_anim = true })
 				end
 			end
 		end

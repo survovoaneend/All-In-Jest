@@ -2,7 +2,7 @@ local dark_star = {
 	object_type = "Consumable",
 	key = "dark_star",
 	set = "Planet",
-	pos = { x = 7, y = 1 },
+	pos = { x = 7, y = 0 },
 	set_card_type_badge = function(self, card, badges)
 		badges[#badges + 1] = create_badge(localize("k_star_q"), G.C.SECONDARY_SET.Planet, G.C.WHITE, 1.2)
 	end,
@@ -13,7 +13,7 @@ local dark_star = {
 	order = 34,
 	config = {},
 	attributes = { "hand_type", "hand_level", "space" },
-	atlas = "consumable_atlas",
+	atlas = "planet_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {},

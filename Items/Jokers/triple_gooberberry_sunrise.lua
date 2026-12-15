@@ -36,15 +36,9 @@ local triple_gooberberry_sunrise = {
 			}
 		end
 
-		if
-			context.end_of_round
-			and context.game_over == false
-			and context.main_eval
-			and not context.blueprint
-			and context.beat_boss
-		then
+		if context.ante_change and context.ante_change > 0 and not context.blueprint then
 			if card.ability.extra.antes_remaining - 1 <= 0 then
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_eaten_ex"),
 					colour = G.C.FILTER,

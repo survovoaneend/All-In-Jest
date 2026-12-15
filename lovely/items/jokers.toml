@@ -15,30 +15,14 @@ pattern = '''
 card.lucky_trigger = nil
 '''
 payload = '''
-local bullet_kings = SMODS.find_card('j_aij_bullet_king')
-if next(bullet_kings) and context.cardarea == G.play and card:get_id() == 13 then
-    context.cardarea = G.hand
-    card.bullet_king = bullet_kings[1]
-    SMODS.score_card(card, context)
-    context.cardarea = G.play
-end
--- For Bouffon
-if next(SMODS.find_card("j_aij_bouffon")) and context.cardarea == G.deck then
-    for k, v in pairs(SMODS.find_card("j_aij_bouffon")) do
-        for i = 1, v.ability.extra.cards do
-            local bouf_card = G.deck.cards[#G.deck.cards-(v.ability.extra.cards-i)]
-            if bouf_card and bouf_card == card then
-                context.cardarea = G.hand
-                SMODS.score_card(card, context)
-                context.cardarea = G.deck
-            end
-        end
+do
+    local bullet_kings = SMODS.find_card('j_aij_bullet_king')
+    if next(bullet_kings) and context.cardarea == G.play and card:get_id() == 13 then
+        context.cardarea = G.hand
+        card.bullet_king = bullet_kings[1]
+        SMODS.score_card(card, context)
+        context.cardarea = G.play
     end
-end
-if card.seal and card.seal == 'aij_eye' and context.cardarea == G.deck then
-    context.cardarea = G.hand
-    SMODS.score_card(card, context)
-    context.cardarea = G.deck
 end
 if next(SMODS.find_card("j_aij_ninja")) and context.cardarea == G.play and not context.j_aij_ninja_triggered and #context.scoring_hand > 1 then
     for k, v in pairs(SMODS.find_card("j_aij_ninja")) do
@@ -224,6 +208,25 @@ if card.config.center.set == 'Spectral' and next(SMODS.find_card("j_aij_dark_mag
             return true
         end
     }))
+end
+if card.config.center.set == 'Tarot' then 
+    if #G.hand.highlighted > 0 then
+        local affected_card = G.hand.highlighted[#G.hand.highlighted]
+        G.E_MANAGER:add_event(Event({
+            trigger = 'immediate',
+            func = function()
+                G.E_MANAGER:add_event(Event({
+                    trigger = 'immediate',
+                    func = function()
+                        G.GAME.all_in_jest.last_taroted_card = affected_card:save()
+                        G.GAME.all_in_jest.last_taroted_card.facing = "front"
+                        return true
+                    end
+                }))
+                return true
+            end
+        }))
+    end
 end
 '''
 
@@ -923,28 +926,6 @@ position = "after"
 match_indent = true
 payload = ''',
 (G.GAME.aij_tag_rerolls and G.GAME.aij_tag_rerolls > 0) and UIBox_button({label = {localize('b_aij_reroll_tags'), localize('$')..(G.GAME.current_round.reroll_cost or 5)}, button = "aij_reroll_tag", func = 'aij_reroll_tag_button'}) or nil,
-'''
-
-# Numbertaker (1/1)
-# Set rankless status when copying card
-# copy_card() (before setting sprites)
-[[patches]]
-[patches.pattern]
-target = "functions/common_events.lua"
-pattern = "if new_card.ability and (new_card.ability.set == 'Default' or new_card.ability.set == 'Enhanced') then"
-position = "before"
-match_indent = true
-payload = '''
-if other.ability.numbertaker_rankless and other.config.card then
-    new_card.ability.numbertaker_rankless = true
-    if new_card.base.nominal > 0 then new_card.base.nominal = 1 end
-    new_card:set_sprites(nil, other.config.card)
-end
-if other.ability.deadwood_blank and other.config.card then
-    new_card.ability.deadwood_blank = true
-    if new_card.base.nominal > 0 then new_card.base.nominal = 1 end
-    new_card:set_sprites(nil, other.config.card)
-end
 '''
 
 # The Mermaid Booster pack discard (1/2)

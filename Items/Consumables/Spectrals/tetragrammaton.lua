@@ -25,14 +25,14 @@ local tetragrammaton = {
 	object_type = "Consumable",
 	key = "tetragrammaton",
 	set = "Spectral",
-	pos = { x = 6, y = 4 },
+	pos = { x = 7, y = 0 },
 	cost = 4,
 	unlocked = true,
 	discovered = false,
 	order = 1,
 	config = { extra_cards = 4 },
 	attributes = { "generation", "playing_card", "choice" },
-	atlas = "consumable_atlas",
+	atlas = "spectral_atlas",
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra_cards } }
 	end,

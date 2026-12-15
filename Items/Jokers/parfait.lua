@@ -54,7 +54,7 @@ local parfait = {
 					})
 				end
 
-				SMODS.destroy_cards(card, nil, nil, true)
+				SMODS.destroy_cards(card, { pinch_anim = true })
 				return {
 					message = localize("k_melted_ex"),
 				}

@@ -29,7 +29,7 @@ local gelato = {
 
 	calculate = function(self, card, context)
 		if context.after and not context.blueprint and G.GAME.current_round.hands_played > 0 then
-			SMODS.destroy_cards(card, nil, nil, true)
+			SMODS.destroy_cards(card, { pinch_anim = true })
 			return {
 				message = localize("k_melted_ex"),
 				colour = G.C.RED,

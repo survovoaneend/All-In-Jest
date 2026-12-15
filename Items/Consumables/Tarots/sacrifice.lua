@@ -2,14 +2,14 @@ local sacrifice = {
 	object_type = "Consumable",
 	key = "sacrifice",
 	set = "Tarot",
-	pos = { x = 14, y = 2 },
+	pos = { x = 0, y = 2 },
 	cost = 3,
 	unlocked = true,
 	discovered = false,
-	order = 11,
+	order = 12,
 	config = { max_highlighted = 1 },
 	attributes = { "generation", "destroy_card", "playing_card", "enhancements" },
-	atlas = "consumable_atlas",
+	atlas = "tarot_atlas",
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {
@@ -28,7 +28,7 @@ local sacrifice = {
 		end
 	end,
 	use = function(self, card)
-		SMODS.destroy_cards(G.hand.highlighted, nil, true)
+		SMODS.destroy_cards(G.hand.highlighted, { immediate = true })
 		G.E_MANAGER:add_event(Event({
 			func = function()
 				local front = pseudorandom_element(G.P_CARDS, pseudoseed("sacrifice"))

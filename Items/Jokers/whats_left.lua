@@ -24,10 +24,14 @@ local whats_left = {
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		if card.config.center.key == "j_aij_whats_left" then
-			_ = All_in_Jest.multi_copier.loc_vars(self, info_queue, card)
+		if card.fake_card then
+			return { vars = { card.ability["j_aij_whats_left"].copy_limit } }
+		else
+			if card.config.center.key == "j_aij_whats_left" then
+				_ = All_in_Jest.multi_copier.loc_vars(self, info_queue, card)
+			end
+			return { vars = { card.ability[card.config.center.key].copy_limit } }
 		end
-		return { vars = { card.ability[card.config.center.key].copy_limit } }
 	end,
 
 	set_ability = function(self, card, initial, delay_sprites)
