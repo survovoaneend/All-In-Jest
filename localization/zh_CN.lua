@@ -1,3 +1,5 @@
+-- All in Jest zh_CN localization
+-- Updated: 2026-12-17, for All in Jest 0.8.0a (main as of 2026-12-16)
 return {
 	misc = {
 		dictionary = {
