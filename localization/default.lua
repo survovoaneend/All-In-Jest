@@ -7905,6 +7905,14 @@ return {
 					},
 				},
 			},
+			j_aij_banana_for_scale = {
+				name = "Banana for Scale",
+				text = {
+					"When {C:attention}Blind{} is selected",
+					"create a {C:dark_edition}Negative",
+					"Ephemeral {C:attention}Food Joker"
+				},
+			},
 			j_aij_earl = {
 				name = "Earl",
 				text = {
@@ -8657,13 +8665,18 @@ return {
 			j_aij_war_mask = {
 				name = "War Mask",
 				text = {
-					"",
+					"{C:attention}Face{} cards {C:attention}held in hand",
+					"at end of round trigger",
+					"their {C:red}on-destroy{} effects",
+					"but are not {C:red}destroyed",
 				},
 			},
 			j_aij_abuse_joker = {
 				name = "Abuse Joker",
 				text = {
-					"",
+					"{C:red}Random effects{} always",
+					"target the {C:attention}Joker{} to",
+					"the right",
 				},
 			},
 			j_aij_glassblower = {
@@ -12092,14 +12105,14 @@ return {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round",
+					"end of {C:attention}round"
 				},
 			},
 			aij_ephemeral = {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round",
+					"end of {C:attention}round"
 				},
 			},
 			-- (not a sticker but treated as such)
