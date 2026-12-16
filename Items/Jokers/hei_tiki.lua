@@ -37,6 +37,7 @@ local hei_tiki = {
 					ref_value = "xmult",
 					scalar_value = "xmult_mod",
 				})
+				return nil, true
 			end
 		end
 		if context.joker_main then
