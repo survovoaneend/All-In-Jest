@@ -21,7 +21,7 @@ local banana_for_scale = {
 		return {}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.setting_blind then
 			local attempts = 0
 			local food_pool = {}
