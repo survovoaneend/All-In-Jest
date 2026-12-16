@@ -12092,14 +12092,14 @@ return {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			aij_ephemeral = {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			-- (not a sticker but treated as such)
