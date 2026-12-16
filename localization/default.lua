@@ -377,6 +377,8 @@ return {
 			aij_club = "Club",
 			aij_face = "Face",
 			aij_bomb = "Bomb",
+			aij_ephemeral = "Ephemeral",
+			aij_pc_ephemeral = "Ephemeral",
 			-- Seals
 			aij_smiley_seal = "Smiley Seal",
 			aij_melted_seal = "Melted Seal",
@@ -8534,7 +8536,10 @@ return {
 			j_aij_conspiracy_board = {
 				name = "Conspiracy Board",
 				text = {
-					"",
+					"The {C:attention}Joker{} to the left is",
+					"considered itself and a",
+					"copy of the {C:attention}Joker{} to the",
+					"right",
 				},
 			},
 			j_aij_shapes = {
@@ -12081,6 +12086,20 @@ return {
 					"{C:red}Destroys{} itself and",
 					"adjacent cards after",
 					"hand is played",
+				},
+			},
+			aij_pc_ephemeral = {
+				name = "Ephemeral",
+				text = {
+					"{C:red}Disappears{} at the",
+					"end of {C:attention}round"
+				},
+			},
+			aij_ephemeral = {
+				name = "Ephemeral",
+				text = {
+					"{C:red}Disappears{} at the",
+					"end of {C:attention}round"
 				},
 			},
 			-- (not a sticker but treated as such)
