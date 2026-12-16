@@ -1210,7 +1210,7 @@ return {
 			bl_aij_the_wine = {
 				name = "葡萄酒",
 				text = {
-					"打出或弃置牌时，",
+					"打出或弃置牌时",
 					"随机弃置牌组中一张牌",
 				},
 			},
@@ -1645,7 +1645,7 @@ return {
 			bl_aij_the_seed_GL = {
 				name = "种子",
 				text = {
-					"下个底注变为{C:attention}小盲注{}、",
+					"下个底注变为{C:attention}小盲注{}",
 					"{C:attention}Boss盲注{}和{C:attention}摊牌盲注",
 				},
 			},
@@ -1835,6 +1835,14 @@ return {
 					"{C:attention}#3#{}级",
 				},
 			},
+			m_aij_platinum = {
+				name = "铂金卡",
+				text = {
+					"计分时给予等同于其{C:attention}点数{}的",
+					"{C:money}金钱{}，随后",
+					"{C:red}自我摧毁{}",
+				},
+			},
 			m_aij_memphis = {
 				name = "孟菲斯牌",
 				text = {
@@ -1890,8 +1898,7 @@ return {
 			v_aij_sticker_sheet = {
 				name = "贴纸集",
 				text = {
-					"{C:attention}削减{C:red}负面{C:attention}贴纸",
-					"的效果",
+					"降低{C:red}负面{C:attention}贴纸{}的效果",
 				},
 			},
 			v_aij_polkadot = {
@@ -2029,22 +2036,22 @@ return {
 			j_aij_nevernamed_credits_joker = {
 				name = "Nevernamed",
 				text = {
-					"{C:inactive}\"This space intentionally",
-					"{C:inactive}left blank\"",
+					"{C:inactive}\"本页",
+					"{C:inactive}有意留白\"",
 				},
 			},
 			j_aij_survivalaren_credits_joker = {
 				name = "Survivalaren",
 				text = {
-					"{C:inactive}\"Take it sleazy\"",
+					"{C:inactive}\"悠着点儿，松着来\"",
 				},
 			},
 			j_aij_rattling_snow_credits_joker = {
 				name = "RattlingSnow353",
 				text = {
-					"{C:inactive}\"Jack of all trades, master of",
-					"{C:inactive}none, though oftentimes better",
-					"{C:inactive}than a master of one.\"",
+					"{C:inactive}\"样样通，样样松，",
+					"{C:inactive}却常胜过",
+					"{C:inactive}只精一门的人。\"",
 				},
 			},
 			j_aij_jumbocarrot_credits_joker = {
@@ -2056,8 +2063,8 @@ return {
 			j_aij_heavenbrand_credits_joker = {
 				name = "HEAVENBRAND",
 				text = {
-					"{C:inactive}\"As they say in France,",
-					"{C:inactive}'I'll take two.'\"",
+					"{C:inactive}\"法国人怎么说来着——",
+					"{C:inactive}'给我来两份。'\"",
 				},
 			},
 			j_aij_flying_ace = {
@@ -2097,7 +2104,7 @@ return {
 				name = "记忆卡",
 				text = {
 					"若本回合第一手牌",
-					"恰好为{C:attention}1{}张，",
+					"恰好为{C:attention}1{}张",
 					"则在之后的盲注中",
 					"{C:attention}优先抽到{}该牌",
 					"{C:inactive}（只能储存一张牌）",
@@ -2123,9 +2130,9 @@ return {
 			j_aij_handsome_joker = {
 				name = "帅小丑",
 				text = {
-					"{C:attention}完整牌组{}中",
-					"每有一张{C:attention}#2#",
-					"获得{X:mult,C:white}X#1#{}倍率",
+					"完整牌组中每有一张{C:attention}#2#{}",
+					"便获得{X:mult,C:white}X#1#{}倍率",
+					"{C:inactive}（牌不会变化）{}",
 					"{C:inactive}（当前为{X:mult,C:white}X#3#{C:inactive}倍率）",
 				},
 			},
@@ -2149,7 +2156,7 @@ return {
 				name = "小恶魔",
 				text = {
 					"{C:attention}跳过盲注{}后",
-					"生成一个{C:attention}标准{}，{C:tarot}吊饰{}，",
+					"生成一个{C:attention}标准{}，{C:tarot}吊饰{}",
 					"{C:planet}流星{}，{C:spectral}空灵{}或{C:red}小丑{C:attention}标签",
 				},
 			},
@@ -2201,8 +2208,8 @@ return {
 			j_aij_rummikub = {
 				name = "拉密",
 				text = {
-					"{C:attention}Boss盲注{}被{C:red}击败{}时，",
-					"创建一张自选{C:attention}点数{}、",
+					"{C:attention}Boss盲注{}被{C:red}击败{}时",
+					"创建一张自选{C:attention}点数{}",
 					"{C:attention}花色{}和{C:attention}增强{}的",
 					"游戏牌，并加入牌组",
 				},
@@ -2219,7 +2226,7 @@ return {
 			j_aij_ultrasound = {
 				name = "超声波",
 				text = {
-					"选择{C:attention}补充包{}时，",
+					"选择{C:attention}补充包{}时",
 					"可以看到其中一个内容",
 				},
 			},
@@ -2260,9 +2267,8 @@ return {
 			j_aij_slippery_when_wet = {
 				name = "湿滑",
 				text = {
-					"计分牌给予等同于",
+					"计分牌给予的{C:chips}筹码{}等同于",
 					"{C:attention}相邻{}牌{C:attention}点数之和",
-					"的{C:chips}筹码",
 				},
 			},
 			j_aij_founding_father = {
@@ -2310,9 +2316,8 @@ return {
 			j_aij_public_bathroom = {
 				name = "公共厕所",
 				text = {
-					"打出的{C:attention}同花{}中",
-					"每有一张计分的{C:attention}2",
-					"本牌获得{C:mult}+#1#{}倍率",
+					"打出的{C:attention}同花{}中每有一张计分的",
+					"{C:attention}2{}，本牌便获得{C:mult}+#1#{}倍率",
 					"{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）",
 				},
 			},
@@ -2395,10 +2400,9 @@ return {
 			j_aij_word_art = {
 				name = "文字艺术",
 				text = {
-					"{X:mult,C:white}X1{}倍率",
-					"出牌中每有一张",
-					"{C:attention}A{}，{C:attention}K{}，{C:attention}Q{}或{C:attention}J",
-					"额外累加{X:mult,C:white}X#1#{}倍率",
+					"出牌中每有一张{C:attention}A{}、{C:attention}K{}",
+					"{C:attention}Q{}或{C:attention}J{}",
+					"给予{X:mult,C:white}X#1#{}倍率",
 				},
 			},
 			j_aij_atom = {
@@ -2456,10 +2460,10 @@ return {
 				},
 			},
 			j_aij_square_eyes = {
-				name = "四眼仔",
+				name = "方眼仔",
 				text = {
-					"出牌中每有一张{C:attention}4",
 					"计分的{C:attention}4{}给予{C:mult}+#1#{}倍率",
+					"出牌中每有一张{C:attention}4",
 				},
 			},
 			j_aij_punk_joker = {
@@ -2517,7 +2521,7 @@ return {
 				name = "呆呆肠",
 				text = {
 					"{C:green}重掷{}花费{C:money}-$#1#",
-					"回合结束时{C:attention}减少{C:money}$#2#",
+					"离开商店后{C:attention}减少{C:money}$#2#",
 				},
 			},
 			j_aij_joker_baby = {
@@ -2627,7 +2631,7 @@ return {
 			j_aij_nature_tapes = {
 				name = "自然录音带",
 				text = {
-					"使用{C:mult}倍率{}型{C:planet}星球牌{}时，",
+					"使用{C:mult}倍率{}型{C:planet}星球牌{}时",
 					"本小丑获得{X:mult,C:white}X#1#{}倍率",
 					"{C:inactive}（当前{X:mult,C:white}X#2#{}{C:inactive}倍率）",
 				},
@@ -2641,6 +2645,8 @@ return {
 				},
 			},
 			j_aij_oil_and_water = {
+				name = "油水不容",
+
 				name = "油与水",
 				text = {
 					"",
@@ -2650,7 +2656,7 @@ return {
 				name = "大耳朵",
 				text = {
 					"计分{C:attention}偶数{}牌时本小丑",
-					"获得{C:chips}+#2#{}筹码，",
+					"获得{C:chips}+#2#{}筹码",
 					"计分{C:attention}奇数{}牌时",
 					"{C:red}-#3#{}筹码",
 					"{C:inactive}（当前{C:chips}+#1#{}{C:inactive}筹码）",
@@ -2695,13 +2701,17 @@ return {
 				},
 			},
 			j_aij_cloudwatching = {
+				name = "看云识天",
+
 				name = "看云",
 				text = {
 					"跳过{C:attention}盲注{}时",
-					"{C:attention}+#1#{}个标签选择",
+					"标签可{C:attention}+#1#{}选",
 				},
 			},
 			j_aij_line_in_the_sand = {
+				name = "划地为界",
+
 				name = "沙中画",
 				text = {
 					"{C:attention}弃掉{}的牌不会洗回{C:attention}牌组",
@@ -2722,6 +2732,8 @@ return {
 				},
 			},
 			j_aij_bad_apple = {
+				name = "一颗烂苹果",
+
 				name = "坏苹果",
 				text = {
 					"计分的{C:attention}牌型{}同时包含",
@@ -2732,11 +2744,10 @@ return {
 				},
 			},
 			j_aij_dim_bulb = {
-				name = "昏暗灯泡",
+				name = "脑子瓦特",
 				text = {
-					"没有{C:uncommon}罕见{}或",
-					"{C:red}稀有{C:attention}小丑牌{}时",
-					"{X:mult,C:white}X#1#{}倍率",
+					"若没有{C:uncommon}罕见{}或{C:red}稀有{}小丑牌",
+					"则{X:mult,C:white}X#1#{}倍率",
 				},
 			},
 			j_aij_blood_artist = {
@@ -2890,6 +2901,8 @@ return {
 				},
 			},
 			j_aij_mute_joker = {
+				name = "失声",
+
 				name = "无言小丑",
 				text = {
 					"本回合首次打出{C:attention}#1#{}后",
@@ -2907,8 +2920,7 @@ return {
 			j_aij_pinhead = {
 				name = "钉子头",
 				text = {
-					"若{C:attention}首次出牌",
-					"即击败{C:attention}盲注",
+					"若只用{C:attention}一手牌{}击败盲注",
 					"获得{C:money}$#1#",
 				},
 			},
@@ -2956,10 +2968,12 @@ return {
 				},
 			},
 			j_aij_tumbler = {
+				name = "摇摇欲坠",
+
 				name = "不倒翁",
 				text = {
-					"{X:mult,C:white}X#1#{}倍率，盲注期间",
-					"有牌被{C:attention}选中{}时",
+					"{X:mult,C:white}X#1#{}倍率",
+					"盲注期间有牌被{C:attention}选中{}时",
 					"失去{X:mult,C:white}X#2#{}倍率",
 				},
 			},
@@ -2972,6 +2986,8 @@ return {
 				},
 			},
 			j_aij_mixel_perfect = {
+				name = "像素级奇",
+
 				name = "半码遮面",
 				text = {
 					"{C:attention}计分牌{}为{C:attention}奇数{}张时",
@@ -2989,15 +3005,15 @@ return {
 			j_aij_j_file = {
 				name = "J档案",
 				text = {
-					"{C:attention}回合{}开始时，",
+					"{C:attention}回合{}开始时",
 					"从你的{C:attention}牌组{}中",
 					"搜索{C:attention}#1#{}张牌加入手牌",
 				},
 			},
 			j_aij_bumper_sticker = {
-				name = "保险杠小丑",
+				name = "车尾贴",
 				text = {
-					"打出的{C:attention}牌{}在计分时",
+					"打出的{C:attention}牌{}计分时",
 					"永久获得{C:mult}+#1#{}倍率",
 				},
 			},
@@ -3011,6 +3027,8 @@ return {
 				},
 			},
 			j_aij_dead_president = {
+				name = "死人头",
+
 				name = "先总统",
 				text = {
 					"售出{C:attention}本牌{}后",
@@ -3019,19 +3037,21 @@ return {
 				},
 			},
 			j_aij_second_tier_meme = {
+				name = "过气梗",
+
 				name = "二线梗",
 				text = {
 					"若本手牌是你的",
-					"{C:attention}第二常打出{}的牌型，",
+					"{C:attention}第二常打出{}的牌型",
 					"{C:attention}重复触发{}所有计分牌",
 					"{C:inactive}（当前：{C:attention}#1#{C:inactive}）",
 				},
 			},
 			j_aij_teeny_joker = {
-				name = "小小小丑",
+				name = "小不点",
 				text = {
-					"若出牌仅包含{C:attention}2",
-					"{C:chips}+#1#{}筹码",
+					"若出牌仅包含{C:attention}2{}",
+					"则{C:chips}+#1#{}筹码",
 				},
 			},
 			j_aij_clowns_on_parade = {
@@ -3106,29 +3126,30 @@ return {
 			j_aij_party_streamers = {
 				name = "派对彩带",
 				text = {
-					"若回合{C:attention}首次出牌",
-					"仅{C:attention}1{}张且无{C:attention}蜡封",
-					"则其获得{C:red}红色{}，{C:blue}蓝色{}",
-					"或{C:money}金色{C:attention}蜡封",
+					"若回合{C:attention}首次出牌{}仅为{C:attention}1{}张",
+					"且没有{C:attention}蜡封{}，则它获得",
+					"{C:red}红色{}、{C:blue}蓝色{}或{C:money}金色{}",
+					"{C:attention}蜡封",
 				},
 			},
 			j_aij_kilroy = {
 				name = "到此一游",
 				text = {
-					"{C:money}售出{}时，使本牌的",
-					"{C:chips}筹码{}数{C:attention}翻倍",
+					"{C:attention}售出{}本牌时，其{C:chips}筹码{}翻倍",
 					"{C:inactive}（当前为{C:chips}+#1#{C:inactive}筹码）",
 				},
 			},
 			j_aij_janus = {
 				name = "雅努斯",
 				text = {
-					"{C:attention}人头牌{}上的{C:attention}版本{}、",
+					"{C:attention}人头牌{}上的{C:attention}版本{}",
 					"{C:attention}增强{}和{C:attention}蜡封{}的",
 					"效果{C:green}翻倍",
 				},
 			},
 			j_aij_honker = {
+				name = "大鼻子",
+
 				name = "鸣笛者",
 				text = {
 					"每当一张{C:attention}倍率牌{}计分时",
@@ -3367,6 +3388,8 @@ return {
 				},
 			},
 			j_aij_gnasher = {
+				name = "獠牙",
+
 				name = "咬咬",
 				text = {
 					"{B:1,C:white,s:0.8}可激活能力",
@@ -3422,7 +3445,7 @@ return {
 			j_aij_tonpraten = {
 				name = "空谈",
 				text = {
-					"{C:mult}+#1#{}倍率，",
+					"{C:mult}+#1#{}倍率",
 					"始终{C:attention}最后触发",
 				},
 			},
@@ -3451,11 +3474,11 @@ return {
 				},
 			},
 			j_aij_pigpen = {
-				name = "猪圈",
+				name = "猪圈密码",
 				text = {
-					"给予等同于该{C:attention}牌型",
-					"已打出次数乘以{C:attention}等级{}的",
-					"{C:chips}筹码",
+					"给予的{C:chips}筹码{}等同于",
+					"该{C:attention}牌型{}已打出的次数",
+					"乘以其{C:attention}等级",
 				},
 			},
 			j_aij_cyclops = {
@@ -3565,9 +3588,9 @@ return {
 			j_aij_enraging_photo = {
 				name = "咆哮照片",
 				text = {
-					"若本回合有任何{C:attention}小丑、",
+					"若本回合有任何{C:attention}小丑",
 					"{C:attention}消耗牌{}或{C:attention}游戏牌",
-					"被{C:money}出售{}或{C:red}摧毁，",
+					"被{C:money}出售{}或{C:red}摧毁",
 					"则{X:mult,C:white}X#1#{}倍率",
 					"{C:inactive}#2#",
 				},
@@ -3582,11 +3605,10 @@ return {
 						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}我拿走了你的货，",
-						"{C:inactive}你却奈何不了我；",
-						"{C:inactive}下回我再努把力，",
-						"{C:inactive}向你致敬我的哥！",
-						"{C:inactive,s:0.8}——机智·大鼠",
+						"{C:inactive}\"你的东西我拿走了，",
+						"{C:inactive}你却照样往前冲；",
+						"{C:inactive}看来得再下点狠手，",
+						"{C:inactive}敬你一杯，鼠中英雄！\" -机智·大鼠",
 					},
 				},
 			},
@@ -3600,13 +3622,12 @@ return {
 						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}有些个箱子是红的",
-						"{C:inactive}没一个箱子是蓝的；",
-						"{C:inactive}我从你身上随便偷，",
-						"{C:inactive}反正也没啥困难的！",
+						"{C:inactive}\"这儿好多包是蓝的，",
+						"{C:inactive}还有点儿包是红的；",
+						"{C:inactive}装的是啥我不用看，",
+						"{C:inactive}反正偷你迟早的！\"",
 						"",
-						"{C:inactive,s:0.8}谢谢你又给我送快递啊，小丑！",
-						"{C:inactive,s:0.8}——机智·大鼠",
+						"{C:inactive,s:0.8}谢谢你又给我送快递啊，小丑！\" -机智·大鼠",
 					},
 				},
 			},
@@ -3620,14 +3641,13 @@ return {
 						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}我愿涉尽千万险，",
-						"{C:inactive}只为看看你的脸。",
-						"{C:inactive}看你开心开箱子，",
-						"{C:inactive}发现啥都没得捡！",
+						"{C:inactive}\"我愿拿命去换，",
+						"{C:inactive}换你脸上那表情。",
+						"{C:inactive}你许愿想要个道具，",
+						"{C:inactive}拆开只有这张纸条——真扫兴！\"",
 						"",
-						"{C:inactive,s:0.8}谢谢您长期以来的支持",
-						"{C:inactive,s:0.8}嘻嘻嘻嘻嘻……！",
-						"{C:inactive,s:0.8}——机智·大鼠",
+						"{C:inactive,s:0.8}感谢您一如既往的惠顾",
+						"{C:inactive,s:0.8}吾腹腹腹腹....！\" -机智·大鼠",
 					},
 				},
 			},
@@ -3641,13 +3661,12 @@ return {
 						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}其实早该崩掉你，",
-						"{C:inactive}但那样做太流氓；",
-						"{C:inactive}所以为了搞个笑，",
-						"{C:inactive}我拿走了你的枪！",
+						"{C:inactive}\"我本可以宰了你，",
+						"{C:inactive}但是那实在太便宜；",
+						"{C:inactive}所以只为图个乐，",
+						"{C:inactive}我把你牌顺走了！",
 						"",
-						"{C:inactive,s:0.8}祝您好运哦，蠢蛋！",
-						"{C:inactive,s:0.8}——机智·大鼠",
+						"{C:inactive,s:0.8}祝你好运，蠢蛋！\" -机智·大鼠",
 					},
 				},
 			},
@@ -3661,11 +3680,10 @@ return {
 						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}要想睹得我尊容，",
-						"{C:inactive}你先下跪拜三拜。",
-						"{C:inactive}好似鼠辈见奶酪，",
-						"{C:inactive}溜你溜到九霄外！",
-						"{C:inactive,s:0.8}——机智·大鼠",
+						"{C:inactive}\"你要真能找到我，",
+						"{C:inactive}我让你当场跪着抖。",
+						"{C:inactive}你不过是只小老鼠，",
+						"{C:inactive}我才是这块最大的奶酪！\" -机智·大鼠",
 					},
 				},
 			},
@@ -3688,17 +3706,17 @@ return {
 			j_aij_beanstalk = {
 				name = "魔豆茎",
 				text = {
-					"{C:attention}J{}不可被{C:red}削弱{}、",
+					"{C:attention}J{}不可被{C:red}削弱{}",
 					"{C:attention}翻面{}或{C:attention}标记{}，且",
 					"{C:attention}必定{}计分",
 				},
 			},
 			j_aij_phoney_baloney = {
-				name = "假货",
+				name = "假把式",
 				text = {
 					"每个{C:attention}底注{}开始时给予",
-					"{C:attention}#2#{}次免费{C:green}重掷，",
-					"{C:green}重掷{}用完时{C:attention}消耗",
+					"{C:attention}#2#{}次免费{C:green}重掷{}",
+					"重掷次数归零时{C:attention}消耗",
 					"{C:inactive}（剩余{C:attention}#1#{C:inactive}）",
 				},
 			},
@@ -4202,9 +4220,9 @@ return {
 			j_aij_sunny_side = {
 				name = "太阳蛋",
 				text = {
-					"获得任何{C:money}金钱{}时，",
+					"获得任何{C:money}金钱{}时",
 					"本{C:attention}小丑{}的出售价值",
-					"增加该{C:money}金钱{}的{C:attention}两倍，",
+					"增加该{C:money}金钱{}的{C:attention}两倍",
 					"并{C:red}扣除{}所得的{C:money}金钱",
 				},
 			},
@@ -4304,7 +4322,7 @@ return {
 				name = "白纸",
 				text = {
 					"选择{C:attention}盲注{}时，本小丑的",
-					"{C:dark_edition}版本{}被移除，",
+					"{C:dark_edition}版本{}被移除",
 					"其效果变为{C:jest_inherent}固有",
 				},
 			},
@@ -4318,7 +4336,7 @@ return {
 			j_aij_american_comic = {
 				name = "美式漫画",
 				text = {
-					"为{C:money}商店{}增加{C:attention}#1#{}个额外槽位，",
+					"为{C:money}商店{}增加{C:attention}#1#{}个额外槽位",
 					"其中{C:attention}始终{}有",
 					"一张随机{C:common}普通{}小丑",
 				},
@@ -4333,7 +4351,7 @@ return {
 				name = "签语饼",
 				text = {
 					"打开任何{C:attention}补充包{}时",
-					"创建一张随机{C:tarot}塔罗牌，",
+					"创建一张随机{C:tarot}塔罗牌",
 					"{C:attention}#1#{}个包后{C:attention}消耗",
 					"{C:inactive}（需有空位）{}",
 				},
@@ -4519,7 +4537,7 @@ return {
 			j_aij_bowls_of_joy = {
 				name = "欢乐碗",
 				text = {
-					"在{C:attention}商店{}{C:green}重掷{}时，",
+					"在{C:attention}商店{}{C:green}重掷{}时",
 					"有{C:green}#1#/#2#{}几率获得",
 					"等同于重掷花费的{C:money}出售价值",
 				},
@@ -4632,7 +4650,7 @@ return {
 			j_aij_magazine_ad = {
 				name = "杂志广告",
 				text = {
-					"{C:attention}Boss盲注{}被击败时，",
+					"{C:attention}Boss盲注{}被击败时",
 					"为{C:attention}完整牌组{}中一张",
 					"随机牌附加{C:attention}红色蜡封",
 				},
@@ -4756,7 +4774,7 @@ return {
 			j_aij_arngren = {
 				name = "阿恩格伦",
 				text = {
-					"{C:money}商店{}中{C:attention}+#1#{}个卡牌槽位、",
+					"{C:money}商店{}中{C:attention}+#1#{}个卡牌槽位",
 					"{C:attention}+#1#{}个补充包槽位",
 					"和{C:attention}+#1#{}个优惠券槽位",
 				},
@@ -4766,7 +4784,7 @@ return {
 				text = {
 					"{C:money}售出{}的小丑牌",
 					"无法再次出现",
-					"已拉黑小丑：",
+					"已拉黑小丑",
 				},
 			},
 			j_aij_croupier = {
@@ -4835,7 +4853,7 @@ return {
 				name = ".jpeg",
 				text = {
 					"若本回合{C:attention}第一手{}牌",
-					"不含{C:attention}重复花色，",
+					"不含{C:attention}重复花色",
 					"为所有计分的{C:attention}无增强",
 					"牌{}附加{C:attention}万能",
 				},
@@ -5016,7 +5034,7 @@ return {
 			j_aij_infamous_machine = {
 				name = "恶名机器",
 				text = {
-					"每回合{C:attention}首次抽牌{}后，",
+					"每回合{C:attention}首次抽牌{}后",
 					"{C:red}摧毁{}最左侧的",
 					"{C:attention}游戏牌，本{C:attention}小丑",
 					"获得{C:mult}+#1#{}倍率",
@@ -5035,7 +5053,7 @@ return {
 				name = "鲁道夫",
 				text = {
 					"若手中第一张计分牌",
-					"带有{C:attention}红色蜡封，",
+					"带有{C:attention}红色蜡封",
 					"则{C:attention}重复触发所有{}其他牌",
 				},
 			},
@@ -5059,8 +5077,8 @@ return {
 				name = "麦克风测试",
 				text = {
 					"每{C:attention}#1#{}张小丑被出售",
-					"创建一张随机{C:uncommon}罕见",
-					"小丑",
+					"创建一张随机{C:uncommon}罕见{}小丑",
+					"{C:inactive}（需要空位）{}",
 					"{C:inactive}（{C:attention}#2#{}{C:inactive}/#1#）",
 				},
 			},
@@ -5910,7 +5928,7 @@ return {
 			j_aij_bozo = {
 				name = "波佐",
 				text = {
-					"{C:attention}Boss盲注{}被击败时，",
+					"{C:attention}Boss盲注{}被击败时",
 					"创建{C:attention}2{}张随机",
 					"{C:dark_edition}负片{}小丑",
 				},
@@ -5949,14 +5967,14 @@ return {
 			j_aij_jamie_credits_joker = {
 				name = "Jamie!",
 				text = {
-					"{C:inactive}\"me and nevernamed are very good friends\"",
-					"{C:inactive}\"we kiss on the mouth sometimes\"",
+					"{C:inactive}\"我和 Nevernamed 是特别好的朋友\"",
+					"{C:inactive}\"我们有时候还会亲嘴\"",
 				},
 			},
 			j_aij_vitellary_credits_joker = {
 				name = "Vitellary",
 				text = {
-					"{C:inactive}\"Learning everything all the time\"",
+					"{C:inactive}\"时时刻刻，什么都学\"",
 				},
 			},
 			j_aij_papermoon_credits_joker = {
@@ -6134,19 +6152,19 @@ return {
 				},
 			},
 			j_aij_infuriating_note_6 = {
-				name = "恼人的便条",
+				name = "令人气愤的纸条",
 				text = {
 					{
 						"{X:mult,C:white}X#1#{}倍率",
-						"此小丑的{C:dark_edition}负片{}复制",
-						"可能出现在{C:attention}商店{}和",
-						"{C:attention}小丑包{}中",
+						"本牌的{C:dark_edition}负片{}复制",
+						"可能会出现于",
+						"{C:attention}商店{}及{C:attention}小丑包{}内",
 					},
 					{
-						"{C:inactive}\"你想找到一条出路，",
-						"{C:inactive}但你还知道得不够多；",
-						"{C:inactive}这条路是为你准备的，",
-						"{C:inactive}所以别在网上作弊！\" -R. R.",
+						"{C:inactive}\"你想找到条出路，",
+						"{C:inactive}但你还是不够数；",
+						"{C:inactive}这道儿算我给你找，",
+						"{C:inactive}别在网上动手脚！\" -机智·大鼠",
 					},
 				},
 			},
@@ -6196,7 +6214,7 @@ return {
 			j_aij_family_tree = {
 				name = "家谱",
 				text = {
-					"{C:red}击败{}{C:attention}Boss盲注{}时，",
+					"{C:red}击败{}{C:attention}Boss盲注{}时",
 					"创建与{C:attention}右侧{}小丑的",
 					"{C:attention}稀有度{}对应的{C:attention}标签",
 					"{C:inactive}（当前{V:1}#1#{C:inactive}）",
@@ -6212,7 +6230,7 @@ return {
 			j_aij_over_the_counter = {
 				name = "柜台自选",
 				text = {
-					"打开{C:attention}补充包{}时，",
+					"打开{C:attention}补充包{}时",
 					"从{C:attention}牌组{}中选择{C:attention}#1#{}张牌抽出",
 				},
 			},
@@ -6229,7 +6247,7 @@ return {
 						"{X:mult,C:white}X#1#{}倍率",
 					},
 					{
-						"有{C:green}#2#/#3#{}几率{C:attention}重复触发，",
+						"有{C:green}#2#/#3#{}几率{C:attention}重复触发",
 						"此后每次{C:attention}重复触发{}的几率",
 						"降低{C:green}#4#",
 					},
@@ -6261,7 +6279,7 @@ return {
 				name = ">RUN",
 				text = {
 					"本{C:attention}小丑{}左侧的{C:attention}小丑",
-					"会在计分{C:attention}之前{}触发，",
+					"会在计分{C:attention}之前{}触发",
 					"而非{C:attention}之后",
 					"{C:inactive}（如适用）{}",
 				},
@@ -6326,7 +6344,7 @@ return {
 			j_aij_theyre_laughing_at_you = {
 				name = "他们在笑你……",
 				text = {
-					"{C:attention}Boss盲注{}被击败时，",
+					"{C:attention}Boss盲注{}被击败时",
 					"为一张随机{C:common}普通{}小丑",
 					"附加{C:dark_edition}负片",
 				},
@@ -6414,7 +6432,7 @@ return {
 				name = "巴洛克小丑",
 				text = {
 					"若打出的牌型{C:attention}包含{}但",
-					"{C:attention}不计为{}{C:attention}上一手牌{}，",
+					"{C:attention}不计为{}{C:attention}上一手牌{}",
 					"则本小丑获得{X:mult,C:white}X#2#{}倍率",
 					"{C:inactive}（当前{X:mult,C:white}X#1#{C:inactive}倍率）",
 				},
@@ -6423,7 +6441,7 @@ return {
 				name = "行人",
 				text = {
 					"若计分牌的点数{C:attention}低于",
-					"{C:attention}上一张{}计分牌，",
+					"{C:attention}上一张{}计分牌",
 					"则{C:attention}重复触发{}该牌",
 				},
 			},
@@ -6533,7 +6551,7 @@ return {
 				name = "糖纸",
 				text = {
 					"每个持有的{C:attention}消耗牌{}每有",
-					"{C:money}$1{}的{C:money}出售价值{}，",
+					"{C:money}$1{}的{C:money}出售价值{}",
 					"获得{C:mult}+#1#{}倍率",
 					"{C:inactive}（当前{C:mult}+#2#{C:inactive}倍率）",
 				},
@@ -6593,7 +6611,7 @@ return {
 				name = "幸运马蹄铁",
 				text = {
 					"留在手中的{C:attention}幸运牌{}有",
-					"{C:green}#1#/#3#{}几率获得{C:money}$#5#，",
+					"{C:green}#1#/#3#{}几率获得{C:money}$#5#",
 					"以及{C:green}#1#/#4#{}几率获得",
 					"{X:mult,C:white}X#6#{}倍率",
 				},
@@ -6601,7 +6619,7 @@ return {
 			j_aij_mad_scientist = {
 				name = "疯狂科学家",
 				text = {
-					"牌被{C:attention}增强{}时，",
+					"牌被{C:attention}增强{}时",
 					"会再融合一个{C:attention}不同的",
 					"{C:attention}随机增强",
 				},
@@ -6618,7 +6636,7 @@ return {
 				name = "凶兆",
 				text = {
 					"若{C:attention}上一回合{}在剩余",
-					"{C:attention}0{}次出牌时获胜，",
+					"{C:attention}0{}次出牌时获胜",
 					"则{X:mult,C:white}X#1#{}倍率",
 					"{C:inactive}（#2#）",
 				},
@@ -6732,7 +6750,7 @@ return {
 			j_aij_treasure_map = {
 				name = "藏宝图",
 				text = {
-					"跳过{C:attention}#1#-#2#{}个盲注后，",
+					"跳过{C:attention}#1#-#2#{}个盲注后",
 					"创建一个{C:attention}立体标签",
 				},
 			},
@@ -6820,7 +6838,7 @@ return {
 			j_aij_legerdemain = {
 				name = "手法",
 				text = {
-					"在{C:attention}盲注{}期间{C:money}出售{}{C:attention}小丑{}时，",
+					"在{C:attention}盲注{}期间{C:money}出售{}{C:attention}小丑{}时",
 					"本回合{C:red}+#1#{}次弃牌",
 				},
 			},
@@ -6857,7 +6875,7 @@ return {
 			j_aij_alas = {
 				name = "悲哉！",
 				text = {
-					"每当有牌被{C:red}弃置{}，",
+					"每当有牌被{C:red}弃置{}",
 					"本小丑获得{C:chips}+#1#{}筹码",
 					"{C:inactive}（当前{C:chips}+#2#{C:inactive}筹码）{}",
 				},
@@ -6872,7 +6890,7 @@ return {
 				name = "黄铜小丑",
 				text = {
 					"当带有{V:1}已激活能力{}的",
-					"{C:attention}小丑{}被使用时，",
+					"{C:attention}小丑{}被使用时",
 					"本{C:attention}小丑{}获得等同于",
 					"使用该能力所需{C:money}金钱{}的",
 					"{C:mult}+倍率",
@@ -6906,7 +6924,7 @@ return {
 			j_aij_veggie_joker = {
 				name = "蔬菜小丑",
 				text = {
-					"任何{C:attention}数字牌{}被{C:red}摧毁{}时，",
+					"任何{C:attention}数字牌{}被{C:red}摧毁{}时",
 					"本小丑获得其点数{C:attention}三倍{}的",
 					"{C:chips}筹码",
 					"{C:inactive}（当前{C:chips}+#1#{C:inactive}筹码）{}",
@@ -6933,7 +6951,7 @@ return {
 				name = "巫师",
 				text = {
 					"每张计分的{C:attention}无增强{}牌有",
-					"{C:green}#1#/#2#{}几率变为{C:attention}倍率牌{}、",
+					"{C:green}#1#/#2#{}几率变为{C:attention}倍率牌{}",
 					"{C:attention}奖励牌{}或{C:attention}幸运牌",
 				},
 			},
@@ -7131,7 +7149,7 @@ return {
 			j_aij_chipped_joker = {
 				name = "缺口小丑",
 				text = {
-					"{C:attention}石头牌{}计分时，",
+					"{C:attention}石头牌{}计分时",
 					"失去{C:red}-#1#{}筹码，本{C:attention}小丑",
 					"获得{C:chips}+#1#{}筹码",
 					"{C:inactive}（当前{C:chips}+#2#{C:inactive}筹码）",
@@ -7196,12 +7214,14 @@ return {
 				},
 			},
 			j_aij_cheese_squigglies = {
+				name = "芝士卷卷",
+
 				name = "芝士波浪条",
 				text = {
 					"在商店每{C:green}重掷{}1次",
-					"获得{X:mult,C:white}X#2#{}倍率，",
-					"{C:attention}#4#{}次重掷后被{C:attention}吃掉",
-					"{C:inactive}（当前{X:mult,C:white}X#1#{}{C:inactive}倍率，{C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}）{}",
+					"获得{X:mult,C:white}X#2#{}倍率",
+					"{C:attention}#4#{}次重掷后{C:red}自我摧毁",
+					"{C:inactive}（当前{X:mult,C:white}X#1#{}{C:inactive}倍率，{C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}）",
 				},
 			},
 			j_aij_the_herald = {
@@ -7241,7 +7261,7 @@ return {
 						"{C:inactive}（当前{}{X:mult,C:white}X#2#{}{C:inactive}倍率）{}",
 					},
 					{
-						"获得此{C:attention}小丑{}后，",
+						"获得此{C:attention}小丑{}后",
 						"下个{C:money}商店{}中{C:attention}1{}个包",
 						"会变为{C:spectral}幻灵包",
 					},
@@ -7354,7 +7374,7 @@ return {
 						"{C:chips}+#1#{}筹码，{C:mult}+#2#{}倍率",
 					},
 					{
-						"{C:attention}#3#{}回合后{}部分{C:attention}消耗",
+						"{C:attention}#4#{}回合后{}部分{C:attention}消耗",
 					},
 				},
 			},
@@ -7363,10 +7383,10 @@ return {
 				text = {
 					{
 						"{C:chips}+#1#{}筹码",
-						"{C:attention}回合{}结束时获得{C:money}$#2#",
+						"{C:attention}回合{}结束时获得{C:money}$#3#",
 					},
 					{
-						"{C:attention}#3#{}回合后{}部分{C:attention}消耗",
+						"{C:attention}#4#{}回合后{}部分{C:attention}消耗",
 					},
 				},
 			},
@@ -7374,11 +7394,11 @@ return {
 				name = "双球圣代",
 				text = {
 					{
-						"{C:mult}+#1#{}倍率",
-						"{C:attention}回合{}结束时获得{C:money}$#2#",
+						"{C:mult}+#2#{}倍率",
+						"{C:attention}回合{}结束时获得{C:money}$#3#",
 					},
 					{
-						"{C:attention}#3#{}回合后{}部分{C:attention}消耗",
+						"{C:attention}#4#{}回合后{}部分{C:attention}消耗",
 					},
 				},
 			},
@@ -7389,7 +7409,7 @@ return {
 						"{C:chips}+#1#{}筹码",
 					},
 					{
-						"{C:attention}#2#{}回合后{C:attention}消耗",
+						"{C:attention}#4#{}回合后{C:attention}消耗",
 					},
 				},
 			},
@@ -7397,10 +7417,10 @@ return {
 				name = "圣代",
 				text = {
 					{
-						"{C:mult}+#1#{}倍率",
+						"{C:mult}+#2#{}倍率",
 					},
 					{
-						"{C:attention}#2#{}回合后{C:attention}消耗",
+						"{C:attention}#4#{}回合后{C:attention}消耗",
 					},
 				},
 			},
@@ -7408,10 +7428,10 @@ return {
 				name = "圣代",
 				text = {
 					{
-						"{C:attention}回合{}结束时获得{C:money}$#1#",
+						"{C:attention}回合{}结束时获得{C:money}$#3#",
 					},
 					{
-						"{C:attention}#2#{}回合后{C:attention}消耗",
+						"{C:attention}#4#{}回合后{C:attention}消耗",
 					},
 				},
 			},
@@ -7463,7 +7483,7 @@ return {
 				text = {
 					{
 						"若{C:attention}打出的牌型{}得分",
-						"超过{C:attention}盲注所需总分，",
+						"超过{C:attention}盲注所需总分",
 						"则{X:mult,C:white}X#1#{}倍率并获得{C:money}$#2#",
 					},
 					{
@@ -7523,7 +7543,7 @@ return {
 			j_aij_goon_joker = {
 				name = "打手小丑",
 				text = {
-					"{C:attention}Boss盲注{}时{C:mult}#2#{}倍率，",
+					"{C:attention}Boss盲注{}时{C:mult}#2#{}倍率",
 					"其他情况{C:mult}+#1#{}倍率",
 				},
 			},
@@ -7559,7 +7579,7 @@ return {
 				name = "软冰淇淋",
 				text = {
 					"模组{C:attention}小丑{}、{C:tarot}塔罗牌{}和",
-					"{C:planet}星球牌{}不会出现在{C:money}商店，",
+					"{C:planet}星球牌{}不会出现在{C:money}商店",
 					"{C:attention}#1#{}次购买后消耗",
 				},
 			},
@@ -7579,7 +7599,7 @@ return {
 				name = "精神病",
 				text = {
 					"{B:1,C:white,s:0.8}已激活能力",
-					"在{C:attention}盲注{}中使用，",
+					"在{C:attention}盲注{}中使用",
 					"{C:red}摧毁{}左侧小丑，其每有",
 					"{C:money}$1{}的{C:money}出售价值{}便获得",
 					"{X:mult,C:white}X#1#{}倍率",
@@ -7606,7 +7626,7 @@ return {
 			j_aij_glass_delusion = {
 				name = "玻璃妄想",
 				text = {
-					"{C:attention}玻璃牌{}破碎时，",
+					"{C:attention}玻璃牌{}破碎时",
 					"有{C:green}#1#/#2#{}几率改为将其",
 					"{C:attention}两张复制{}加入牌组",
 				},
@@ -7673,7 +7693,7 @@ return {
 			j_aij_quadrangled_joker = {
 				name = "四方小丑",
 				text = {
-					"若打出的牌型恰好{C:attention}4{}张，",
+					"若打出的牌型恰好{C:attention}4{}张",
 					"则附加{C:attention}四条{}的",
 					"{C:chips}筹码{}和{C:mult}倍率",
 					"{C:inactive,s:0.8}（当前{C:chips,s:0.8}+#1#{}{C:inactive,s:0.8}筹码，{C:mult,s:0.8}+#2#{}{C:inactive,s:0.8}倍率）",
@@ -7682,7 +7702,7 @@ return {
 			j_aij_plutonium = {
 				name = "钚",
 				text = {
-					"若打出的牌型为{C:attention}高牌，",
+					"若打出的牌型为{C:attention}高牌",
 					"{C:attention}重复触发{}所有计分牌",
 					"{C:attention}#1#{}次",
 				},
@@ -7690,21 +7710,21 @@ return {
 			j_aij_uranium = {
 				name = "铀",
 				text = {
-					"若打出的牌型为{C:attention}两对，",
+					"若打出的牌型为{C:attention}两对",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_quicksilver = {
 				name = "水银",
 				text = {
-					"若打出的牌型为{C:attention}对子，",
+					"若打出的牌型为{C:attention}对子",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_neptunium = {
 				name = "镎",
 				text = {
-					"若打出的牌型为{C:attention}同花顺，",
+					"若打出的牌型为{C:attention}同花顺",
 					"{C:attention}重复触发{}所有计分牌",
 					"{C:attention}#1#{}次",
 				},
@@ -7712,49 +7732,49 @@ return {
 			j_aij_copper = {
 				name = "铜",
 				text = {
-					"若打出的牌型为{C:attention}三条，",
+					"若打出的牌型为{C:attention}三条",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_tin = {
 				name = "锡",
 				text = {
-					"若打出的牌型为{C:attention}同花，",
+					"若打出的牌型为{C:attention}同花",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_silver = {
 				name = "银",
 				text = {
-					"若打出的牌型为{C:attention}葫芦，",
+					"若打出的牌型为{C:attention}葫芦",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_lead = {
 				name = "铅",
 				text = {
-					"若打出的牌型为{C:attention}顺子，",
+					"若打出的牌型为{C:attention}顺子",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_iron = {
 				name = "铁",
 				text = {
-					"若打出的牌型为{C:attention}四条，",
+					"若打出的牌型为{C:attention}四条",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_unobtanium = {
 				name = "稀金",
 				text = {
-					"若打出的牌型为{C:attention}五条，",
+					"若打出的牌型为{C:attention}五条",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
 			j_aij_cerium = {
 				name = "铈",
 				text = {
-					"若打出的牌型为{C:attention}同花葫芦，",
+					"若打出的牌型为{C:attention}同花葫芦",
 					"{C:attention}重复触发{}所有计分牌",
 					"{C:attention}#1#{}次",
 				},
@@ -7762,7 +7782,7 @@ return {
 			j_aij_neutronium = {
 				name = "中子素",
 				text = {
-					"若打出的牌型为{C:attention}五条同花，",
+					"若打出的牌型为{C:attention}五条同花",
 					"{C:attention}重复触发{}所有计分牌",
 				},
 			},
@@ -7804,7 +7824,7 @@ return {
 			j_aij_desiderium = {
 				name = "渴慕",
 				text = {
-					"离开商店时{C:attention}没有{}花{C:money}钱，",
+					"离开商店时{C:attention}没有{}花{C:money}钱",
 					"本{C:attention}小丑{}获得",
 					"{X:mult,C:white}X#1#{}倍率",
 					"{C:inactive}（当前{X:mult,C:white}X#2#{}{C:inactive}倍率）{}",
@@ -7813,7 +7833,7 @@ return {
 			j_aij_diamantaire = {
 				name = "钻石商",
 				text = {
-					"若手牌只有一张{C:diamonds}方片，",
+					"若手牌只有一张{C:diamonds}方片",
 					"将其变为{C:attention}黄金牌{}并获得{C:money}$#1#",
 				},
 			},
@@ -7862,8 +7882,8 @@ return {
 			j_aij_quantum_foam = {
 				name = "量子泡沫",
 				text = {
-					"{C:attention}无增强{}牌有",
-					"{C:green}#1#/#2#{}几率{C:attention}重复触发",
+					"{C:attention}无强化{}的牌在{C:attention}计分{}时",
+					"有{C:green}#1#/#2#{}几率{C:attention}重复触发",
 				},
 			},
 			j_aij_bon_vivant = {
@@ -7878,7 +7898,7 @@ return {
 				name = "邋遢鬼",
 				text = {
 					"若{C:attention}打出的牌型{}含至少",
-					"{C:attention}3{}张未计分牌，",
+					"{C:attention}3{}张未计分牌",
 					"本回合{C:red}+#1#{}次弃牌",
 				},
 			},
@@ -7900,7 +7920,7 @@ return {
 			j_aij_maguelonne = {
 				name = "玛格隆",
 				text = {
-					"盲注被{C:attention}击败{}时，",
+					"盲注被{C:attention}击败{}时",
 					"{C:red}摧毁{}牌组中剩余的",
 					"一张随机{C:attention}人头牌",
 					"并获得{X:mult,C:white}X#1#{}倍率",
@@ -7918,7 +7938,7 @@ return {
 				name = "轻浮鬼",
 				text = {
 					"{C:attention}弃置{}的牌型中每有",
-					"{C:attention}1{}种{C:attention}不同花色，",
+					"{C:attention}1{}种{C:attention}不同花色",
 					"获得{C:money}$#1#",
 				},
 			},
@@ -7927,7 +7947,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}奖励牌{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"手牌{C:chips}筹码{}超过{C:mult}倍率{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -7944,7 +7964,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}倍率牌{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"手牌{C:mult}倍率{}超过{C:chips}筹码{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -7961,7 +7981,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}万能{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"手牌含{C:attention}同花{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -7978,7 +7998,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}玻璃{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"{C:attention}玻璃牌{}破碎{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -7995,7 +8015,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}石头{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"若打出的牌型不含",
 						"{C:attention}未计分牌{}则",
 						"失去{X:mult,C:white}X#2#{}倍率",
@@ -8013,7 +8033,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}黄金{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"{C:attention}盲注{}期间获得{C:money}金钱{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -8030,7 +8050,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}热忱{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"牌被{C:attention}重复触发{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -8047,7 +8067,7 @@ return {
 				text = {
 					{
 						"牌被增强为{C:attention}木牌{}时",
-						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率，",
+						"本{C:attention}小丑{}获得{X:mult,C:white}X#1#{}倍率",
 						"触发{C:attention}手中效果{}时",
 						"失去{X:mult,C:white}X#2#{}倍率",
 						"{C:inactive}（当前{X:mult,C:white}X#3#{}{C:inactive}倍率）{}",
@@ -8071,7 +8091,7 @@ return {
 				name = "绞索",
 				text = {
 					"若手牌含至少{C:attention}4{}张计分牌",
-					"则{X:mult,C:white}X#3#{}倍率，",
+					"则{X:mult,C:white}X#3#{}倍率",
 					"本回合每使用{C:red}1{}次弃牌",
 					"减少{X:mult,C:white}X#2#{}倍率",
 				},
@@ -8086,7 +8106,7 @@ return {
 				name = "幻航员",
 				text = {
 					"购买{C:attention}补充包{}时",
-					"本小丑获得{X:mult,C:white}X#1#{}倍率，",
+					"本小丑获得{X:mult,C:white}X#1#{}倍率",
 					"{C:attention}Boss盲注{}被击败时{C:attention}重置",
 					"{C:inactive}（当前{X:mult,C:white}X#2#{}{C:inactive}倍率）{}",
 				},
@@ -8100,7 +8120,7 @@ return {
 						"{C:inactive}（牌每回合改变）{}",
 					},
 					{
-						"若连续{C:attention}#3#{}回合未触发，",
+						"若连续{C:attention}#3#{}回合未触发",
 						"{C:red}自毁{}并创建一张{C:tarot}死神",
 					},
 				},
@@ -8239,7 +8259,7 @@ return {
 					"{B:1,C:white,s:0.8}已激活能力",
 					"花费{C:money}$#2#{}，有{C:attention}#1#%",
 					"几率创建一个",
-					"{C:attention}完全随机{}的小丑、",
+					"{C:attention}完全随机{}的小丑",
 					"消耗牌、游戏牌或标签",
 				},
 			},
@@ -8467,7 +8487,7 @@ return {
 				name = "自生者",
 				text = {
 					{
-						"{C:attention}抽取{}新手牌后，",
+						"{C:attention}抽取{}新手牌后",
 						"会展示{C:attention}剩余牌组{}中",
 						"的{C:attention}#1#{}张随机牌",
 					},
@@ -8485,7 +8505,7 @@ return {
 					},
 					{
 						"{B:1,C:white,s:0.8}已激活能力",
-						"将牌组{C:attention}上下翻转，",
+						"将牌组{C:attention}上下翻转",
 						"从原先位于底部的",
 						"牌开始抽取并揭示",
 					},
@@ -8707,7 +8727,7 @@ return {
 			j_aij_circus_monkey = {
 				name = "马戏团猴子",
 				text = {
-					"选择盲注时，",
+					"选择盲注时",
 					"最左侧的{C:attention}小丑{}永久",
 					"获得{C:mult}+#1#{}倍率",
 				},
@@ -8745,7 +8765,7 @@ return {
 			j_aij_gelato = {
 				name = "意式冰淇淋",
 				text = {
-					"{C:attention}回合{}结束时获得{C:money}$#1#，",
+					"{C:attention}回合{}结束时获得{C:money}$#1#",
 					"若未能在{C:attention}一手牌{}内",
 					"击败盲注则{C:red}自毁",
 				},
@@ -8818,7 +8838,7 @@ return {
 				name = "三重古伯莓日出",
 				text = {
 					"所有{C:attention}列出{C:green}概率",
-					"{C:green}+#1#，",
+					"{C:green}+#1#",
 					"{C:attention}#2#{}个底注后{C:attention}消耗",
 				},
 			},
@@ -8897,7 +8917,7 @@ return {
 			j_aij_copycat = {
 				name = "模仿猫",
 				text = {
-					"{C:attention}#2#{}回合后{C:money}出售{}此牌，",
+					"{C:attention}#2#{}回合后{C:money}出售{}此牌",
 					"创建一张随机{C:attention}复制小丑",
 					"{C:inactive}（需有空位）{}",
 					"{C:inactive}（当前{C:attention}#1#{C:inactive}/#2#）",
@@ -8953,7 +8973,7 @@ return {
 				name = "波平斯",
 				text = {
 					"{C:attention}打出的牌型{}中每{C:attention}包含",
-					"1{}种{C:attention}不同{}牌型，",
+					"1{}种{C:attention}不同{}牌型",
 					"获得{C:money}$#1#",
 				},
 			},
@@ -9047,7 +9067,9 @@ return {
 			j_aij_conspiracy_board = {
 				name = "阴谋板",
 				text = {
-					"",
+					"左侧的{C:attention}小丑{}同时被视为",
+					"其自身与右侧{C:attention}小丑{}的",
+					"复制品",
 				},
 			},
 			j_aij_shapes = {
@@ -9228,7 +9250,7 @@ return {
 			j_aij_jackpot = {
 				name = "头奖",
 				text = {
-					"每回合结束获得{C:money}$#1#，",
+					"每回合结束获得{C:money}$#1#",
 					"{C:attention}幸运牌{}成功触发时",
 					"增加{C:money}$#2#",
 				},
@@ -9366,7 +9388,7 @@ return {
 				name = "木钉大师",
 				text = {
 					"{C:attention}完整牌组{}中每有{C:attention}1{}张",
-					"{C:attention}增强{}牌，获得{X:mult,C:white}X#1#{}倍率，",
+					"{C:attention}增强{}牌，获得{X:mult,C:white}X#1#{}倍率",
 					"仅当{C:attention}剩余牌组{}中没有",
 					"{C:attention}增强{}牌时才触发",
 					"{C:inactive}（当前{X:mult,C:white}X#2#{}{C:inactive}倍率）",
@@ -9565,7 +9587,7 @@ return {
 				name = "无时薄饼",
 				text = {
 					"回合结束时有{C:green}#1#/#2#{}几率",
-					"{C:red}自毁，",
+					"{C:red}自毁",
 					"被{C:red}摧毁{}时{C:attention}-#3#{}底注",
 				},
 			},
@@ -9607,7 +9629,7 @@ return {
 			j_aij_buzzy_bee = {
 				name = "嗡嗡蜂",
 				text = {
-					"{C:attention}完整牌组{}中每有{C:attention}1{}张{C:attention}6，",
+					"{C:attention}完整牌组{}中每有{C:attention}1{}张{C:attention}6",
 					"{C:attention}手中{}的{C:attention}6{}就给予",
 					"{C:chips}+#1#{}筹码",
 					"{C:inactive}（当前{C:chips}+#2#{}{C:inactive}筹码）",
@@ -9817,7 +9839,7 @@ return {
 			j_aij_spiral_gestalt = {
 				name = "螺旋完形",
 				text = {
-					"死亡时或本小丑被{C:money}出售{}时，",
+					"死亡时或本小丑被{C:money}出售{}时",
 					"将底注{C:red}重置{}至起始",
 					"{S:1.1,C:red,E:2}自毁",
 				},
@@ -9915,7 +9937,7 @@ return {
 				name = "卡伊罗利",
 				text = {
 					"任何{C:attention}补充包{}或",
-					"{C:attention}盲注{}被{C:attention}跳过{}时，",
+					"{C:attention}盲注{}被{C:attention}跳过{}时",
 					"本小丑获得{X:mult,C:white}X#1#{}倍率",
 					"{C:inactive}（当前{}{X:mult,C:white}X#2#{}{C:inactive}倍率）{}",
 				},
@@ -9972,10 +9994,10 @@ return {
 				name = "万巴",
 				text = {
 					{
-						"为{C:money}商店{}增加一个额外槽位，",
+						"为{C:money}商店{}增加一个额外槽位",
 						"其中{C:attention}始终{}会有一张",
 						"{C:attention}#1#{}小丑",
-						"{C:inactive,s:0.8}（会忽略小丑稀有度，",
+						"{C:inactive,s:0.8}（会忽略小丑稀有度",
 						"{C:inactive,s:0.8}传奇除外）",
 					},
 					{
@@ -11281,6 +11303,21 @@ return {
 					"增强为{C:attention}#2#",
 				},
 			},
+			c_aij_crown_magi = {
+				name = "贤者之冠",
+				text = {
+					"为每张拥有的{C:attention}小丑{}",
+					"增加{C:money}$#1#{}的{C:attention}售价",
+				},
+			},
+			c_aij_crocodile = {
+				name = "鳄鱼",
+				text = {
+					"将{C:attention}#1#{}张选中的牌，变为",
+					"上一张被{C:attention}塔罗牌{}作用过的",
+					"牌的复制品。",
+				},
+			},
 			c_aij_broken_fate = {
 				name = "颓混势",
 				text = {
@@ -11340,6 +11377,14 @@ return {
 					"获得{C:money}$#1#{}",
 					"{C:inactive}（上限{C:money}$#2#{C:inactive}）",
 					"{C:inactive}（当前{C:money}$#3#{C:inactive} - #4#）",
+				},
+			},
+			c_aij_dazzling_light = {
+				name = "眩目之光",
+				text = {
+					"将{C:attention}#1#{}张选中的牌",
+					"强化为",
+					"{C:attention}#2#{}",
 				},
 			},
 			c_aij_rising_dead = {
@@ -11667,7 +11712,7 @@ return {
 			m_aij_dyscalcular_numbered_rank = {
 				name = "数字点牌",
 				text = {
-					"{C:attention}2{}、{C:attention}3{}、{C:attention}4{}、{C:attention}5{}、{C:attention}6{}、",
+					"{C:attention}2{}、{C:attention}3{}、{C:attention}4{}、{C:attention}5{}、{C:attention}6{}",
 					"{C:attention}7{}、{C:attention}8{}、{C:attention}9{}和{C:attention}10{}",
 				},
 			},
@@ -11776,9 +11821,28 @@ return {
 					"{V:1}#1#",
 				},
 			},
+			aij_rank_only_playing_card = {
+				text = {
+					" {C:attention}#1#{} 牌 ",
+				},
+			},
 			aij_blank_playing_card = {
 				text = {
 					"空白",
+				},
+			},
+			aij_pc_ephemeral = {
+				name = "瞬息",
+				text = {
+					"{C:red}消失{}于",
+					"{C:attention}回合{}结束时",
+				},
+			},
+			aij_ephemeral = {
+				name = "瞬息",
+				text = {
+					"{C:red}消失{}于",
+					"{C:attention}回合{}结束时",
 				},
 			},
 			aij_future_sight_tip = {
