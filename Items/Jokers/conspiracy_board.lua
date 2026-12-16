@@ -13,7 +13,7 @@ local conspiracy_board = {
 
 	key = "conspiracy_board",
 	config = {},
-	attributes = {},
+	attributes = { "position", "copying" },
 	rarity = 3,
 	pos = { x = 20, y = 41 },
 	atlas = "joker_atlas",
@@ -29,7 +29,7 @@ local conspiracy_board = {
 		return {}
 	end,
 
-	calculate = function(self, card, context)
+	calculate = function(self, card, context) 
 		if card.is_con_board_calculating then
 			return
 		end
@@ -86,31 +86,15 @@ local conspiracy_board = {
 			if #con_boards > 0 then
 				for i = 1, #G.jokers.cards do
 					if G.jokers.cards[i] == card and not G.jokers.cards[i].debuff then
-						if
-							G.jokers.cards[i - 1]
-							and not G.jokers.cards[i - 1].debuff
-							and G.jokers.cards[i + 1]
-							and (
-								G.jokers.cards[i + 1].ability.aij_consid_joker
-								or G.jokers.cards[i + 1].config.center.key
-							)
-						then
-							G.jokers.cards[i - 1].ability.aij_consid_joker = G.jokers.cards[i + 1].ability.aij_consid_joker
-								or {}
-							G.jokers.cards[i - 1].ability.aij_consid_joker[#G.jokers.cards[i - 1].ability.aij_consid_joker + 1] =
-								{ key = G.jokers.cards[i + 1].config.center.key, index = i + 1 }
+						if G.jokers.cards[i - 1] and not G.jokers.cards[i - 1].debuff and G.jokers.cards[i + 1] and (G.jokers.cards[i + 1].ability.aij_consid_joker or G.jokers.cards[i + 1].config.center.key) then
+							G.jokers.cards[i - 1].ability.aij_consid_joker = G.jokers.cards[i + 1].ability.aij_consid_joker or {}
+							G.jokers.cards[i - 1].ability.aij_consid_joker[#G.jokers.cards[i - 1].ability.aij_consid_joker + 1] = {key = G.jokers.cards[i + 1].config.center.key, index = i + 1}
 						end
 					end
 				end
 				for i = 1, #G.jokers.cards do
 					if G.jokers.cards[i] ~= card then
-						if
-							G.jokers.cards[i]
-							and (
-								not G.jokers.cards[i + 1]
-								or (G.jokers.cards[i + 1] and not contains(con_boards, G.jokers.cards[i + 1]))
-							)
-						then
+						if G.jokers.cards[i] and (not G.jokers.cards[i + 1] or (G.jokers.cards[i + 1] and not contains(con_boards, G.jokers.cards[i + 1]))) then
 							if G.jokers.cards[i].ability.aij_consid_joker then
 								G.jokers.cards[i].ability.aij_consid_joker = nil
 							end

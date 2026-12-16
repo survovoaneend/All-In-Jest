@@ -5,14 +5,14 @@ local abuse_joker = {
 
 	key = "abuse_joker",
 	config = {},
-	attributes = {},
-	rarity = 1,
+	attributes = { "position" },
+	rarity = 2,
 	pos = { x = 19, y = 42 },
 	atlas = "joker_atlas",
-	cost = 4,
+	cost = 6,
 	unlocked = true,
 	discovered = false,
-	blueprint_compat = true,
+	blueprint_compat = false,
 	eternal_compat = true,
 	perishable_compat = true,
 
