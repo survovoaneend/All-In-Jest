@@ -24,32 +24,40 @@ local anagraph = {
 		if context.selling_card and not context.blueprint then
 			local sold_card = context.card
 			local area = sold_card.area
-			return {
-				extra = {
-					func = function()
-						G.E_MANAGER:add_event(Event({
-							func = function()
-								local o_card = copy_card(sold_card, nil, nil, nil, false)
-								o_card.ability.has_anagraph_triggered = true
-								sold_card.ability.has_anagraph_triggered = true
-								o_card.ability.jest_sold_self = nil
-								o_card:start_materialize()
-								o_card:add_to_deck()
-								area:emplace(o_card)
-								SMODS.destroy_cards(o_card)
-								return true
-							end,
-						}))
-					end,
-					message = localize("k_again_ex"),
-				},
-			}
+			if
+				sold_card.ability.set == "Joker"
+				or sold_card.ability.set == "Default"
+				or sold_card.ability.set == "Enhanced"
+			then
+				return {
+					extra = {
+						func = function()
+							G.E_MANAGER:add_event(Event({
+								func = function()
+									local o_card = copy_card(sold_card, nil, nil, nil, false)
+									o_card.ability.has_anagraph_triggered = true
+									sold_card.ability.has_anagraph_triggered = true
+									o_card.ability.jest_sold_self = nil
+									o_card:start_materialize()
+									o_card:add_to_deck()
+									area:emplace(o_card)
+									SMODS.destroy_cards(o_card)
+									return true
+								end,
+							}))
+						end,
+						message = localize("k_again_ex"),
+					},
+				}
+			end
 		end
 		if context.aij_after_destroying_cards and not context.blueprint then
 			local removed_cards = {}
 			for _, v in ipairs(context.removed) do
 				if not v.ability.has_anagraph_triggered then
-					table.insert(removed_cards, v)
+					if v.ability.set == "Joker" or v.ability.set == "Default" or v.ability.set == "Enhanced" then
+						table.insert(removed_cards, v)
+					end
 				end
 			end
 			local destroy_cards_again = {}
