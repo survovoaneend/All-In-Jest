@@ -395,23 +395,32 @@ end
 
 local find_cardref = SMODS.find_card
 function SMODS.find_card(key, count_debuffed)
-    local results = find_cardref(key, count_debuffed)
+	local results = find_cardref(key, count_debuffed)
 	local exculde_results = {}
-    if not G.jokers or not G.jokers.cards then return {} end
-    for _, area in ipairs(SMODS.get_card_areas('jokers')) do
-        if area.cards then
-            for _, v in pairs(area.cards) do
-                if v and type(v) == 'table' and v.ability and type(v.ability) == 'table' and (count_debuffed or not v.debuff) and v.ability.aij_consid_joker then
+	if not G.jokers or not G.jokers.cards then
+		return {}
+	end
+	for _, area in ipairs(SMODS.get_card_areas("jokers")) do
+		if area.cards then
+			for _, v in pairs(area.cards) do
+				if
+					v
+					and type(v) == "table"
+					and v.ability
+					and type(v.ability) == "table"
+					and (count_debuffed or not v.debuff)
+					and v.ability.aij_consid_joker
+				then
 					for _k, _v in pairs(v.ability.aij_consid_joker) do
 						if key == _v.key then
 							table.insert(results, v)
 						end
 					end
-                end
-            end
-        end
-    end
-    return results
+				end
+			end
+		end
+	end
+	return results
 end
 
 local blueprint_effectref = SMODS.blueprint_effect
@@ -420,8 +429,18 @@ function SMODS.blueprint_effect(copier, copied_card, context)
 	if copied_card and copied_card.ability and copied_card.ability.aij_consid_joker then
 		for _k, _v in pairs(copied_card.ability.aij_consid_joker) do
 			local other_copied_card = G.jokers.cards[_v.index]
-			if not other_copied_card or other_copied_card == copier or other_copied_card.debuff or context.no_blueprint or not other_copied_card.config.center.blueprint_compat then goto skip end
-			if (context.blueprint or 0) > #G.jokers.cards then goto skip end
+			if
+				not other_copied_card
+				or other_copied_card == copier
+				or other_copied_card.debuff
+				or context.no_blueprint
+				or not other_copied_card.config.center.blueprint_compat
+			then
+				goto skip
+			end
+			if (context.blueprint or 0) > #G.jokers.cards then
+				goto skip
+			end
 
 			local old_context_blueprint = context.blueprint
 			context.blueprint = (context.blueprint and (context.blueprint + 1)) or 1
@@ -458,10 +477,10 @@ end
 -- Causes a Card to not trigger, not currently used
 local check_looping_context_ref = SMODS.check_looping_context
 function SMODS.check_looping_context(eval_object)
-    if eval_object and eval_object.ability and eval_object.ability.aij_no_trigger then
+	if eval_object and eval_object.ability and eval_object.ability.aij_no_trigger then
 		return true
 	end
-    return check_looping_context_ref(eval_object)
+	return check_looping_context_ref(eval_object)
 end
 
 local set_profile_progressref = set_profile_progress
