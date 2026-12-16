@@ -37,10 +37,7 @@ local pellucid_joker = {
 	loc_vars = function(self, info_queue, card) end,
 
 	calculate = function(self, card, context)
-		if
-			context.selling_card
-			and (#G.consumeables.cards + G.GAME.consumeable_buffer) < G.consumeables.config.card_limit
-		then
+		if context.selling_card then
 			local sold_card = context.card
 			if sold_card.ability.set == "Joker" and sold_card.edition ~= nil then
 				local juice_card = context.blueprint_card or card
