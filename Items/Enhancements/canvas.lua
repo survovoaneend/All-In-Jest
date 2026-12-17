@@ -171,7 +171,7 @@ local canvas = {
 				if new_suit or new_rank or changed_random_aij_deck_skin then
 					assert(SMODS.change_base(card, new_suit, new_rank))
 				end
-if new_id_thief_enhancement then
+				if new_id_thief_enhancement then
 					if card.config.center.key == "m_aij_canvas" then
 						local other_enhancement = card.config.aij_other_center
 							and card.config.aij_other_center["center"]
