@@ -1,3 +1,7 @@
+local both_highlighted = function(card_1, card_2)
+	return not not card_1.highlighted == not not card_2.highlighted
+end
+
 local canvas = {
 	object_type = "Enhancement",
 	key = "canvas",
@@ -100,14 +104,14 @@ local canvas = {
 											card.ability.all_in_jest
 											and card.ability.all_in_jest.random_aij_deck_skin
 											and (
-												G.hand.cards[k2].ability.all_in_jest.random_aij_deck_skin[new_suit]
+												right_card.ability.all_in_jest.random_aij_deck_skin[new_suit]
 												== card.ability.all_in_jest.random_aij_deck_skin[new_suit]
 											)
 										)
 									then
 										card.ability.all_in_jest = card.ability.all_in_jest or {}
 										card.ability.all_in_jest.random_aij_deck_skin =
-											G.hand.cards[k2].ability.all_in_jest.random_aij_deck_skin
+											right_card.ability.all_in_jest.random_aij_deck_skin
 										changed_random_aij_deck_skin = true
 									end
 								else
@@ -124,14 +128,82 @@ local canvas = {
 									end
 								end
 								break
+							else
+								k2 = k2 + 1
 							end
-							k2 = k2 + 1
+						end
+
+						if next(SMODS.find_card("j_aij_identity_thief")) and k > 0 then
+							local k = card.rank
+							local k2 = k - 1
+							while k2 > 0 do
+								-- card.highlighted can be nil, and in lua (false == nil) is false where we want it to be true
+								-- So using 'not not' to force correct boolean value
+								if both_highlighted(card, G.hand.cards[k2]) then
+									local left_card = G.hand.cards[k2]
+									if left_card.ability.set == "Enhanced" then
+										if left_card.config.center.key ~= "m_aij_canvas" then
+											new_id_thief_enhancement = left_card.config.center.key
+										else
+											if
+												left_card.config.aij_other_center
+												and left_card.config.aij_other_center["center"]
+												and left_card.config.aij_other_center["center"].key
+											then
+												new_id_thief_enhancement =
+													left_card.config.aij_other_center["center"].key
+											else
+												new_id_thief_enhancement = "c_base"
+											end
+										end
+									elseif left_card.ability.set == "Default" then
+										new_id_thief_enhancement = "c_base"
+									end
+									break
+								else
+									k2 = k2 - 1
+								end
+							end
 						end
 					end
 				end
 
 				if new_suit or new_rank or changed_random_aij_deck_skin then
 					assert(SMODS.change_base(card, new_suit, new_rank))
+				end
+if new_id_thief_enhancement then
+					if card.config.center.key == "m_aij_canvas" then
+						local other_enhancement = card.config.aij_other_center
+							and card.config.aij_other_center["center"]
+							and card.config.aij_other_center["center"].key
+						if
+							other_enhancement ~= new_id_thief_enhancement
+							and not (new_id_thief_enhancement == "c_base" and not other_enhancement)
+						then
+							All_in_Jest.set_other_enhancement(card, new_id_thief_enhancement)
+						else
+							new_id_thief_enhancement = nil
+						end
+					else
+						if new_id_thief_enhancement == "c_base" then
+							local other_enhancement = card.config.aij_other_center
+								and card.config.aij_other_center["center"]
+								and card.config.aij_other_center["center"].key
+							if other_enhancement then
+								card:set_ability(G.P_CENTERS["m_aij_canvas"])
+								All_in_Jest.set_other_enhancement(card, "c_base")
+							else
+								new_id_thief_enhancement = nil
+							end
+						else
+							if card.config.center.key ~= new_id_thief_enhancement then
+								card:set_ability(G.P_CENTERS[new_id_thief_enhancement])
+								All_in_Jest.set_other_enhancement(card, "m_aij_canvas")
+							else
+								new_id_thief_enhancement = nil
+							end
+						end
+					end
 				end
 				local prev_hidden = card.front_hidden
 				card.front_hidden = card:should_hide_front()
@@ -146,7 +218,7 @@ local canvas = {
 					and G.hand.highlighted
 					and G.GAME
 					and G.GAME.facing_blind
-					and (new_suit or new_suit or (prev_hidden ~= card.front_hidden))
+					and (new_suit or new_suit or (prev_hidden ~= card.front_hidden) or new_id_thief_enhancement)
 				then
 					for k, v in ipairs(G.hand.highlighted) do
 						if v == card then

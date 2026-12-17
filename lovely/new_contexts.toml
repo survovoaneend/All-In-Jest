@@ -107,7 +107,7 @@ match_indent = true
 
 # Apply score reduction after hand calculates score
 # G.FUNCS.evaluate_play()
-[[patches]] 
+[[patches]]
 [patches.pattern]
 target = "functions/state_events.lua"
 pattern = "check_and_set_high_score('hand',  SMODS.calculate_round_score() )"
@@ -310,7 +310,6 @@ match_indent = true
 # if override then return true end
 # '''
 # match_indent = true
-#
 
 # Unused Context that Might be Used Eventually
 # [[patches]]

@@ -22,7 +22,7 @@ local simulated = {
 		if
 			context.aij_discard_played_hand
 			and context.other_card == card
-			and not card.ability.extra.played_this_round
+			and (not card.ability.extra.played_this_round or next(SMODS.find_card("j_aij_quantum_computing")))
 		then
 			card.ability.extra.played_this_round = true
 			return {
