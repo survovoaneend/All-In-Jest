@@ -91,7 +91,8 @@ local conspiracy_board = {
 							and not G.jokers.cards[i - 1].debuff
 							and G.jokers.cards[i + 1]
 							and (
-								G.jokers.cards[i + 1].ability.aij_consid_joker or G.jokers.cards[i + 1].config.center.key
+								G.jokers.cards[i + 1].ability.aij_consid_joker
+								or G.jokers.cards[i + 1].config.center.key
 							)
 						then
 							G.jokers.cards[i - 1].ability.aij_consid_joker = G.jokers.cards[i + 1].ability.aij_consid_joker
