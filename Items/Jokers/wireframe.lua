@@ -43,7 +43,7 @@ local wireframe = {
 		end
 		if context.after and G.GAME.current_round.hands_played == 0 then
 			return {
-				message = "Return!",
+				message = localize('k_aij_return_ex'),
 			}
 		end
 		if context.aij_discard_played_hand and G.GAME.current_round.hands_played == 0 then
