@@ -64,7 +64,6 @@ function All_in_Jest.set_other_enhancement(card, enhancement)
 	end -- enhancement must not be duplicate of main enhancement
 	if enhancement == "c_base" then
 		card.config.aij_other_center = nil
-		card:set_sprites(card.config.center)
 		return
 	end
 	SMODS.aij_applying_thing = true

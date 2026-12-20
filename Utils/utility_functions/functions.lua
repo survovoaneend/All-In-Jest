@@ -1,6 +1,16 @@
 -- Used in Vanilla functions where 'type' is overridden
 All_in_Jest.aij_alias_type = type
 
+function All_in_Jest.beneficial_blinds_in_play()
+	if G.jokers then
+		local psalmanazars = next(SMODS.find_card("j_aij_psalmanazar"))
+		if psalmanazars then
+			return true
+		end
+	end
+	return false
+end
+
 --repurposd from paperback
 function jest_poll_tag(seed, options)
 	-- This part is basically a copy of how the base game does it

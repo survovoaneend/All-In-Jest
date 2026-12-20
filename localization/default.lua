@@ -781,6 +781,22 @@ return {
 			},
 		},
 		Blind = {
+			--Small Blinds
+			bl_aij_the_temple = {
+				name = "The Temple",
+				text = {
+					"Create a Tarot",
+					"Card when a",
+					"hand is played"
+				},
+			},
+			bl_aij_the_long_con = {
+				name = "The Long Con",
+				text = {
+					"Disable this Antes",
+					"Boss Blind"
+				},
+			},
 			--Normal Blinds
 			bl_aij_the_beith = {
 				name = "The Beith",
@@ -4906,7 +4922,7 @@ return {
 				name = "Tilty Joker",
 				text = {
 					"{C:attention}Scoring{} cards give {C:attention}X#1#",
-					"their base {C:chips}Chips{}",
+					"their base {C:chips}Chips",
 				},
 			},
 			j_aij_opening_move = {
@@ -4989,7 +5005,7 @@ return {
 				name = "Doctor's Orders",
 				text = {
 					"{X:mult,C:white}X#1#{} Mult per {C:attention}9{} in the played",
-					"hand, {C:red}self destructs{} if no",
+					"hand, {C:red}self-destructs{} if no",
 					"{C:attention}9s{} were played",
 				},
 			},
@@ -6648,7 +6664,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per {C:green}reroll{} in the Shop,",
-					"{C:red}self destructs{} after {C:attention}#4#{} rerolls",
+					"{C:red}self-destructs{} after {C:attention}#4#{} rerolls",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}){}",
 				},
 			},
@@ -6826,12 +6842,10 @@ return {
 					},
 				},
 			},
-			j_aij_identity_thief = {
-				name = "Identity thief",
+			j_aij_identity_theif = {
+				name = "Identity Theif",
 				text = {
-					"{C:attention}#1#s{} copy the",
-					"{C:attention}enhancement{} of the card",
-					"to their left",
+					"",
 				},
 			},
 			j_aij_goblet = {
@@ -7100,7 +7114,9 @@ return {
 			j_aij_psalmanazar = {
 				name = "Psalmanazar",
 				text = {
-					"",
+					"Replaces the {C:attention}Small Blind",
+					"with a special {C:green}Beneficial",
+					"{C:green}Blind",
 				},
 			},
 			j_aij_dead_hand = {
@@ -7394,15 +7410,6 @@ return {
 					"{C:attention}discarded{} poker hand",
 				},
 			},
-			j_aij_zealot = {
-				name = "Zealot",
-				text = {
-					"If played hand is exactly",
-					"{C:attention}#1#{} {C:attention}#2#{C:attention}, {C:red}destroy{} it",
-					"and gain its {C:chips}Chips{}",
-					"{C:inactive}(Currently {C:chips}+#3#{C:inactive} chips){}",
-				},
-			},
 			j_aij_tortilla_chips = {
 				name = "Tortilla Chips",
 				text = {
@@ -7575,24 +7582,6 @@ return {
 					"{C:inactive}(Currently {X:mult,C:white}X#2#{}{C:inactive} Mult){}",
 				},
 			},
-			j_aij_dingus = {
-				name = "Dingus",
-				text = {
-					"{C:green,f:aij_wingdings2}uCw{}",
-					"{f:aij_wingdings2}F {X:mult,C:white,f:aij_wingdings2}Ot8u{}",
-					"{C:attention,f:aij_wingdings2}9 +{}",
-					"{C:inactive,f:aij_wingdings2}E Ou8t D{}",
-				},
-			},
-			j_aij_the_boogg = {
-				name = "The Böõgg",
-				text = {
-					"When any Joker is {C:money}sold{}",
-					"or {C:red}destroyed{}, a random",
-					"card held in hand",
-					"becomes a {C:attention}#1#{}",
-				},
-			},
 			j_aij_hangman = {
 				name = "Hangman",
 				text = {
@@ -7603,7 +7592,7 @@ return {
 					},
 					{
 						"If not triggered for {C:attention}#3# rounds,",
-						"{C:red}self destructs{} and creates a {C:tarot}Death{}",
+						"{C:red}self-destructs{} and creates a {C:tarot}Death{}",
 					},
 				},
 			},
@@ -7628,9 +7617,7 @@ return {
 			j_aij_quantum_computing = {
 				name = "Quantum Computing",
 				text = {
-					"{C:attention}#1#s{} can return",
-					"to your hand an {C:attention}unlimited{}",
-					"number of times",
+					"",
 				},
 			},
 			j_aij_akahachi = {
@@ -7766,11 +7753,7 @@ return {
 			j_aij_third_degree = {
 				name = "Third Degree",
 				text = {
-					"This joker gains {X:mult,C:white}X#1#{} Mult",
-					"when a {C:attention}#2#{}",
-					"levels up your {C:attention}most",
-					"{C:attention}played{} poker hand",
-					"{C:inactive}(Currently {X:mult,C:white}X#3#{} {C:inactive}Mult){}",
+					"",
 				},
 			},
 			j_aij_dynamic_duo = {
@@ -7874,10 +7857,7 @@ return {
 			j_aij_dendrochronology = {
 				name = "Dendrochronology",
 				text = {
-					"{C:attention}#1#s{} held in hand",
-					"at end of round",
-					"{C:attention}permanetly{} increase",
-					"their scaling by {C:chips}+#2# Chips{}",
+					"",
 				},
 			},
 			j_aij_constable = {
@@ -7948,7 +7928,7 @@ return {
 				text = {
 					"When {C:attention}Blind{} is selected",
 					"create a {C:dark_edition}Negative",
-					"Ephemeral {C:attention}Food Joker",
+					"Ephemeral {C:attention}Food Joker"
 				},
 			},
 			j_aij_earl = {
@@ -7956,13 +7936,6 @@ return {
 				text = {
 					"{C:attention}Kings{} held in",
 					"hand earn {C:money}$#1#",
-				},
-			},
-			j_aij_cryoseism = {
-				name = "Cryoseism",
-				text = {
-					"{X:mult,C:white}X#1#{} Mult if played hand",
-					"contains an {C:attention}#2#{}",
 				},
 			},
 			j_aij_grumpy_gus = {
@@ -8276,16 +8249,14 @@ return {
 			j_aij_snow_cone = {
 				name = "Snow Cone",
 				text = {
-					"{C:green}#1# in #2#{} chance to turn all",
-					"played cards into {C:attention}#3#s{},",
-					"{C:red}Self destructs{} after activating",
+					"",
 				},
 			},
 			j_aij_gelato = {
 				name = "Gelato",
 				text = {
 					"Earn {C:money}$#1#{} at end of",
-					"{C:attention}round{}, {C:red}self destructs{}",
+					"{C:attention}round{}, {C:red}self-destructs{}",
 					"if Blind is not beaten",
 					"in a {C:attention}single hand{}",
 				},
@@ -8306,7 +8277,7 @@ return {
 						"when scored",
 					},
 					{
-						"{C:red}Self destructs{} after triggering",
+						"{C:red}Self-destructs{} after triggering",
 					},
 				},
 			},
@@ -8319,7 +8290,7 @@ return {
 						"to {C:attention}permanently{} gain {X:mult,C:white}X#3#{} Mult",
 					},
 					{
-						"{C:red}Self destructs{} after triggering",
+						"{C:red}Self-destructs{} after triggering",
 					},
 				},
 			},
@@ -9370,15 +9341,6 @@ return {
 					"{S:1.1,C:red,E:2}self destructs{}",
 				},
 			},
-			j_aij_platinum_joker = {
-				name = "Platinum Joker",
-				text = {
-					"{C:attention}#1#s{} give",
-					"an additional {C:money}$2{}",
-					"per {C:attention}Joker{} card",
-					"{C:inactive}(Currently {C:money}+$#2#{C:inactive}){}",
-				},
-			},
 
 			j_aij_prototype = {
 				name = "Prototype",
@@ -9674,7 +9636,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per hand played,",
-					"{C:red}self destructs{} after",
+					"{C:red}self-destructs{} after",
 					"defeating {C:attention}#3#{} {C:attention}Boss Blinds{}",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#4#{C:inactive}/{C:attention}#3#{C:inactive}){}",
 				},
@@ -11602,7 +11564,7 @@ return {
 					"{C:attention}30%{} chance for Jokers",
 					"in shops or booster packs",
 					"to have an {C:attention}Introverted{} sticker",
-					"{C:inactive,s:0.8}(Self destructs when selecting",
+					"{C:inactive,s:0.8}(Self-destructs when selecting",
 					"{C:inactive,s:0.8}Blind with full Joker slots)",
 				},
 			},
@@ -12088,7 +12050,7 @@ return {
 			aij_introverted = {
 				name = "Introverted",
 				text = {
-					"{C:red}Self destructs{} if",
+					"{C:red}Self-destructs{} if",
 					"Blind is selected",
 					"with full Joker slots",
 				},
@@ -12161,14 +12123,14 @@ return {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round",
+					"end of {C:attention}round"
 				},
 			},
 			aij_ephemeral = {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round",
+					"end of {C:attention}round"
 				},
 			},
 			-- (not a sticker but treated as such)
