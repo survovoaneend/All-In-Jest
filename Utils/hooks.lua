@@ -398,8 +398,8 @@ function SMODS.get_new_blind(blind_type)
 	local ret_boss = get_new_blindref(blind_type)
 	local attempt = 0
 	while ret_boss == "bl_small" and All_in_Jest.beneficial_blinds_in_play() do
-		ret_boss = SMODS.poll_object({ type = "Blind", blind_type = blind_type, seed = (blind_type or "boss")
-			.. attempt })
+		ret_boss =
+			SMODS.poll_object({ type = "Blind", blind_type = blind_type, seed = (blind_type or "boss") .. attempt })
 		attempt = attempt + 1
 	end
 	return ret_boss
