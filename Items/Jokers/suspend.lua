@@ -1,28 +1,23 @@
 local suspend = {
 	object_type = "Joker",
-	order = 1021,
+	order = 994,
 	ignore = true,
 
 	key = "suspend",
-	config = {
-		extra = {},
-	},
+	config = {},
 	attributes = {},
 	rarity = 1,
-	-- unlock_condition = { hidden = true },
-	pos = { x = 8, y = 47 },
+	pos = { x = 19, y = 46 },
 	atlas = "joker_atlas",
 	cost = 4,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = true,
 	eternal_compat = true,
-	-- soul_pos = { x = 8, y = 48},
+	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		return {
-			vars = {},
-		}
+		return {}
 	end,
 
 	calculate = function(self, card, context) end,
