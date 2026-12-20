@@ -787,14 +787,14 @@ return {
 				text = {
 					"Create a Tarot",
 					"Card when a",
-					"hand is played"
+					"hand is played",
 				},
 			},
 			bl_aij_the_long_con = {
 				name = "The Long Con",
 				text = {
 					"Disable this Antes",
-					"Boss Blind"
+					"Boss Blind",
 				},
 			},
 			--Normal Blinds
@@ -7928,7 +7928,7 @@ return {
 				text = {
 					"When {C:attention}Blind{} is selected",
 					"create a {C:dark_edition}Negative",
-					"Ephemeral {C:attention}Food Joker"
+					"Ephemeral {C:attention}Food Joker",
 				},
 			},
 			j_aij_earl = {
@@ -12123,14 +12123,14 @@ return {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			aij_ephemeral = {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			-- (not a sticker but treated as such)
