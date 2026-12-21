@@ -15,6 +15,10 @@ local the_temple = {
 	end,
 
 	calculate = function(self, blind, context)
+		local temp = G.GAME.blind and G.GAME.blind.disabled
+		if temp then
+			return
+		end
 		if context.after then
 			if #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
 				G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
