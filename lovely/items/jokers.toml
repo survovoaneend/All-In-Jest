@@ -52,7 +52,7 @@ hand_chips = mod_chips(nu_chip or hand_chips)
 '''
 payload = '''
 local bullet_kings = SMODS.find_card('j_aij_bullet_king')
-if next(bullet_kings) then
+if next(bullet_kings) and context.cardarea == G.play and card:get_id() == 13 then
     All_in_Jest.bullet_king_end_of_round({cardarea = G.hand, end_of_round = true, beat_boss = G.GAME.blind.boss }, G.play.cards, bullet_kings[1])
 end
 '''
