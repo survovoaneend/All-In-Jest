@@ -47,6 +47,7 @@ local baddata = {
 						{ 7, 19 },
 						{ 8, 19 },
 						{ 9, 19 },
+						{ 18, 45 },
 					}
 				if anim.cur_frame >= anim.temp_hold and not (anim.other_cur_frame >= anim.other_temp_hold) then
 					anim.fps = math.random(7, 12)
