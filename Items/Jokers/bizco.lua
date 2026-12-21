@@ -1,6 +1,6 @@
 local bizco = {
 	object_type = "Joker",
-	order = 1063,
+	order = 11063,
 
 	key = "bizco",
 	config = {

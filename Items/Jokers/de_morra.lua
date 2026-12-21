@@ -1,6 +1,6 @@
 local de_morra = {
 	object_type = "Joker",
-	order = 10002,
+	order = 110002,
 	ignore = true,
 
 	key = "de_morra",

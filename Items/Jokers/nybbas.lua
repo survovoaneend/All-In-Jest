@@ -1,6 +1,6 @@
 local nybbas = {
 	object_type = "Joker",
-	order = 1001,
+	order = 11001,
 	ignore = true,
 
 	key = "nybbas",

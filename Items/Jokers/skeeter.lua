@@ -1,6 +1,6 @@
 local skeeter = {
 	object_type = "Joker",
-	order = 10010,
+	order = 110010,
 	ignore = true,
 
 	key = "skeeter",

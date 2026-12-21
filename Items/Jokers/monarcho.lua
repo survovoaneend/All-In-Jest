@@ -1,6 +1,6 @@
 local monarcho = {
 	object_type = "Joker",
-	order = 1003,
+	order = 11003,
 	ignore = true,
 
 	key = "monarcho",

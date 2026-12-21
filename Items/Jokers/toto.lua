@@ -1,6 +1,6 @@
 local toto = {
 	object_type = "Joker",
-	order = 1011,
+	order = 11011,
 
 	key = "toto",
 	config = {

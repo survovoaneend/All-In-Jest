@@ -1,6 +1,6 @@
 local angoulevent = {
 	object_type = "Joker",
-	order = 1039,
+	order = 11039,
 
 	key = "angoulevent",
 	config = {

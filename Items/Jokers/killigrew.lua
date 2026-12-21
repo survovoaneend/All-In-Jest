@@ -1,6 +1,6 @@
 local killigrew = {
 	object_type = "Joker",
-	order = 1031,
+	order = 11031,
 	lite = true,
 	key = "killigrew",
 	config = {

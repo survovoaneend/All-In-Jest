@@ -1,6 +1,6 @@
 local colquhoun = {
 	object_type = "Joker",
-	order = 1019,
+	order = 11019,
 
 	key = "colquhoun",
 	config = {

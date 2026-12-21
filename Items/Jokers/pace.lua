@@ -1,6 +1,6 @@
 local pace = {
 	object_type = "Joker",
-	order = 1023,
+	order = 11023,
 
 	key = "pace",
 	config = {

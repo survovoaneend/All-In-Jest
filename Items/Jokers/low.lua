@@ -1,6 +1,6 @@
 local low = {
 	object_type = "Joker",
-	order = 10015,
+	order = 110015,
 	ignore = true,
 
 	key = "low",

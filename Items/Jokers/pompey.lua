@@ -1,6 +1,6 @@
 local pompey = {
 	object_type = "Joker",
-	order = 1004,
+	order = 11004,
 
 	key = "pompey",
 	config = {

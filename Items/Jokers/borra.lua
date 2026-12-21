@@ -1,6 +1,6 @@
 local borra = {
 	object_type = "Joker",
-	order = 1029,
+	order = 11029,
 
 	key = "borra",
 	config = {
@@ -61,10 +61,10 @@ local borra = {
 
 	calculate = function(self, card, context)
 		local triggers = (
-			context.setting_ability
-			and not context.unchanged
-			and All_in_Jest.is_real_playing_card(context.other_card)
-		)
+				context.setting_ability
+				and not context.unchanged
+				and All_in_Jest.is_real_playing_card(context.other_card)
+			)
 			or (context.individual and context.cardarea == G.play)
 			or context.press_play
 			or context.ante_change
@@ -162,36 +162,36 @@ local borra = {
 			local compatible = G.P_CENTERS[new_ability.key][card.config.center.key .. "_compat"]
 			compatible = compatible ~= false
 			local main_end = (card.area and card.area == G.jokers)
-					and {
-						{
-							n = G.UIT.C,
-							config = { align = "tm", minh = 0.4 },
-							nodes = {
-								{
-									n = G.UIT.C,
-									config = {
-										align = "m",
-										colour = compatible and mix_colours(G.C.GREEN, G.C.JOKER_GREY, 0.8)
-											or mix_colours(G.C.RED, G.C.JOKER_GREY, 0.8),
-										r = 0.05,
-										padding = 0.06,
-									},
-									nodes = {
-										{
-											n = G.UIT.T,
-											config = {
-												text = " " .. (compatible and localize("k_compatible") or localize(
-													"k_incompatible"
-												)) .. " ",
-												colour = G.C.UI.TEXT_LIGHT,
-												scale = 0.32 * 0.8,
-											},
+				and {
+					{
+						n = G.UIT.C,
+						config = { align = "tm", minh = 0.4 },
+						nodes = {
+							{
+								n = G.UIT.C,
+								config = {
+									align = "m",
+									colour = compatible and mix_colours(G.C.GREEN, G.C.JOKER_GREY, 0.8)
+										or mix_colours(G.C.RED, G.C.JOKER_GREY, 0.8),
+									r = 0.05,
+									padding = 0.06,
+								},
+								nodes = {
+									{
+										n = G.UIT.T,
+										config = {
+											text = " " .. (compatible and localize("k_compatible") or localize(
+												"k_incompatible"
+											)) .. " ",
+											colour = G.C.UI.TEXT_LIGHT,
+											scale = 0.32 * 0.8,
 										},
 									},
 								},
 							},
 						},
-					}
+					},
+				}
 				or nil
 			desc_nodes[#desc_nodes + 1] = main_end
 

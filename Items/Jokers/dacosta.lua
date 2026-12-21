@@ -1,6 +1,6 @@
 local dacosta = {
 	object_type = "Joker",
-	order = 1015,
+	order = 11015,
 
 	key = "dacosta",
 	config = {},

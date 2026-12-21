@@ -1,6 +1,6 @@
 local cairoli = {
 	object_type = "Joker",
-	order = 1076,
+	order = 11076,
 	key = "cairoli",
 	config = {
 		extra = {

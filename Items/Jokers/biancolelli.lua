@@ -1,6 +1,6 @@
 local biancolelli = {
 	object_type = "Joker",
-	order = 1010,
+	order = 11010,
 
 	key = "biancolelli",
 	config = {},

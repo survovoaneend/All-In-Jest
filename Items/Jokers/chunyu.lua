@@ -1,6 +1,6 @@
 local chunyu = {
 	object_type = "Joker",
-	order = 1053,
+	order = 11053,
 	ignore = true,
 
 	key = "chunyu",

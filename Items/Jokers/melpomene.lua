@@ -1,6 +1,6 @@
 local melpomene = {
 	object_type = "Joker",
-	order = 1066,
+	order = 11066,
 
 	key = "melpomene",
 	config = {},

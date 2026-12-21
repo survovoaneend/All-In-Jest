@@ -1,6 +1,6 @@
 local zerco = {
 	object_type = "Joker",
-	order = 1033,
+	order = 11033,
 
 	key = "zerco",
 	config = {},

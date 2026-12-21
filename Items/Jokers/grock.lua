@@ -1,6 +1,6 @@
 local grock = {
 	object_type = "Joker",
-	order = 1012,
+	order = 11012,
 	ignore = true,
 	key = "grock",
 	config = {},

@@ -1,6 +1,6 @@
 local brusquet = {
 	object_type = "Joker",
-	order = 1035,
+	order = 11035,
 	ignore = true,
 
 	key = "brusquet",

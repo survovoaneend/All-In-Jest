@@ -1,6 +1,6 @@
 local shir_ei = {
 	object_type = "Joker",
-	order = 1051,
+	order = 11051,
 	ignore = true,
 
 	key = "shir_ei",

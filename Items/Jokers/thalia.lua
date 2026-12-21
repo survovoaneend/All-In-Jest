@@ -1,6 +1,6 @@
 local thalia = {
 	object_type = "Joker",
-	order = 1067,
+	order = 11067,
 
 	key = "thalia",
 	config = {

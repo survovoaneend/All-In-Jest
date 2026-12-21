@@ -1,6 +1,6 @@
 local buzheninova = {
 	object_type = "Joker",
-	order = 1045,
+	order = 11045,
 	ignore = true,
 	key = "buzheninova",
 	config = {},

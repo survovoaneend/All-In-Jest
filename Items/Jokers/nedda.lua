@@ -1,6 +1,6 @@
 local nedda = {
 	object_type = "Joker",
-	order = 1008,
+	order = 11008,
 
 	key = "nedda",
 	config = {

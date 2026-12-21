@@ -1,6 +1,6 @@
 local guillaume = {
 	object_type = "Joker",
-	order = 1026,
+	order = 11026,
 
 	key = "guillaume",
 	config = {

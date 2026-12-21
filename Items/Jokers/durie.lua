@@ -1,6 +1,6 @@
 local durie = {
 	object_type = "Joker",
-	order = 1016,
+	order = 11016,
 	ignore = true,
 
 	key = "durie",

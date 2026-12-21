@@ -1,6 +1,6 @@
 local pellesini = {
 	object_type = "Joker",
-	order = 1007,
+	order = 11007,
 
 	key = "pellesini",
 	config = {},

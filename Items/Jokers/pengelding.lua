@@ -1,6 +1,6 @@
 local pengelding = {
 	object_type = "Joker",
-	order = 10015,
+	order = 110015,
 
 	key = "pengelding",
 	config = {

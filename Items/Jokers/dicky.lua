@@ -1,6 +1,6 @@
 local dicky = {
 	object_type = "Joker",
-	order = 1070,
+	order = 11070,
 	key = "dicky",
 	config = {
 		extra = {

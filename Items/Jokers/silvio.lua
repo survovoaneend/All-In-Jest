@@ -1,6 +1,6 @@
 local silvio = {
 	object_type = "Joker",
-	order = 1009,
+	order = 11009,
 
 	key = "silvio",
 	config = {

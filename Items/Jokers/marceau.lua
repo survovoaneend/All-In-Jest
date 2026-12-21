@@ -1,6 +1,6 @@
 local marceau = {
 	object_type = "Joker",
-	order = 10025,
+	order = 110025,
 
 	key = "marceau",
 	config = {

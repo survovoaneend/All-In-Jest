@@ -1,6 +1,6 @@
 local saluto = {
 	object_type = "Joker",
-	order = 1077,
+	order = 11077,
 	key = "saluto",
 	config = {},
 	attributes = { "generation" },

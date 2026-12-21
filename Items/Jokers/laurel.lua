@@ -1,6 +1,6 @@
 local laurel = {
 	object_type = "Joker",
-	order = 1069,
+	order = 11069,
 
 	key = "laurel",
 	config = {

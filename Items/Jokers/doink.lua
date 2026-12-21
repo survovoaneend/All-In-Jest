@@ -1,6 +1,6 @@
 local doink = {
 	object_type = "Joker",
-	order = 1002,
+	order = 11002,
 	ignore = true,
 
 	key = "doink",

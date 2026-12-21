@@ -1,6 +1,6 @@
 local bogdonoff = {
 	object_type = "Joker",
-	order = 1071,
+	order = 11071,
 	key = "bogdonoff",
 	config = {
 		extra = {

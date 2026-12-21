@@ -1,6 +1,6 @@
 local coryat = {
 	object_type = "Joker",
-	order = 1040,
+	order = 11040,
 
 	key = "coryat",
 	config = {

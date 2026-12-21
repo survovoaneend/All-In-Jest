@@ -1,6 +1,6 @@
 local thomazina = {
 	object_type = "Joker",
-	order = 1024,
+	order = 11024,
 	lite = true,
 	key = "thomazina",
 	config = {

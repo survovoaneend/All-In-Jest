@@ -5,7 +5,7 @@ SMODS.Sound({
 
 local dor = {
 	object_type = "Joker",
-	order = 1020,
+	order = 11020,
 
 	key = "dor",
 	config = {

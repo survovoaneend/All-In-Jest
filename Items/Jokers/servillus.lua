@@ -1,6 +1,6 @@
 local servillus = {
 	object_type = "Joker",
-	order = 10028,
+	order = 110028,
 
 	key = "servillus",
 	config = {

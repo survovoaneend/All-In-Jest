@@ -1,6 +1,6 @@
 local naiteh = {
 	object_type = "Joker",
-	order = 1058,
+	order = 11058,
 	lite = true,
 	key = "naiteh",
 	config = {

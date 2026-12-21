@@ -9418,6 +9418,13 @@ return {
 					"",
 				},
 			},
+			j_aij_bowling_pin = {
+				name = "Bowling Pin",
+				text = {
+					"Cards {C:attention}held in hand{}",
+					"give {C:mult}+#1#{} Mult"
+				},
+			},
 			j_aij_chaos_orb = {
 				name = "Chaos Orb",
 				text = {
@@ -9436,36 +9443,6 @@ return {
 					"On Death, or when this joker is {C:money}sold{},",
 					"{C:red}reset{} to the beginning of the ante",
 					"{S:1.1,C:red,E:2}self destructs{}",
-				},
-			},
-			j_aij_one_bit_joker = {
-				name = "1-Bit Joker",
-				text = {
-					"",
-				},
-			},
-			j_aij_card_shop = {
-				name = "Card Shop",
-				text = {
-					"",
-				},
-			},
-			j_aij_pour_one_out = {
-				name = "Pour One Out",
-				text = {
-					"",
-				},
-			},
-			j_aij_suspend = {
-				name = "Suspend",
-				text = {
-					"",
-				},
-			},
-			j_aij_chaos_orb = {
-				name = "Chaos Orb",
-				text = {
-					"",
 				},
 			},
 			j_aij_black_white_black_white_black_white_black_white_black_white_gray = {

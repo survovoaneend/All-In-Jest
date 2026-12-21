@@ -1,6 +1,6 @@
 local moros = {
 	object_type = "Joker",
-	order = 10017,
+	order = 110017,
 	ignore = true,
 
 	key = "moros",

@@ -1,6 +1,6 @@
 local talhak = {
 	object_type = "Joker",
-	order = 1059,
+	order = 11059,
 
 	key = "talhak",
 	config = {

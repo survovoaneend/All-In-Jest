@@ -1,6 +1,6 @@
 local bluet = {
 	object_type = "Joker",
-	order = 1041,
+	order = 11041,
 
 	key = "bluet",
 	config = {},

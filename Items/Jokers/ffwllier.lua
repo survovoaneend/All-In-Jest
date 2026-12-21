@@ -1,6 +1,6 @@
 local ffwllier = {
 	object_type = "Joker",
-	order = 1049,
+	order = 11049,
 	ignore = true,
 
 	key = "Ffwllier",

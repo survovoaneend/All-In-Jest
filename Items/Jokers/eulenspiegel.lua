@@ -1,6 +1,6 @@
 local eulenspiegel = {
 	object_type = "Joker",
-	order = 1013,
+	order = 11013,
 
 	key = "eulenspiegel",
 	config = {

@@ -1,6 +1,6 @@
 local mathurine = {
 	object_type = "Joker",
-	order = 1025,
+	order = 11025,
 	ignore = true,
 
 	key = "mathurine",

@@ -1,6 +1,6 @@
 local you_meng = {
 	object_type = "Joker",
-	order = 1056,
+	order = 11056,
 	ignore = true,
 
 	key = "sexton",

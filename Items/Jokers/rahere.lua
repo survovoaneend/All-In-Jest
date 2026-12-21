@@ -1,6 +1,6 @@
 local rahere = {
 	object_type = "Joker",
-	order = 1036,
+	order = 11036,
 	ignore = true,
 
 	key = "rahere",

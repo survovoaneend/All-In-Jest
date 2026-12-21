@@ -1,6 +1,6 @@
 local touchstone = {
 	object_type = "Joker",
-	order = 1005,
+	order = 11005,
 
 	key = "touchstone",
 	config = {

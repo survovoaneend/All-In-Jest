@@ -1,6 +1,6 @@
 local muckle = {
 	object_type = "Joker",
-	order = 10011,
+	order = 110011,
 	ignore = true,
 
 	key = "muckle",

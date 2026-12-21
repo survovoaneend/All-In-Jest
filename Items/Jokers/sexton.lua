@@ -1,6 +1,6 @@
 local sexton = {
 	object_type = "Joker",
-	order = 1055,
+	order = 11055,
 	ignore = true,
 
 	key = "sexton",

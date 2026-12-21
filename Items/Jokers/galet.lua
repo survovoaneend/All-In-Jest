@@ -1,6 +1,6 @@
 local galet = {
 	object_type = "Joker",
-	order = 10008,
+	order = 110008,
 	ignore = true,
 
 	key = "galet",

@@ -1,6 +1,6 @@
 local lavatch = {
 	object_type = "Joker",
-	order = 1048,
+	order = 11048,
 
 	key = "lavatch",
 	config = {

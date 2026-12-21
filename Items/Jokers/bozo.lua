@@ -1,6 +1,6 @@
 local bozo = {
 	object_type = "Joker",
-	order = 1065,
+	order = 11065,
 
 	key = "bozo",
 	config = {

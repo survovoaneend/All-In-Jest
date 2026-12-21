@@ -1,6 +1,6 @@
 local pablillos = {
 	object_type = "Joker",
-	order = 1064,
+	order = 11064,
 
 	key = "pablillos",
 	config = {},

@@ -1,6 +1,6 @@
 local gong_gil = {
 	object_type = "Joker",
-	order = 1038,
+	order = 11038,
 	ignore = true,
 
 	key = "gong_gil",

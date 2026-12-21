@@ -1,6 +1,6 @@
 local pipine = {
 	object_type = "Joker",
-	order = 1043,
+	order = 11043,
 
 	key = "pipine",
 	config = {

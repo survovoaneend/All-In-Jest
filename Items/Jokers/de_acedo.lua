@@ -1,6 +1,6 @@
 local de_acedo = {
 	object_type = "Joker",
-	order = 10003,
+	order = 11003,
 	ignore = true,
 
 	key = "de_acedo",

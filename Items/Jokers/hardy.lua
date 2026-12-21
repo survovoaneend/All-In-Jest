@@ -1,6 +1,6 @@
 local hardy = {
 	object_type = "Joker",
-	order = 1068,
+	order = 11068,
 	key = "hardy",
 	config = {},
 	attributes = { "modify_card", "enhancements", "editions" },

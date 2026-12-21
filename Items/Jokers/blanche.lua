@@ -1,6 +1,6 @@
 local blanche = {
 	object_type = "Joker",
-	order = 1069,
+	order = 11069,
 	ignore = true,
 	key = "blanche",
 	config = {},

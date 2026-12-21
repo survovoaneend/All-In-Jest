@@ -1,6 +1,6 @@
 local dongfang = {
 	object_type = "Joker",
-	order = 1032,
+	order = 11032,
 
 	key = "dongfang",
 	config = {

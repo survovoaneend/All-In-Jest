@@ -1,6 +1,6 @@
 local tarlton = {
 	object_type = "Joker",
-	order = 1027,
+	order = 11027,
 
 	key = "tarlton",
 	config = {

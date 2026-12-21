@@ -1,6 +1,6 @@
 local deburau = {
 	object_type = "Joker",
-	order = 1014,
+	order = 11014,
 	ignore = true,
 	key = "deburau",
 	config = {},

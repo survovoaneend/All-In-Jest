@@ -1,6 +1,6 @@
 local wamba = {
 	object_type = "Joker",
-	order = 10007,
+	order = 110007,
 
 	key = "wamba",
 	config = {
@@ -102,4 +102,5 @@ function SMODS.create_card(args)
 	end
 	return create_card_ref(args)
 end
+
 return { name = { "Jokers" }, items = { wamba } }

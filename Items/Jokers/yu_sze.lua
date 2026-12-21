@@ -1,6 +1,6 @@
 local yu_sze = {
 	object_type = "Joker",
-	order = 1034,
+	order = 11034,
 
 	key = "yu_sze",
 	config = {

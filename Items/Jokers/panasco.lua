@@ -1,6 +1,6 @@
 local panasco = {
 	object_type = "Joker",
-	order = 10006,
+	order = 110006,
 	ignore = true,
 
 	key = "panasco",

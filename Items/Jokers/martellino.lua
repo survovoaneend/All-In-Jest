@@ -1,6 +1,6 @@
 local martellino = {
 	object_type = "Joker",
-	order = 1050,
+	order = 11050,
 
 	key = "martellino",
 	config = {
@@ -41,7 +41,7 @@ local martellino = {
 				end
 				return {
 					message = (cardd.ability.marte_rounds < cardd.ability.total_rounds)
-							and (cardd.ability.marte_rounds .. "/" .. cardd.ability.total_rounds)
+						and (cardd.ability.marte_rounds .. "/" .. cardd.ability.total_rounds)
 						or localize("k_active_ex"),
 					colour = G.C.FILTER,
 				}

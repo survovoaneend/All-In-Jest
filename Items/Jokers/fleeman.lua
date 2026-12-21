@@ -1,6 +1,6 @@
 local fleeman = {
 	object_type = "Joker",
-	order = 1018,
+	order = 11018,
 	ignore = true,
 	key = "fleeman",
 	config = {},

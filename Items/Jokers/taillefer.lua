@@ -1,6 +1,6 @@
 local taillefer = {
 	object_type = "Joker",
-	order = 1030,
+	order = 11030,
 
 	key = "taillefer",
 	config = {

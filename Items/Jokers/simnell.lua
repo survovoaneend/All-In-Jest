@@ -1,6 +1,6 @@
 local simnell = {
 	object_type = "Joker",
-	order = 10016,
+	order = 110016,
 	ignore = true,
 
 	key = "simnell",

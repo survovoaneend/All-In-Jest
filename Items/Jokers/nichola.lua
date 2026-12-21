@@ -1,6 +1,6 @@
 local nichola = {
 	object_type = "Joker",
-	order = 1017,
+	order = 11017,
 	lite = true,
 	key = "nichola",
 	config = {},

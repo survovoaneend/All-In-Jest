@@ -1,6 +1,6 @@
 local golitsyn = {
 	object_type = "Joker",
-	order = 1044,
+	order = 11044,
 	ignore = true,
 	key = "golitsyn",
 	config = {},
@@ -89,4 +89,5 @@ function CardArea:shuffle(_seed)
 
 	return ref
 end
+
 return { name = { "Jokers" }, items = { golitsyn } }

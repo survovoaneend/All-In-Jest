@@ -1,6 +1,6 @@
 local yakov = {
 	object_type = "Joker",
-	order = 1046,
+	order = 11046,
 	ignore = true,
 
 	key = "yakov",

@@ -1,6 +1,6 @@
 local stone = {
 	object_type = "Joker",
-	order = 10014,
+	order = 110014,
 	ignore = true,
 
 	key = "stone",

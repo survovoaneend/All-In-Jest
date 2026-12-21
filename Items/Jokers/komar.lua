@@ -1,6 +1,6 @@
 local komar = {
 	object_type = "Joker",
-	order = 1047,
+	order = 11047,
 
 	key = "komar",
 	config = {},

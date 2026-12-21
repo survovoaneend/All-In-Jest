@@ -62,7 +62,7 @@ end
 
 local dongtong = {
 	object_type = "Joker",
-	order = 1057,
+	order = 11057,
 
 	key = "dongtong",
 	config = {

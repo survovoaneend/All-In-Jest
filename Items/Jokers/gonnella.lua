@@ -1,6 +1,6 @@
 local gonnella = {
 	object_type = "Joker",
-	order = 1037,
+	order = 11037,
 
 	key = "gonnella",
 	config = {},

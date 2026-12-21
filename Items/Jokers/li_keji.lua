@@ -1,6 +1,6 @@
 local li_keji = {
 	object_type = "Joker",
-	order = 10005,
+	order = 110005,
 	ignore = true,
 
 	key = "li_keji",

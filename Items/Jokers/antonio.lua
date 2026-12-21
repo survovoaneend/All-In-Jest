@@ -1,6 +1,6 @@
 local antonio = {
 	object_type = "Joker",
-	order = 10004,
+	order = 110004,
 
 	key = "antonio",
 	config = {

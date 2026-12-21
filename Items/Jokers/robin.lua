@@ -1,6 +1,6 @@
 local robin = {
 	object_type = "Joker",
-	order = 10013,
+	order = 110013,
 	ignore = true,
 
 	key = "robin",

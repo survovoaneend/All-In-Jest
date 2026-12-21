@@ -1,6 +1,6 @@
 local sommers = {
 	object_type = "Joker",
-	order = 1022,
+	order = 11022,
 
 	key = "sommers",
 	config = {

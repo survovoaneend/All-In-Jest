@@ -1,6 +1,6 @@
 local xinmo = {
 	object_type = "Joker",
-	order = 1052,
+	order = 11052,
 
 	key = "xinmo",
 	config = {

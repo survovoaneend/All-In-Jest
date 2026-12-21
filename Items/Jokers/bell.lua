@@ -1,6 +1,6 @@
 local bell = {
 	object_type = "Joker",
-	order = 1078,
+	order = 11078,
 	ignore = true,
 	key = "bell",
 	config = {},

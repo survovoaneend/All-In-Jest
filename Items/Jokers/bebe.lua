@@ -1,6 +1,6 @@
 local bebe = {
 	object_type = "Joker",
-	order = 1042,
+	order = 11042,
 
 	key = "bebe",
 	config = {

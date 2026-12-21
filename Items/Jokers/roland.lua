@@ -1,6 +1,6 @@
 local roland = {
 	object_type = "Joker",
-	order = 1028,
+	order = 11028,
 	ignore = true,
 	key = "roland",
 	config = {},
