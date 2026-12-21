@@ -3,7 +3,7 @@ SMODS.DynaTextEffect({
 	draw_override = function(dynatext)
 		local colour = G.C.RED
 		local table_val = type(dynatext.config.string) == "string"
-			and { string = dynatext.config.string, colour = colour }
+				and { string = dynatext.config.string, colour = colour }
 			or dynatext.config.string
 		dynatext.config.strings = dynatext.config.strings or { dynatext.config.string }
 		local loc_mult = dynatext.config.strings[1][1]
