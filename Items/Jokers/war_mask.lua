@@ -1,7 +1,6 @@
 local war_mask = {
 	object_type = "Joker",
 	order = 919,
-	ignore = true,
 
 	key = "war_mask",
 	config = {},

@@ -10,7 +10,6 @@ local the_isle = {
 	pos = { x = 0, y = 12 },
 	order = 0.013,
 	dollars = 3,
-	ignore = true,
 	in_pool = function(self)
 		return All_in_Jest.beneficial_blinds_in_play()
 	end,

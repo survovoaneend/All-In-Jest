@@ -1,7 +1,6 @@
 local dendrochronology = {
 	object_type = "Joker",
 	order = 684,
-	ignore = true,
 
 	key = "dendrochronology",
 	config = {

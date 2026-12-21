@@ -7456,6 +7456,15 @@ return {
 					"{C:attention}discarded{} poker hand",
 				},
 			},
+			j_aij_zealot = {
+				name = "Zealot",
+				text = {
+					"If played hand is exactly",
+					"{C:attention}#1# Fervent Card{}, destroy it",
+					"and gain its {C:attention}Chips{}",
+					"{C:inactive}(Currently {C:chips}+#3#{C:inactive} Chips){}",
+				},
+			},
 			j_aij_tortilla_chips = {
 				name = "Tortilla Chips",
 				text = {
@@ -7681,7 +7690,9 @@ return {
 			j_aij_quantum_computing = {
 				name = "Quantum Computing",
 				text = {
-					"",
+					"{C:attention}Simulated Cards{} can return",
+					"to your hand an {C:attention}unlimited{}",
+					"number of times"
 				},
 			},
 			j_aij_akahachi = {
@@ -7817,7 +7828,11 @@ return {
 			j_aij_third_degree = {
 				name = "Third Degree",
 				text = {
-					"",
+					"This Joker gains {X:mult,C:white}X#1#{} Mult",
+					"when a {C:attention}#2#{}",
+					"levels up your {C:attention}most played{}",
+					"poker hand",
+					"{C:inactive}(Currently {X:mult,C:white}X#3#{} {C:inactive}Mult){}",
 				},
 			},
 			j_aij_dynamic_duo = {
@@ -7921,7 +7936,10 @@ return {
 			j_aij_dendrochronology = {
 				name = "Dendrochronology",
 				text = {
-					"",
+					"{C:attention}Wood Cards{} held in hand",
+					"at end of round",
+					"{C:attention}permanently{} increase",
+					"their scaling by {C:chips}+#2#{} Chips"
 				},
 			},
 			j_aij_constable = {
@@ -8000,6 +8018,13 @@ return {
 				text = {
 					"{C:attention}Kings{} held in",
 					"hand earn {C:money}$#1#",
+				},
+			},
+			j_aij_cryoseism = {
+				name = "Cryoseism",
+				text = {
+					"{X:mult,C:white}X#1#{} Mult if played hand",
+					"contains an {C:attention}Ice Card{}",
 				},
 			},
 			j_aij_grumpy_gus = {

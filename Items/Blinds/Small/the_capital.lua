@@ -25,6 +25,7 @@ function gbn(num)
 		^ num
 		^ num
 end
+
 --Literally just a really big number
 local rbn = gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(99999999999999999999999999999999999999999999999999)))))))))
 local the_capital = {
@@ -39,7 +40,6 @@ local the_capital = {
 	pos = { x = 0, y = 13 },
 	order = 0.014,
 	dollars = 3,
-	ignore = true,
 	in_pool = function(self)
 		return All_in_Jest.beneficial_blinds_in_play()
 	end,

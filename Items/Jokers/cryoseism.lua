@@ -1,12 +1,11 @@
 local cryoseism = {
 	object_type = "Joker",
 	order = 733,
-	ignore = true,
 
 	key = "cryoseism",
 	config = {
 		extra = {
-			xmult = 2,
+			xmult = 3,
 		},
 	},
 	attributes = {},

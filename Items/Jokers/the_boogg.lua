@@ -1,7 +1,6 @@
 local the_boogg = {
 	object_type = "Joker",
 	order = 642,
-	ignore = true,
 	key = "the_boogg",
 	config = {
 		extra = {},

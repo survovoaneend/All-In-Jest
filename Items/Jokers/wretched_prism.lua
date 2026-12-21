@@ -173,13 +173,13 @@ local function draw_3d_model(card, size_mult_x, size_mult_z, verts, uvs, cols, m
 end
 
 local verts = {
-	{ 1.0, 1.0, -1.0 },
-	{ 1.0, -1.0, -1.0 },
-	{ 1.0, 1.0, 1.0 },
-	{ 1.0, -1.0, 1.0 },
-	{ -1.0, 1.0, -1.0 },
+	{ 1.0,  1.0,  -1.0 },
+	{ 1.0,  -1.0, -1.0 },
+	{ 1.0,  1.0,  1.0 },
+	{ 1.0,  -1.0, 1.0 },
+	{ -1.0, 1.0,  -1.0 },
 	{ -1.0, -1.0, -1.0 },
-	{ -1.0, 1.0, 1.0 },
+	{ -1.0, 1.0,  1.0 },
 	{ -1.0, -1.0, 1.0 },
 }
 
@@ -202,18 +202,18 @@ local uvs = {
 
 local models = {
 	{
-		{ 1, 5, 7, 1, 2, 3 },
-		{ 1, 7, 3, 1, 3, 4 },
-		{ 4, 3, 7, 5, 4, 6 },
-		{ 4, 7, 8, 5, 6, 7 },
-		{ 8, 7, 5, 8, 9, 10 },
-		{ 8, 5, 6, 8, 10, 11 },
+		{ 1, 5, 7, 1,  2,  3 },
+		{ 1, 7, 3, 1,  3,  4 },
+		{ 4, 3, 7, 5,  4,  6 },
+		{ 4, 7, 8, 5,  6,  7 },
+		{ 8, 7, 5, 8,  9,  10 },
+		{ 8, 5, 6, 8,  10, 11 },
 		{ 6, 2, 4, 12, 13, 5 },
-		{ 6, 4, 8, 12, 5, 14 },
-		{ 2, 1, 3, 13, 1, 4 },
-		{ 2, 3, 4, 13, 4, 5 },
+		{ 6, 4, 8, 12, 5,  14 },
+		{ 2, 1, 3, 13, 1,  4 },
+		{ 2, 3, 4, 13, 4,  5 },
 		{ 6, 5, 1, 11, 10, 1 },
-		{ 6, 1, 2, 11, 1, 13 },
+		{ 6, 1, 2, 11, 1,  13 },
 	},
 }
 
@@ -224,7 +224,7 @@ local cols = {
 local wretched_prism = {
 	object_type = "Joker",
 	order = 999,
-
+	ignore = true,
 	key = "wretched_prism",
 	config = { extra = { old_x_tilt = 0, old_y_tilt = 0, active = true } },
 	attributes = {},
@@ -250,7 +250,6 @@ local wretched_prism = {
 			draw_3d_model(card, 71, 71, verts, uvs, cols, models, card.model_texture)
 		end
 	end,
-	ignore = true,
 
 	loc_vars = function(self, info_queue, card)
 		return {}

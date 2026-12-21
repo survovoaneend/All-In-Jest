@@ -2,7 +2,6 @@ local spiral_gestalt = {
 	object_type = "Joker",
 	order = 998,
 	ignore = true,
-
 	key = "spiral_gestalt",
 	config = {
 		extra = {

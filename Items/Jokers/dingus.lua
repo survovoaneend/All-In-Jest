@@ -37,8 +37,7 @@ end
 
 local dingus = {
 	object_type = "Joker",
-	order = 642,
-	ignore = true,
+	order = 641,
 	key = "dingus",
 	config = {
 		extra = {
