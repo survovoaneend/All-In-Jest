@@ -781,6 +781,68 @@ return {
 			},
 		},
 		Blind = {
+			--Small Blinds
+			bl_aij_the_temple = {
+				name = "The Temple",
+				text = {
+					"Create a Tarot",
+					"Card when a",
+					"hand is played",
+				},
+			},
+			bl_aij_the_long_con = {
+				name = "The Long Con",
+				text = {
+					"Disable this Antes",
+					"Boss Blind",
+				},
+			},
+			bl_aij_the_indulgence = {
+				name = "The Indulgence",
+				text = {
+					"This Blinds Skip",
+					"tag is guaranteed",
+					"to be Gold",
+				},
+			},
+			bl_aij_the_sacrificator = {
+				name = "The Sacrificator",
+				text = {
+					"Create a Spectral",
+					"Card when this",
+					"Blind is defeated",
+				},
+			},
+			bl_aij_the_isle = {
+				name = "The Isle",
+				text = {
+					"Multiply the Boss Blinds",
+					"Base payout by the number",
+					"of unused hands this Blind",
+				},
+			},
+			bl_aij_the_capital = {
+				name = "The Capital",
+				text = {
+					"Removes interest",
+					"cap this round",
+				},
+			},
+			bl_aij_the_destroyer = {
+				name = "The Destroyer",
+				text = {
+					"Destroy all cards in",
+					"the first discard",
+					"of the round",
+				},
+			},
+			bl_aij_the_impossible = {
+				name = "The Impossible",
+				text = {
+					"Gain this Blinds Skip",
+					"Tag when defeated",
+				},
+			},
 			--Normal Blinds
 			bl_aij_the_beith = {
 				name = "The Beith",
@@ -4906,7 +4968,7 @@ return {
 				name = "Tilty Joker",
 				text = {
 					"{C:attention}Scoring{} cards give {C:attention}X#1#",
-					"their base {C:chips}Chips{}",
+					"their base {C:chips}Chips",
 				},
 			},
 			j_aij_opening_move = {
@@ -4989,7 +5051,7 @@ return {
 				name = "Doctor's Orders",
 				text = {
 					"{X:mult,C:white}X#1#{} Mult per {C:attention}9{} in the played",
-					"hand, {C:red}self destructs{} if no",
+					"hand, {C:red}self-destructs{} if no",
 					"{C:attention}9s{} were played",
 				},
 			},
@@ -6648,7 +6710,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per {C:green}reroll{} in the Shop,",
-					"{C:red}self destructs{} after {C:attention}#4#{} rerolls",
+					"{C:red}self-destructs{} after {C:attention}#4#{} rerolls",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#3#{C:inactive}/{C:attention}#4#{C:inactive}){}",
 				},
 			},
@@ -6826,12 +6888,10 @@ return {
 					},
 				},
 			},
-			j_aij_identity_thief = {
-				name = "Identity thief",
+			j_aij_identity_theif = {
+				name = "Identity Theif",
 				text = {
-					"{C:attention}#1#s{} copy the",
-					"{C:attention}enhancement{} of the card",
-					"to their left",
+					"",
 				},
 			},
 			j_aij_goblet = {
@@ -7100,7 +7160,9 @@ return {
 			j_aij_psalmanazar = {
 				name = "Psalmanazar",
 				text = {
-					"",
+					"Replaces the {C:attention}Small Blind",
+					"with a special {C:green}Beneficial",
+					"{C:green}Blind",
 				},
 			},
 			j_aij_dead_hand = {
@@ -7394,15 +7456,6 @@ return {
 					"{C:attention}discarded{} poker hand",
 				},
 			},
-			j_aij_zealot = {
-				name = "Zealot",
-				text = {
-					"If played hand is exactly",
-					"{C:attention}#1#{} {C:attention}#2#{C:attention}, {C:red}destroy{} it",
-					"and gain its {C:chips}Chips{}",
-					"{C:inactive}(Currently {C:chips}+#3#{C:inactive} chips){}",
-				},
-			},
 			j_aij_tortilla_chips = {
 				name = "Tortilla Chips",
 				text = {
@@ -7603,7 +7656,7 @@ return {
 					},
 					{
 						"If not triggered for {C:attention}#3# rounds,",
-						"{C:red}self destructs{} and creates a {C:tarot}Death{}",
+						"{C:red}self-destructs{} and creates a {C:tarot}Death{}",
 					},
 				},
 			},
@@ -7628,9 +7681,7 @@ return {
 			j_aij_quantum_computing = {
 				name = "Quantum Computing",
 				text = {
-					"{C:attention}#1#s{} can return",
-					"to your hand an {C:attention}unlimited{}",
-					"number of times",
+					"",
 				},
 			},
 			j_aij_akahachi = {
@@ -7766,11 +7817,7 @@ return {
 			j_aij_third_degree = {
 				name = "Third Degree",
 				text = {
-					"This joker gains {X:mult,C:white}X#1#{} Mult",
-					"when a {C:attention}#2#{}",
-					"levels up your {C:attention}most",
-					"{C:attention}played{} poker hand",
-					"{C:inactive}(Currently {X:mult,C:white}X#3#{} {C:inactive}Mult){}",
+					"",
 				},
 			},
 			j_aij_dynamic_duo = {
@@ -7874,10 +7921,7 @@ return {
 			j_aij_dendrochronology = {
 				name = "Dendrochronology",
 				text = {
-					"{C:attention}#1#s{} held in hand",
-					"at end of round",
-					"{C:attention}permanetly{} increase",
-					"their scaling by {C:chips}+#2# Chips{}",
+					"",
 				},
 			},
 			j_aij_constable = {
@@ -7956,13 +8000,6 @@ return {
 				text = {
 					"{C:attention}Kings{} held in",
 					"hand earn {C:money}$#1#",
-				},
-			},
-			j_aij_cryoseism = {
-				name = "Cryoseism",
-				text = {
-					"{X:mult,C:white}X#1#{} Mult if played hand",
-					"contains an {C:attention}#2#{}",
 				},
 			},
 			j_aij_grumpy_gus = {
@@ -8276,16 +8313,14 @@ return {
 			j_aij_snow_cone = {
 				name = "Snow Cone",
 				text = {
-					"{C:green}#1# in #2#{} chance to turn all",
-					"played cards into {C:attention}#3#s{},",
-					"{C:red}Self destructs{} after activating",
+					"",
 				},
 			},
 			j_aij_gelato = {
 				name = "Gelato",
 				text = {
 					"Earn {C:money}$#1#{} at end of",
-					"{C:attention}round{}, {C:red}self destructs{}",
+					"{C:attention}round{}, {C:red}self-destructs{}",
 					"if Blind is not beaten",
 					"in a {C:attention}single hand{}",
 				},
@@ -8306,7 +8341,7 @@ return {
 						"when scored",
 					},
 					{
-						"{C:red}Self destructs{} after triggering",
+						"{C:red}Self-destructs{} after triggering",
 					},
 				},
 			},
@@ -8319,7 +8354,7 @@ return {
 						"to {C:attention}permanently{} gain {X:mult,C:white}X#3#{} Mult",
 					},
 					{
-						"{C:red}Self destructs{} after triggering",
+						"{C:red}Self-destructs{} after triggering",
 					},
 				},
 			},
@@ -9370,13 +9405,454 @@ return {
 					"{S:1.1,C:red,E:2}self destructs{}",
 				},
 			},
-			j_aij_platinum_joker = {
-				name = "Platinum Joker",
+			j_aij_one_bit_joker = {
+				name = "1-Bit Joker",
 				text = {
-					"{C:attention}#1#s{} give",
-					"an additional {C:money}$2{}",
-					"per {C:attention}Joker{} card",
-					"{C:inactive}(Currently {C:money}+$#2#{C:inactive}){}",
+					"",
+				},
+			},
+			j_aij_card_shop = {
+				name = "Card Shop",
+				text = {
+					"",
+				},
+			},
+			j_aij_pour_one_out = {
+				name = "Pour One Out",
+				text = {
+					"",
+				},
+			},
+			j_aij_suspend = {
+				name = "Suspend",
+				text = {
+					"",
+				},
+			},
+			j_aij_chaos_orb = {
+				name = "Chaos Orb",
+				text = {
+					"",
+				},
+			},
+			j_aij_black_white_black_white_black_white_black_white_black_white_gray = {
+				name = "black white black white black white black white black white gray",
+				text = {
+					"",
+				},
+			},
+			j_aij_tihuehku = {
+				name = "Ti-hueh-kué",
+				text = {
+					"",
+				},
+			},
+			j_aij_blood_sausage = {
+				name = "Blood Sausage",
+				text = {
+					"",
+				},
+			},
+			j_aij_spotted_dick = {
+				name = "Spotted Dick",
+				text = {
+					"",
+				},
+			},
+			j_aij_wumpus = {
+				name = "Wumpus",
+				text = {
+					"",
+				},
+			},
+			j_aij_test_of_fortitude = {
+				name = "Test of Fortitude",
+				text = {
+					"",
+				},
+			},
+			j_aij_bad_egg = {
+				name = "Bad Egg",
+				text = {
+					"",
+				},
+			},
+			j_aij_saturday_night_special = {
+				name = "Saturday Night Special",
+				text = {
+					"",
+				},
+			},
+			j_aij_blacksmith = {
+				name = "Blacksmith",
+				text = {
+					"",
+				},
+			},
+			j_aij_alnager = {
+				name = "Alnager",
+				text = {
+					"",
+				},
+			},
+			j_aij_resurrectionist = {
+				name = "Resurrectionist",
+				text = {
+					"",
+				},
+			},
+			j_aij_lamplighter = {
+				name = "Lamplighter",
+				text = {
+					"",
+				},
+			},
+			j_aij_dyslexic_joker = {
+				name = "Dyslexic Joker",
+				text = {
+					"",
+				},
+			},
+			j_aij_ostiarius = {
+				name = "Ostiarius",
+				text = {
+					"",
+				},
+			},
+			j_aij_king_of_love = {
+				name = "King of Love",
+				text = {
+					"",
+				},
+			},
+			j_aij_limner = {
+				name = "Limner",
+				text = {
+					"",
+				},
+			},
+			j_aij_fifer = {
+				name = "Fifer",
+				text = {
+					"",
+				},
+			},
+			j_aij_cryovolcano = {
+				name = "Cryovolcano",
+				text = {
+					"",
+				},
+			},
+			j_aij_ice_man = {
+				name = "Ice Man",
+				text = {
+					"",
+				},
+			},
+			j_aij_pinsetter = {
+				name = "Pinsetter",
+				text = {
+					"",
+				},
+			},
+			j_aij_archive_photography = {
+				name = "Archive Photography",
+				text = {
+					"",
+				},
+			},
+			j_aij_midnight_sun = {
+				name = "Midnight Sun",
+				text = {
+					"",
+				},
+			},
+			j_aij_the_pharaoh = {
+				name = "The Pharaoh",
+				text = {
+					"",
+				},
+			},
+			j_aij_invisible_ink = {
+				name = "Invisible Ink",
+				text = {
+					"",
+				},
+			},
+			j_aij_rose_bride = {
+				name = "Rose Bride",
+				text = {
+					"",
+				},
+			},
+			j_aij_mr_inbetween = {
+				name = "Mr. In-between",
+				text = {
+					"",
+				},
+			},
+			j_aij_mamluk_malik = {
+				name = "Mamluk Malik",
+				text = {
+					"",
+				},
+			},
+			j_aij_ptanque = {
+				name = "Pétanque",
+				text = {
+					"",
+				},
+			},
+			j_aij_cochonnet = {
+				name = "Cochonnet",
+				text = {
+					"",
+				},
+			},
+			j_aij_keying_up = {
+				name = "Keying Up",
+				text = {
+					"",
+				},
+			},
+			j_aij_tourist_trap = {
+				name = "Tourist Trap",
+				text = {
+					"",
+				},
+			},
+			j_aij_krie_elison = {
+				name = "Kýrie Eléison",
+				text = {
+					"",
+				},
+			},
+			j_aij_walletsized_wildfire = {
+				name = "Wallet-Sized Wildfire",
+				text = {
+					"",
+				},
+			},
+			j_aij_trip_sitter = {
+				name = "Trip Sitter",
+				text = {
+					"",
+				},
+			},
+			j_aij_old_gods = {
+				name = "Old Gods",
+				text = {
+					"",
+				},
+			},
+			j_aij_doomstar = {
+				name = "Doomstar",
+				text = {
+					"",
+				},
+			},
+			j_aij_laser_beam = {
+				name = "Laser Beam",
+				text = {
+					"",
+				},
+			},
+			j_aij_tankograd = {
+				name = "Tankograd",
+				text = {
+					"",
+				},
+			},
+			j_aij_superstar = {
+				name = "Superstar",
+				text = {
+					"",
+				},
+			},
+			j_aij_great_red_spot = {
+				name = "Great Red Spot",
+				text = {
+					"",
+				},
+			},
+			j_aij_great_dark_spot = {
+				name = "Great Dark Spot",
+				text = {
+					"",
+				},
+			},
+			j_aij_postmodernist = {
+				name = "Post-Modernist",
+				text = {
+					"",
+				},
+			},
+			j_aij_sol_invictus = {
+				name = "Sol Invictus",
+				text = {
+					"",
+				},
+			},
+			j_aij_the_kings_shilling = {
+				name = "The King's Shilling",
+				text = {
+					"",
+				},
+			},
+			j_aij_composition = {
+				name = "Composition",
+				text = {
+					"",
+				},
+			},
+			j_aij_hubert = {
+				name = "Hubert",
+				text = {
+					"",
+				},
+			},
+			j_aij_recipe_card = {
+				name = "Recipe Card",
+				text = {
+					"",
+				},
+			},
+			j_aij_bitbuddy_tm = {
+				name = "BitBuddy TM",
+				text = {
+					"",
+				},
+			},
+			j_aij_droste = {
+				name = "Droste",
+				text = {
+					"",
+				},
+			},
+			j_aij_svoboda = {
+				name = "Svoboda",
+				text = {
+					"",
+				},
+			},
+			j_aij_armaghast = {
+				name = "Armaghast",
+				text = {
+					"",
+				},
+			},
+			j_aij_hyperion = {
+				name = "Hyperion",
+				text = {
+					"",
+				},
+			},
+			j_aij_threebody_problem = {
+				name = "Three-Body Problem",
+				text = {
+					"",
+				},
+			},
+			j_aij_falling_star = {
+				name = "Falling Star",
+				text = {
+					"",
+				},
+			},
+			j_aij_bloody_nora = {
+				name = "Bloody Nora",
+				text = {
+					"",
+				},
+			},
+			j_aij_mithridatist = {
+				name = "Mithridatist",
+				text = {
+					"",
+				},
+			},
+			j_aij_zero_card = {
+				name = "0 Card",
+				text = {
+					"",
+				},
+			},
+			j_aij_sword_swallower = {
+				name = "Sword Swallower",
+				text = {
+					"",
+				},
+			},
+			j_aij_pittima = {
+				name = "Pittima",
+				text = {
+					"",
+				},
+			},
+			j_aij_twit = {
+				name = "Twit",
+				text = {
+					"",
+				},
+			},
+			j_aij_mycorrhizal_joker = {
+				name = "Mycorrhizal Joker",
+				text = {
+					"",
+				},
+			},
+			j_aij_platemail = {
+				name = "Platemail",
+				text = {
+					"",
+				},
+			},
+			j_aij_astral_plane = {
+				name = "Astral Plane",
+				text = {
+					"",
+				},
+			},
+			j_aij_mystery_box = {
+				name = "Mystery Box",
+				text = {
+					"",
+				},
+			},
+			j_aij_shipping_label = {
+				name = "Shipping Label",
+				text = {
+					"",
+				},
+			},
+			j_aij_linen_spectre = {
+				name = "Linen Spectre",
+				text = {
+					"",
+				},
+			},
+			j_aij_having_a_blast = {
+				name = "Having A Blast",
+				text = {
+					"",
+				},
+			},
+			j_aij_agraphia = {
+				name = "Agraphia",
+				text = {
+					"",
+				},
+			},
+			j_aij_old_maid = {
+				name = "Old Maid",
+				text = {
+					"",
+				},
+			},
+			j_aij_wretched_prism = {
+				name = "Wretched Prism Joker",
+				text = {
+					"",
 				},
 			},
 
@@ -9674,7 +10150,7 @@ return {
 				text = {
 					"This Joker gains {X:mult,C:white}X#2#{} Mult",
 					"per hand played,",
-					"{C:red}self destructs{} after",
+					"{C:red}self-destructs{} after",
 					"defeating {C:attention}#3#{} {C:attention}Boss Blinds{}",
 					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult, {C:attention}#4#{C:inactive}/{C:attention}#3#{C:inactive}){}",
 				},
@@ -11602,7 +12078,7 @@ return {
 					"{C:attention}30%{} chance for Jokers",
 					"in shops or booster packs",
 					"to have an {C:attention}Introverted{} sticker",
-					"{C:inactive,s:0.8}(Self destructs when selecting",
+					"{C:inactive,s:0.8}(Self-destructs when selecting",
 					"{C:inactive,s:0.8}Blind with full Joker slots)",
 				},
 			},
@@ -12088,7 +12564,7 @@ return {
 			aij_introverted = {
 				name = "Introverted",
 				text = {
-					"{C:red}Self destructs{} if",
+					"{C:red}Self-destructs{} if",
 					"Blind is selected",
 					"with full Joker slots",
 				},

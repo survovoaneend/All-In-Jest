@@ -15,21 +15,28 @@ match_indent = true
 payload = '''
 -- AIJ Patch
 local force_pit = All_in_Jest.force_pit_blind()
-if force_pit then
-    for k, v in pairs(eligible_bosses) do
-        if eligible_bosses[k] and not (G.P_BLINDS[k] and G.P_BLINDS[k].boss and G.P_BLINDS[k].boss.all_in_jest and G.P_BLINDS[k].boss.all_in_jest.pit) then
-            eligible_bosses[k] = nil
-        end
-    end
-else
-    local force_gladiator = All_in_Jest.gladiator_blinds_in_play()
-    for k, v in pairs(eligible_bosses) do
-        if eligible_bosses[k] then
-            local is_gladiator = (G.P_BLINDS[k] and G.P_BLINDS[k].boss and G.P_BLINDS[k].boss.all_in_jest and G.P_BLINDS[k].boss.all_in_jest.gladiator) or false
-            if force_gladiator ~= is_gladiator then
+if blind_type ~= "small" then
+    if force_pit then
+        for k, v in pairs(eligible_bosses) do
+            if eligible_bosses[k] and not (G.P_BLINDS[k] and G.P_BLINDS[k].boss and G.P_BLINDS[k].boss.all_in_jest and G.P_BLINDS[k].boss.all_in_jest.pit) then
                 eligible_bosses[k] = nil
             end
         end
+    else
+        local force_gladiator = All_in_Jest.gladiator_blinds_in_play()
+        for k, v in pairs(eligible_bosses) do
+            if eligible_bosses[k] then
+                local is_gladiator = (G.P_BLINDS[k] and G.P_BLINDS[k].boss and G.P_BLINDS[k].boss.all_in_jest and G.P_BLINDS[k].boss.all_in_jest.gladiator) or false
+                if force_gladiator ~= is_gladiator then
+                    eligible_bosses[k] = nil
+                end
+            end
+        end
+    end
+else
+    local beneficial_in_play = All_in_Jest.beneficial_blinds_in_play()
+    if eligible_bosses["bl_small"] and beneficial_in_play then
+        eligible_bosses["bl_small"] = nil
     end
 end
 -- end AIJ patch

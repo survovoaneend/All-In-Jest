@@ -30,6 +30,34 @@ local atlases = {
 	},
 
 	{
+		key = "ft_head_atlas",
+		path = "ft_head.png",
+		px = 124,
+		py = 140,
+	},
+
+	{
+		key = "ft_hands_atlas",
+		path = "ft_hands.png",
+		px = 95,
+		py = 81,
+	},
+
+	{
+		key = "ft_cards_atlas",
+		path = "ft_cards.png",
+		px = 73,
+		py = 97,
+	},
+
+	{
+		key = "ft_body_atlas",
+		path = "ft_body.png",
+		px = 334,
+		py = 203,
+	},
+
+	{
 		key = "jumbo_joker",
 		path = "jumbo_joker.png",
 		px = 81,
@@ -88,6 +116,16 @@ local atlases = {
 	{
 		key = "blinds_pit",
 		path = "blinds_pit.png",
+		px = 34,
+		py = 34,
+		frames = 21,
+		atlas_table = "ANIMATION_ATLAS",
+		lite = true,
+	},
+
+	{
+		key = "blinds_beneficial",
+		path = "blinds_beneficial.png",
 		px = 34,
 		py = 34,
 		frames = 21,

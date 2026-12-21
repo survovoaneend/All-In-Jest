@@ -30,6 +30,24 @@ if context.setting_blind then
         card.ability.aij_pc_rental_triggered = nil
     end
 end
+if context.first_hand_drawn then
+    if G.GAME.all_in_jest and G.GAME.all_in_jest.disable_sbb and G.GAME.blind.boss and G.GAME.blind.current_slot == "boss" then
+        G.E_MANAGER:add_event(Event({
+			func = function()
+				G.E_MANAGER:add_event(Event({
+					func = function()
+						G.GAME.blind:disable()
+						play_sound("timpani")
+						delay(0.4)
+						return true
+					end,
+				}))
+				return true
+			end,
+		}))
+        G.GAME.all_in_jest.disable_sbb = nil
+    end
+end
 if context.cardarea == G.play and context.all_in_jest and context.all_in_jest.main_scoring_chip_vaules and not context.repetition then
     ret.playing_card = {}
     local chips = card:get_chip_bonus()
