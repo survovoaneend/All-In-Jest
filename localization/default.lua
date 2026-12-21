@@ -7578,10 +7578,10 @@ return {
 			j_aij_dingus = {
 				name = "Dingus",
 				text = {
-					"{C:green,f:aij_wingdings2}uCw{}",
-					"{f:aij_wingdings2}F {X:mult,C:white,f:aij_wingdings2}Ot8u{}",
-					"{C:attention,f:aij_wingdings2}9 +{}",
-					"{C:inactive,f:aij_wingdings2}E Ou8t D{}",
+					"{C:attention,f:aij_wingdings}J{C:attention,f:aij_wingdings2}+{}",
+					"{C:green,f:aij_wingdings2}#1#C#2#{}",
+					"{f:aij_wingdings3}X{X:mult,C:white,f:aij_wingdings2}O#3#{}",
+					"{C:inactive,f:aij_wingdings2}E{X:mult,C:white,f:aij_wingdings2,s:0.8}O#4#{C:inactive,f:aij_wingdings2}D{}",
 				},
 			},
 			j_aij_the_boogg = {
