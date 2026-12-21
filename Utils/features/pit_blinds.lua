@@ -12,7 +12,7 @@ function All_in_Jest.pit_blinds_in_play()
 	return blue_stake_replacement_blind or all_pit_blinds_challenge or G.GAME.won
 end
 
--- Check if Pit Blinds should be guarenteed to show up
+-- Check if Pit Blinds should be guaranteed to show up
 function All_in_Jest.force_pit_blind()
 	local blue_stake_replacement_blind = (
 		(G.GAME.stake >= 5 and not G.GAME.aij_poly_chips and All_in_Jest.config.blue_stake_rework)

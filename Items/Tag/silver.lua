@@ -17,7 +17,7 @@ local silver = {
 			local dongtong_compat_pool = SMODS.create_poll_pool({ "Joker" }, {
 				type = "Joker",
 				types = { "Joker" },
-				guarenteed = true,
+				guaranteed = true,
 				append = "silverta",
 			})
 			for i, center in ipairs(dongtong_compat_pool) do
