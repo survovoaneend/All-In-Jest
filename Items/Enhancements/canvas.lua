@@ -13,7 +13,7 @@ local canvas = {
 	},
 	attributes = { "modify_card", "rank", "suit" },
 	all_in_jest = {
-		multi_enhancement_z_order = -1,
+		multi_enhancement_z_order = -0.9,
 	},
 	loc_vars = function(self, info_queue, card)
 		return {
@@ -36,6 +36,8 @@ local canvas = {
 					card.ability.aij_canvas_temp_rank = card.base.value
 				end
 
+				local new_id_thief_enhancement = nil
+
 				-- Determine the new rank and suit, and if there is a deck skin to change to
 				local new_suit, new_rank
 				local changed_random_aij_deck_skin = false
@@ -43,29 +45,27 @@ local canvas = {
 					if card.area == G.play and G.play then
 						local k = card.rank
 						if k < #G.play.cards then
-							if
-								card.base.suit ~= G.play.cards[k + 1].base.suit
-								or card.base.value ~= G.play.cards[k + 1].base.value
-							then
-								new_suit, new_rank = G.play.cards[k + 1].base.suit, G.play.cards[k + 1].base.value
+							local right_card = G.play.cards[k + 1]
+							if card.base.suit ~= right_card.base.suit or card.base.value ~= right_card.base.value then
+								new_suit, new_rank = right_card.base.suit, right_card.base.value
 							end
 							if
-								G.play.cards[k + 1].ability.all_in_jest
-								and G.play.cards[k + 1].ability.all_in_jest.random_aij_deck_skin
+								right_card.ability.all_in_jest
+								and right_card.ability.all_in_jest.random_aij_deck_skin
 							then
 								if
 									not (
 										card.ability.all_in_jest
 										and card.ability.all_in_jest.random_aij_deck_skin
 										and (
-											G.play.cards[k + 1].ability.all_in_jest.random_aij_deck_skin[new_suit]
+											right_card.ability.all_in_jest.random_aij_deck_skin[new_suit]
 											== card.ability.all_in_jest.random_aij_deck_skin[new_suit]
 										)
 									)
 								then
 									card.ability.all_in_jest = card.ability.all_in_jest or {}
 									card.ability.all_in_jest.random_aij_deck_skin =
-										G.play.cards[k + 1].ability.all_in_jest.random_aij_deck_skin
+										right_card.ability.all_in_jest.random_aij_deck_skin
 									changed_random_aij_deck_skin = true
 								end
 							else
@@ -81,22 +81,43 @@ local canvas = {
 								end
 							end
 						end
+						if next(SMODS.find_card("j_aij_identity_thief")) and k > 0 then
+							local left_card = G.play.cards[k - 1]
+							if left_card.ability.set == "Enhanced" then
+								if left_card.config.center.key ~= "m_aij_canvas" then
+									new_id_thief_enhancement = left_card.config.center.key
+								else
+									if
+										left_card.config.aij_other_center
+										and left_card.config.aij_other_center["center"]
+										and left_card.config.aij_other_center["center"].key
+									then
+										new_id_thief_enhancement = left_card.config.aij_other_center["center"].key
+									else
+										new_id_thief_enhancement = "c_base"
+									end
+								end
+							elseif left_card.ability.set == "Default" then
+								new_id_thief_enhancement = "c_base"
+							end
+						end
 					elseif card.area == G.hand and G.hand then
 						local k = card.rank
 						local k2 = k + 1
 						while k2 <= #G.hand.cards do
 							-- card.highlighted can be nil, and in lua (false == nil) is false where we want it to be true
 							-- So using 'not not' to force correct boolean value
-							if (not not card.highlighted) == not not G.hand.cards[k2].highlighted then
+							if both_highlighted(card, G.hand.cards[k2]) then
+								local right_card = G.hand.cards[k2]
 								if
-									card.base.suit ~= G.hand.cards[k2].base.suit
-									or card.base.value ~= G.hand.cards[k2].base.value
+									card.base.suit ~= right_card.base.suit
+									or card.base.value ~= right_card.base.value
 								then
-									new_suit, new_rank = G.hand.cards[k2].base.suit, G.hand.cards[k2].base.value
+									new_suit, new_rank = right_card.base.suit, right_card.base.value
 								end
 								if
-									G.hand.cards[k2].ability.all_in_jest
-									and G.hand.cards[k2].ability.all_in_jest.random_aij_deck_skin
+									right_card.ability.all_in_jest
+									and right_card.ability.all_in_jest.random_aij_deck_skin
 								then
 									card.ability.all_in_jest = card.ability.all_in_jest or {}
 									if
@@ -171,7 +192,7 @@ local canvas = {
 				if new_suit or new_rank or changed_random_aij_deck_skin then
 					assert(SMODS.change_base(card, new_suit, new_rank))
 				end
-if new_id_thief_enhancement then
+				if new_id_thief_enhancement then
 					if card.config.center.key == "m_aij_canvas" then
 						local other_enhancement = card.config.aij_other_center
 							and card.config.aij_other_center["center"]
