@@ -7628,6 +7628,24 @@ return {
 					"{C:inactive}(Currently {X:mult,C:white}X#2#{}{C:inactive} Mult){}",
 				},
 			},
+			j_aij_dingus = {
+				name = "Dingus",
+				text = {
+					"{C:attention,f:aij_wingdings}J{C:attention,f:aij_wingdings2}+{}",
+					"{C:green,f:aij_wingdings2}#1#C#2#{}",
+					"{f:aij_wingdings3}X{X:mult,C:white,f:aij_wingdings2}O#3#{}",
+					"{C:inactive,f:aij_wingdings2}E{X:mult,C:white,f:aij_wingdings2,s:0.8}O#4#{C:inactive,f:aij_wingdings2}D{}",
+				},
+			},
+			j_aij_the_boogg = {
+				name = "The Böõgg",
+				text = {
+					"When any Joker is {C:money}sold{}",
+					"or {C:red}destroyed{}, a random",
+					"card held in hand",
+					"becomes a {C:attention}#1#{}",
+				},
+			},
 			j_aij_hangman = {
 				name = "Hangman",
 				text = {
