@@ -197,32 +197,32 @@ return {
 			k_aij_common_packs = "Common Pack",
 			k_aij_uncommon_packs = "Uncommon Pack",
 			k_aij_rare_packs = "Rare Pack",
-			k_aij_memory_card = "Memorized!", -- Memory Card, currently unused
-			aij_plus_tag = "+1 Tag", -- Various jokers
-			aij_refreshed = "Refreshed", -- Office Assistant (When fixing a perishable sticker)
-			aij_paid_off = "Paid Off", -- Office Assistant (When fixing a rental sticker)
+			k_aij_memory_card = "Memorized!",  -- Memory Card, currently unused
+			aij_plus_tag = "+1 Tag",           -- Various jokers
+			aij_refreshed = "Refreshed",       -- Office Assistant (When fixing a perishable sticker)
+			aij_paid_off = "Paid Off",         -- Office Assistant (When fixing a rental sticker)
 			k_aij_polychrome_ex = "Polychrome!", -- Colour Test
 			k_aij_foiled_again = "Foiled Again!", -- Bad Guy
-			k_aij_p_arcana = "+1 Arcana", -- Witchfinder
+			k_aij_p_arcana = "+1 Arcana",      -- Witchfinder
 			k_aij_merry_christmas = "Merry Christmas!", -- Elf
-			k_aij_change_ex = "Change!", -- Read 'em and Weep (when cards change suit)
+			k_aij_change_ex = "Change!",       -- Read 'em and Weep (when cards change suit)
 			k_aij_blood_spilt_ex = "Blood Spilt!", -- Blood Artist
-			k_aij_double_ex = "Doubled!", -- Taggart
-			k_aij_triple_ex = "Tripled!", -- Toto Legendary
-			k_aij_chaos_ex = "Chaos!", -- Chaotic modifier
+			k_aij_double_ex = "Doubled!",      -- Taggart
+			k_aij_triple_ex = "Tripled!",      -- Toto Legendary
+			k_aij_chaos_ex = "Chaos!",         -- Chaotic modifier
 			k_aij_melted_ex = "Melted",
 			k_aij_splat_ex = "Splat!",
 			k_aij_hunted_ex = "Hunted!",
 			k_aij_two_into_one_ex = "Two into one!", -- Mycologists
 			k_aij_bullet_king_ex = "Bullet King",
-			k_aij_plus_two_moons = "+2 Moons", -- Sky Trees
+			k_aij_plus_two_moons = "+2 Moons",  -- Sky Trees
 			k_aij_does_not_score_ex = "Does not Score!", -- Opening Move
 			k_aij_downgrade_ex = "Downgrade!",
-			k_aij_empty_ex = "Empty!", -- Tumbler
-			k_aij_editioned_ex = "Editioned!", -- Stave
+			k_aij_empty_ex = "Empty!",          -- Tumbler
+			k_aij_editioned_ex = "Editioned!",  -- Stave
 			k_aij_destroyed_ex = "Destroyed!",
 			k_aij_plus_consumable = "+1 Consumable", -- Dizzy Lizzy and Pour One Out
-			k_aij_create = "Create", -- Nonstandard tag
+			k_aij_create = "Create",            -- Nonstandard tag
 			-- Polychrome Stake
 			k_aij_points = "Points",
 			k_aij_total_points = "Current Total",
@@ -10891,9 +10891,8 @@ return {
 			tag_aij_silver = {
 				name = "Silver Tag",
 				text = {
-					"Next base edition shop",
-					"Joker is free and",
-					"becomes {C:aij_silver}Silver",
+					"Shop has a free",
+					"{C:aij_silver}Silver{} Joker",
 				},
 			},
 			tag_aij_stellar = {
@@ -10945,9 +10944,8 @@ return {
 			tag_aij_misprinted = {
 				name = "Misprinted Tag",
 				text = {
-					"Next base edition shop",
-					"Joker is free and",
-					"becomes {E:aij_misprinted_red}Misprinted{}",
+					"Shop has a free",
+					"{E:aij_misprinted_red}Misprinted{} Joker",
 				},
 			},
 			tag_aij_cosmic = {
