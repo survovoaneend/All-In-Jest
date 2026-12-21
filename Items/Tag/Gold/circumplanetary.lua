@@ -9,7 +9,7 @@ local circumplanetary_tag = {
 			upgrade = "orbital",
 		},
 		extra = {
-			times = 3,
+			times = 5,
 			_tag_hand = "[most played hand]",
 		},
 	},
