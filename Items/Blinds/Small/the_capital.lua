@@ -1,5 +1,29 @@
 function gbn(num)
-	return num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num^num
+	return num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
+		^ num
 end
 --Literally just a really big number
 local rbn = gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(99999999999999999999999999999999999999999999999999)))))))))

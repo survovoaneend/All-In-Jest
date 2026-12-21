@@ -15,8 +15,6 @@ local the_indulgence = {
 		return All_in_Jest.beneficial_blinds_in_play()
 	end,
 
-	calculate = function(self, blind, context)
-		
-	end,
+	calculate = function(self, blind, context) end,
 }
 return { name = { "Blinds" }, items = { the_indulgence } }
