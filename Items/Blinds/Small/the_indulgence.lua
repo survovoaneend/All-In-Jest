@@ -11,6 +11,7 @@ local the_indulgence = {
 	pos = { x = 0, y = 8 },
 	order = 0.009,
 	dollars = 3,
+	ignore = true,
 	in_pool = function(self)
 		return All_in_Jest.beneficial_blinds_in_play()
 	end,

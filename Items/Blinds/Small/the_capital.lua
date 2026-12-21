@@ -39,6 +39,7 @@ local the_capital = {
 	pos = { x = 0, y = 13 },
 	order = 0.014,
 	dollars = 3,
+	ignore = true,
 	in_pool = function(self)
 		return All_in_Jest.beneficial_blinds_in_play()
 	end,
