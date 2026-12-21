@@ -33,11 +33,11 @@ local death_of_a_salesman = {
 		if context.starting_shop then
 			for i = 1, card.ability.extra.tags do
 				local price = pseudorandom("aij_death_of_a_salesman", 3, 7)
-				local tag_chance = pseudorandom("aij_death_of_a_salesman", 1, 4)
+				local tag_chance = pseudorandom("aij_death_of_a_salesman", 1, 10)
 				local tag
-				if tag_chance == 4 then
+				if tag_chance == 10 then
 					tag = "tag_aij_anarchy"
-					price = price * 2
+					price = price * 4
 				else
 					tag = "tag_aij_chaos"
 				end

@@ -39,6 +39,7 @@ local chaos = {
 			elseif effect == "dupe_joker" then
 				trigger = (#G.jokers.cards + G.GAME.joker_buffer < G.jokers.config.card_limit) and (#G.jokers.cards > 0)
 			elseif effect == "apply_edition" then
+				trigger = false
 				if #G.jokers.cards > 0 then
 					for i = 1, #G.jokers.cards do
 						if G.jokers.cards[i].edition == nil then
@@ -46,7 +47,6 @@ local chaos = {
 						end
 					end
 				end
-				trigger = false
 			else
 				trigger = true
 			end
