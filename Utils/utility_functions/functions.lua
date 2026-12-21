@@ -185,12 +185,14 @@ function apply_multiplier(t, key, factor, tag)
 	t.temp_mult_val[key][tag] = factor
 	update_multiplied_value(t, key)
 end
+
 function remove_multiplier(t, key, tag)
 	if t.temp_mult_val and t.temp_mult_val[key] then
 		t.temp_mult_val[key][tag] = nil
 		update_multiplied_value(t, key)
 	end
 end
+
 function update_multiplied_value(t, key)
 	local base = t["base_" .. key] or t[key]
 	t["base_" .. key] = base -- Save original if not already
@@ -214,7 +216,7 @@ function retrieve_joker_text(joker, descip, name)
 			elseif main[i].config and main[i].config.text and type(main[i].config.text) == "string" then
 				text = text .. main[i].config.text
 
-			-- Parses any Dynatext objects
+				-- Parses any Dynatext objects
 			elseif
 				main[i].config
 				and main[i].config.object
@@ -230,8 +232,8 @@ function retrieve_joker_text(joker, descip, name)
 				else
 					chosen_option = options[math.floor(
 						(G.TIMERS.REAL or pseudorandom("aij_retrieve_joker_text", 1, 60))
-							* love.timer.getFPS()
-							% #options
+						* love.timer.getFPS()
+						% #options
 					) + 1]
 				end
 				if type(chosen_option) == "table" then
@@ -552,7 +554,6 @@ function Card:All_in_Jest_start_dissolve(dissolve_colours, silent, dissolve_time
 					delay = 0.3,
 					blockable = false,
 					func = function()
-						G.jokers:remove_card(self)
 						self:remove()
 						self = nil
 						return true
@@ -939,6 +940,7 @@ function All_in_Jest_format_destroy(center_text)
 
 	return center_text
 end
+
 All_in_Jest.change_card = function(suit, rank, cards)
 	-- Using same code as suit tarots, stolen from old read em and weep
 	for i = 1, #cards do
@@ -1426,7 +1428,7 @@ function dynatext_aij_draw(self)
 		if
 			self.dt
 			and (self.dt - self.config.hold) / self.config.scroll_speed
-				> (#self.strings[self.focused_string].letters + math.ceil(padding / 4))
+			> (#self.strings[self.focused_string].letters + math.ceil(padding / 4))
 		then
 			self.dt = 0
 		end
@@ -1476,9 +1478,9 @@ function dynatext_aij_draw(self)
 					love.graphics.draw(
 						letter.letter,
 						0.5 * (letter.dims.x - letter.offset.x) * self.font.FONTSCALE / G.TILESIZE
-							- self.shadow_parrallax.x * self.scale / G.TILESIZE,
+						- self.shadow_parrallax.x * self.scale / G.TILESIZE,
 						0.5 * letter.dims.y * self.font.FONTSCALE / G.TILESIZE
-							- self.shadow_parrallax.y * self.scale / G.TILESIZE,
+						- self.shadow_parrallax.y * self.scale / G.TILESIZE,
 						letter.r or 0,
 						real_pop_in * self.scale * self.font.FONTSCALE / G.TILESIZE,
 						real_pop_in * self.scale * self.font.FONTSCALE / G.TILESIZE,

@@ -11,6 +11,7 @@ local ephemeral = {
 	end,
 	calculate = function(self, card, context)
 		if context.end_of_round and context.main_eval and not context.blueprint then
+			card.skip_destroy_animation = true
 			card:All_in_Jest_start_dissolve()
 		end
 	end,

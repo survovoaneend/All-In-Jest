@@ -77,13 +77,29 @@ local dingus = {
 					ref_table = card.ability.extra,
 					ref_value = "xmult",
 					scalar_value = "xmult_mod",
+					no_message = true,
 				})
-				return nil, true
+				return {
+					message = { { string = "GG", font = SMODS.Fonts["aij_wingdings"] } },
+					colour = G.C.FILTER,
+					message_card = card,
+				}
 			end
 		end
 		if context.joker_main and card.ability.extra.xmult >= 0 then
 			return {
 				xmult = 1 + card.ability.extra.xmult,
+				xmult_message = {
+					message = {
+						{
+							string = "O" .. convert_number_to_wingdings(1 + card.ability.extra.xmult),
+							font = SMODS.Fonts["aij_wingdings2"],
+						},
+					},
+					colour = G.C.MULT,
+					sound = "multhit2",
+					volume = 0.7,
+				},
 			}
 		end
 	end,
