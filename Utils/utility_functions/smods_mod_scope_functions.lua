@@ -208,6 +208,7 @@ function All_in_Jest.calculate(self, context)
 		for k, v in pairs(G.GAME.all_in_jest.advanced_hand_usage_ante) do
 			G.GAME.all_in_jest.advanced_hand_usage_ante[k] = nil
 		end
+		G.GAME.all_in_jest.has_been_bl_aij_bl_aij_the_indulgence = nil
 	end
 	if context.ending_booster and G.GAME.all_in_jest.dizzard_shop and G.shop.alignment.offset.y ~= -5.3 then
 		G.E_MANAGER:add_event(Event({
@@ -238,6 +239,11 @@ function All_in_Jest.calculate(self, context)
 	end
 	if context.end_of_round and context.main_eval then
 		G.GAME.all_in_jest.dizzard_shop = false
+		if G.GAME.blind and G.GAME.blind.current_slot == "boss" and G.GAME.all_in_jest.isle_cashout_mult and G.GAME.all_in_jest.isle_cashout_mult ~= 1 then
+			local mult = G.GAME.all_in_jest.isle_cashout_mult
+			G.GAME.blind.dollars = G.GAME.blind.dollars * mult
+			G.GAME.all_in_jest.isle_cashout_mult = nil
+		end
 	end
 	if context.ending_shop then
 		-- Set to zero for Gille (and any other similar blind rerolling effects)
@@ -285,6 +291,16 @@ function All_in_Jest.calculate(self, context)
 			trigger = "immediate",
 			func = function()
 				aij_reroll_tags(nil, { force_gold = true, do_not_change_tags = true })
+				return true
+			end,
+		}))
+	end
+	if context.aij_set_or_reroll_blind and context.blind.key == "bl_aij_the_indulgence" and not context.run_info and not context.blind.aij_indulgence_trigger then
+		context.blind.aij_indulgence_trigger = true
+		G.E_MANAGER:add_event(Event({
+			trigger = "immediate",
+			func = function()
+				aij_reroll_tags("Small", { force_gold = true, do_not_change_tags = true })
 				return true
 			end,
 		}))
