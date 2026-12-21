@@ -37,7 +37,7 @@ local death_of_a_salesman = {
 				local tag
 				if tag_chance == 10 then
 					tag = "tag_aij_anarchy"
-					price = price * 4
+					price = price * 8
 				else
 					tag = "tag_aij_chaos"
 				end
