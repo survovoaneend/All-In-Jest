@@ -66,6 +66,7 @@ local anarchy_tag = {
 			if effect == "create_jokers" then
 				trigger = #G.jokers.cards + G.GAME.joker_buffer < G.jokers.config.card_limit
 			elseif effect == "apply_edition" then
+				trigger = false
 				if #G.jokers.cards > 0 then
 					for i = 1, #G.jokers.cards do
 						if G.jokers.cards[i].edition == nil then
@@ -73,7 +74,6 @@ local anarchy_tag = {
 						end
 					end
 				end
-				trigger = false
 			elseif effect == "dupe_joker" then
 				trigger = #G.jokers.cards > 0
 			elseif effect == "ran_gold_tag" then
@@ -85,7 +85,6 @@ local anarchy_tag = {
 				if #_gold_pool > 0 and _gold_pool[1] ~= "tag_handy" then
 					trigger = true
 				end
-				trigger = false
 			else
 				trigger = true
 			end
