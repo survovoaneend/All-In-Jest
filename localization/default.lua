@@ -787,14 +787,14 @@ return {
 				text = {
 					"Create a Tarot",
 					"Card when a",
-					"hand is played"
+					"hand is played",
 				},
 			},
 			bl_aij_the_long_con = {
 				name = "The Long Con",
 				text = {
 					"Disable this Antes",
-					"Boss Blind"
+					"Boss Blind",
 				},
 			},
 			bl_aij_the_indulgence = {
@@ -802,7 +802,7 @@ return {
 				text = {
 					"This Blinds Skip",
 					"tag is guaranteed",
-					"to be Gold"
+					"to be Gold",
 				},
 			},
 			bl_aij_the_sacrificator = {
@@ -810,7 +810,7 @@ return {
 				text = {
 					"Create a Spectral",
 					"Card when this",
-					"Blind is defeated"
+					"Blind is defeated",
 				},
 			},
 			bl_aij_the_isle = {
@@ -818,14 +818,14 @@ return {
 				text = {
 					"Multiply the Boss Blinds",
 					"Base payout by the number",
-					"of unused hands this Blind"
+					"of unused hands this Blind",
 				},
 			},
 			bl_aij_the_capital = {
 				name = "The Capital",
 				text = {
 					"Removes interest",
-					"cap this round"
+					"cap this round",
 				},
 			},
 			bl_aij_the_destroyer = {
@@ -833,14 +833,14 @@ return {
 				text = {
 					"Destroy all cards in",
 					"the first discard",
-					"of the round"
+					"of the round",
 				},
 			},
 			bl_aij_the_impossible = {
 				name = "The Impossible",
 				text = {
 					"Gain this Blinds Skip",
-					"Tag when defeated"
+					"Tag when defeated",
 				},
 			},
 			--Normal Blinds
@@ -7974,7 +7974,7 @@ return {
 				text = {
 					"When {C:attention}Blind{} is selected",
 					"create a {C:dark_edition}Negative",
-					"Ephemeral {C:attention}Food Joker"
+					"Ephemeral {C:attention}Food Joker",
 				},
 			},
 			j_aij_earl = {
@@ -9388,455 +9388,455 @@ return {
 				},
 			},
 			j_aij_one_bit_joker = {
-                name = "1-Bit Joker",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_card_shop = {
-                name = "Card Shop",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_pour_one_out = {
-                name = "Pour One Out",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_suspend = {
-                name = "Suspend",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_chaos_orb = {
-                name = "Chaos Orb",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_black_white_black_white_black_white_black_white_black_white_gray = {
-                name = "black white black white black white black white black white gray",
-                text = {
-                    ''
-                }
-            },                          
-            j_aij_tihuehku = {
-                name = "Ti-hueh-kué",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_blood_sausage = {
-                name = "Blood Sausage",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_spotted_dick = {
-                name = "Spotted Dick",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_wumpus = {
-                name = "Wumpus",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_test_of_fortitude = {
-                name = "Test of Fortitude",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_bad_egg = {
-                name = "Bad Egg",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_saturday_night_special = {
-                name = "Saturday Night Special",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_blacksmith = {
-                name = "Blacksmith",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_alnager = {
-                name = "Alnager",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_resurrectionist = {
-                name = "Resurrectionist",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_lamplighter = {
-                name = "Lamplighter",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_dyslexic_joker = {
-                name = "Dyslexic Joker",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_ostiarius = {
-                name = "Ostiarius",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_king_of_love = {
-                name = "King of Love",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_limner = {
-                name = "Limner",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_fifer = {
-                name = "Fifer",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_cryovolcano = {
-                name = "Cryovolcano",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_ice_man = {
-                name = "Ice Man",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_pinsetter = {
-                name = "Pinsetter",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_archive_photography = {
-                name = "Archive Photography",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_midnight_sun = {
-                name = "Midnight Sun",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_the_pharaoh = {
-                name = "The Pharaoh",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_invisible_ink = {
-                name = "Invisible Ink",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_rose_bride = {
-                name = "Rose Bride",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_mr_inbetween = {
-                name = "Mr. In-between",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_mamluk_malik = {
-                name = "Mamluk Malik",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_ptanque = {
-                name = "Pétanque",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_cochonnet = {
-                name = "Cochonnet",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_keying_up = {
-                name = "Keying Up",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_tourist_trap = {
-                name = "Tourist Trap",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_krie_elison = {
-                name = "Kýrie Eléison",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_walletsized_wildfire = {
-                name = "Wallet-Sized Wildfire",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_trip_sitter = {
-                name = "Trip Sitter",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_old_gods = {
-                name = "Old Gods",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_doomstar = {
-                name = "Doomstar",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_laser_beam = {
-                name = "Laser Beam",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_tankograd = {
-                name = "Tankograd",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_superstar = {
-                name = "Superstar",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_great_red_spot = {
-                name = "Great Red Spot",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_great_dark_spot = {
-                name = "Great Dark Spot",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_postmodernist = {
-                name = "Post-Modernist",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_sol_invictus = {
-                name = "Sol Invictus",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_the_kings_shilling = {
-                name = "The King's Shilling",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_composition = {
-                name = "Composition",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_hubert = {
-                name = "Hubert",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_recipe_card = {
-                name = "Recipe Card",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_bitbuddy_tm = {
-                name = "BitBuddy TM",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_droste = {
-                name = "Droste",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_svoboda = {
-                name = "Svoboda",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_armaghast = {
-                name = "Armaghast",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_hyperion = {
-                name = "Hyperion",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_threebody_problem = {
-                name = "Three-Body Problem",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_falling_star = {
-                name = "Falling Star",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_bloody_nora = {
-                name = "Bloody Nora",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_mithridatist = {
-                name = "Mithridatist",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_zero_card = {
-                name = "0 Card",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_sword_swallower = {
-                name = "Sword Swallower",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_pittima = {
-                name = "Pittima",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_twit = {
-                name = "Twit",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_mycorrhizal_joker = {
-                name = "Mycorrhizal Joker",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_platemail = {
-                name = "Platemail",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_astral_plane = {
-                name = "Astral Plane",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_mystery_box = {
-                name = "Mystery Box",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_shipping_label = {
-                name = "Shipping Label",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_linen_spectre = {
-                name = "Linen Spectre",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_having_a_blast = {
-                name = "Having A Blast",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_agraphia = {
-                name = "Agraphia",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_old_maid = {
-                name = "Old Maid",
-                text = {
-                    ''
-                }
-            },            
-            j_aij_wretched_prism = {
-                name = "Wretched Prism Joker",
-                text = {
-                    ''
-                }
-            },
+				name = "1-Bit Joker",
+				text = {
+					"",
+				},
+			},
+			j_aij_card_shop = {
+				name = "Card Shop",
+				text = {
+					"",
+				},
+			},
+			j_aij_pour_one_out = {
+				name = "Pour One Out",
+				text = {
+					"",
+				},
+			},
+			j_aij_suspend = {
+				name = "Suspend",
+				text = {
+					"",
+				},
+			},
+			j_aij_chaos_orb = {
+				name = "Chaos Orb",
+				text = {
+					"",
+				},
+			},
+			j_aij_black_white_black_white_black_white_black_white_black_white_gray = {
+				name = "black white black white black white black white black white gray",
+				text = {
+					"",
+				},
+			},
+			j_aij_tihuehku = {
+				name = "Ti-hueh-kué",
+				text = {
+					"",
+				},
+			},
+			j_aij_blood_sausage = {
+				name = "Blood Sausage",
+				text = {
+					"",
+				},
+			},
+			j_aij_spotted_dick = {
+				name = "Spotted Dick",
+				text = {
+					"",
+				},
+			},
+			j_aij_wumpus = {
+				name = "Wumpus",
+				text = {
+					"",
+				},
+			},
+			j_aij_test_of_fortitude = {
+				name = "Test of Fortitude",
+				text = {
+					"",
+				},
+			},
+			j_aij_bad_egg = {
+				name = "Bad Egg",
+				text = {
+					"",
+				},
+			},
+			j_aij_saturday_night_special = {
+				name = "Saturday Night Special",
+				text = {
+					"",
+				},
+			},
+			j_aij_blacksmith = {
+				name = "Blacksmith",
+				text = {
+					"",
+				},
+			},
+			j_aij_alnager = {
+				name = "Alnager",
+				text = {
+					"",
+				},
+			},
+			j_aij_resurrectionist = {
+				name = "Resurrectionist",
+				text = {
+					"",
+				},
+			},
+			j_aij_lamplighter = {
+				name = "Lamplighter",
+				text = {
+					"",
+				},
+			},
+			j_aij_dyslexic_joker = {
+				name = "Dyslexic Joker",
+				text = {
+					"",
+				},
+			},
+			j_aij_ostiarius = {
+				name = "Ostiarius",
+				text = {
+					"",
+				},
+			},
+			j_aij_king_of_love = {
+				name = "King of Love",
+				text = {
+					"",
+				},
+			},
+			j_aij_limner = {
+				name = "Limner",
+				text = {
+					"",
+				},
+			},
+			j_aij_fifer = {
+				name = "Fifer",
+				text = {
+					"",
+				},
+			},
+			j_aij_cryovolcano = {
+				name = "Cryovolcano",
+				text = {
+					"",
+				},
+			},
+			j_aij_ice_man = {
+				name = "Ice Man",
+				text = {
+					"",
+				},
+			},
+			j_aij_pinsetter = {
+				name = "Pinsetter",
+				text = {
+					"",
+				},
+			},
+			j_aij_archive_photography = {
+				name = "Archive Photography",
+				text = {
+					"",
+				},
+			},
+			j_aij_midnight_sun = {
+				name = "Midnight Sun",
+				text = {
+					"",
+				},
+			},
+			j_aij_the_pharaoh = {
+				name = "The Pharaoh",
+				text = {
+					"",
+				},
+			},
+			j_aij_invisible_ink = {
+				name = "Invisible Ink",
+				text = {
+					"",
+				},
+			},
+			j_aij_rose_bride = {
+				name = "Rose Bride",
+				text = {
+					"",
+				},
+			},
+			j_aij_mr_inbetween = {
+				name = "Mr. In-between",
+				text = {
+					"",
+				},
+			},
+			j_aij_mamluk_malik = {
+				name = "Mamluk Malik",
+				text = {
+					"",
+				},
+			},
+			j_aij_ptanque = {
+				name = "Pétanque",
+				text = {
+					"",
+				},
+			},
+			j_aij_cochonnet = {
+				name = "Cochonnet",
+				text = {
+					"",
+				},
+			},
+			j_aij_keying_up = {
+				name = "Keying Up",
+				text = {
+					"",
+				},
+			},
+			j_aij_tourist_trap = {
+				name = "Tourist Trap",
+				text = {
+					"",
+				},
+			},
+			j_aij_krie_elison = {
+				name = "Kýrie Eléison",
+				text = {
+					"",
+				},
+			},
+			j_aij_walletsized_wildfire = {
+				name = "Wallet-Sized Wildfire",
+				text = {
+					"",
+				},
+			},
+			j_aij_trip_sitter = {
+				name = "Trip Sitter",
+				text = {
+					"",
+				},
+			},
+			j_aij_old_gods = {
+				name = "Old Gods",
+				text = {
+					"",
+				},
+			},
+			j_aij_doomstar = {
+				name = "Doomstar",
+				text = {
+					"",
+				},
+			},
+			j_aij_laser_beam = {
+				name = "Laser Beam",
+				text = {
+					"",
+				},
+			},
+			j_aij_tankograd = {
+				name = "Tankograd",
+				text = {
+					"",
+				},
+			},
+			j_aij_superstar = {
+				name = "Superstar",
+				text = {
+					"",
+				},
+			},
+			j_aij_great_red_spot = {
+				name = "Great Red Spot",
+				text = {
+					"",
+				},
+			},
+			j_aij_great_dark_spot = {
+				name = "Great Dark Spot",
+				text = {
+					"",
+				},
+			},
+			j_aij_postmodernist = {
+				name = "Post-Modernist",
+				text = {
+					"",
+				},
+			},
+			j_aij_sol_invictus = {
+				name = "Sol Invictus",
+				text = {
+					"",
+				},
+			},
+			j_aij_the_kings_shilling = {
+				name = "The King's Shilling",
+				text = {
+					"",
+				},
+			},
+			j_aij_composition = {
+				name = "Composition",
+				text = {
+					"",
+				},
+			},
+			j_aij_hubert = {
+				name = "Hubert",
+				text = {
+					"",
+				},
+			},
+			j_aij_recipe_card = {
+				name = "Recipe Card",
+				text = {
+					"",
+				},
+			},
+			j_aij_bitbuddy_tm = {
+				name = "BitBuddy TM",
+				text = {
+					"",
+				},
+			},
+			j_aij_droste = {
+				name = "Droste",
+				text = {
+					"",
+				},
+			},
+			j_aij_svoboda = {
+				name = "Svoboda",
+				text = {
+					"",
+				},
+			},
+			j_aij_armaghast = {
+				name = "Armaghast",
+				text = {
+					"",
+				},
+			},
+			j_aij_hyperion = {
+				name = "Hyperion",
+				text = {
+					"",
+				},
+			},
+			j_aij_threebody_problem = {
+				name = "Three-Body Problem",
+				text = {
+					"",
+				},
+			},
+			j_aij_falling_star = {
+				name = "Falling Star",
+				text = {
+					"",
+				},
+			},
+			j_aij_bloody_nora = {
+				name = "Bloody Nora",
+				text = {
+					"",
+				},
+			},
+			j_aij_mithridatist = {
+				name = "Mithridatist",
+				text = {
+					"",
+				},
+			},
+			j_aij_zero_card = {
+				name = "0 Card",
+				text = {
+					"",
+				},
+			},
+			j_aij_sword_swallower = {
+				name = "Sword Swallower",
+				text = {
+					"",
+				},
+			},
+			j_aij_pittima = {
+				name = "Pittima",
+				text = {
+					"",
+				},
+			},
+			j_aij_twit = {
+				name = "Twit",
+				text = {
+					"",
+				},
+			},
+			j_aij_mycorrhizal_joker = {
+				name = "Mycorrhizal Joker",
+				text = {
+					"",
+				},
+			},
+			j_aij_platemail = {
+				name = "Platemail",
+				text = {
+					"",
+				},
+			},
+			j_aij_astral_plane = {
+				name = "Astral Plane",
+				text = {
+					"",
+				},
+			},
+			j_aij_mystery_box = {
+				name = "Mystery Box",
+				text = {
+					"",
+				},
+			},
+			j_aij_shipping_label = {
+				name = "Shipping Label",
+				text = {
+					"",
+				},
+			},
+			j_aij_linen_spectre = {
+				name = "Linen Spectre",
+				text = {
+					"",
+				},
+			},
+			j_aij_having_a_blast = {
+				name = "Having A Blast",
+				text = {
+					"",
+				},
+			},
+			j_aij_agraphia = {
+				name = "Agraphia",
+				text = {
+					"",
+				},
+			},
+			j_aij_old_maid = {
+				name = "Old Maid",
+				text = {
+					"",
+				},
+			},
+			j_aij_wretched_prism = {
+				name = "Wretched Prism Joker",
+				text = {
+					"",
+				},
+			},
 
 			j_aij_prototype = {
 				name = "Prototype",
@@ -12619,14 +12619,14 @@ return {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			aij_ephemeral = {
 				name = "Ephemeral",
 				text = {
 					"{C:red}Disappears{} at the",
-					"end of {C:attention}round"
+					"end of {C:attention}round",
 				},
 			},
 			-- (not a sticker but treated as such)

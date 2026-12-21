@@ -239,7 +239,12 @@ function All_in_Jest.calculate(self, context)
 	end
 	if context.end_of_round and context.main_eval then
 		G.GAME.all_in_jest.dizzard_shop = false
-		if G.GAME.blind and G.GAME.blind.current_slot == "boss" and G.GAME.all_in_jest.isle_cashout_mult and G.GAME.all_in_jest.isle_cashout_mult ~= 1 then
+		if
+			G.GAME.blind
+			and G.GAME.blind.current_slot == "boss"
+			and G.GAME.all_in_jest.isle_cashout_mult
+			and G.GAME.all_in_jest.isle_cashout_mult ~= 1
+		then
 			local mult = G.GAME.all_in_jest.isle_cashout_mult
 			G.GAME.blind.dollars = G.GAME.blind.dollars * mult
 			G.GAME.all_in_jest.isle_cashout_mult = nil
@@ -295,7 +300,12 @@ function All_in_Jest.calculate(self, context)
 			end,
 		}))
 	end
-	if context.aij_set_or_reroll_blind and context.blind.key == "bl_aij_the_indulgence" and not context.run_info and not context.blind.aij_indulgence_trigger then
+	if
+		context.aij_set_or_reroll_blind
+		and context.blind.key == "bl_aij_the_indulgence"
+		and not context.run_info
+		and not context.blind.aij_indulgence_trigger
+	then
 		context.blind.aij_indulgence_trigger = true
 		G.E_MANAGER:add_event(Event({
 			trigger = "immediate",
