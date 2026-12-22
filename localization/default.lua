@@ -221,6 +221,7 @@ return {
 			k_aij_empty_ex = "Empty!",          -- Tumbler
 			k_aij_editioned_ex = "Editioned!",  -- Stave
 			k_aij_destroyed_ex = "Destroyed!",
+			k_aij_enhanced_ex = "Enhanced!",    --Boatmurdered
 			k_aij_plus_consumable = "+1 Consumable", -- Dizzy Lizzy and Pour One Out
 			k_aij_create = "Create",            -- Nonstandard tag
 			-- Polychrome Stake
@@ -7192,7 +7193,10 @@ return {
 			j_aij_flatwoods = {
 				name = "Flatwoods",
 				text = {
-					"",
+					"This Joker gains {X:mult,C:white}X#1#{} Mult",
+					"when a {C:spades}Spade{} suit card",
+					"is {C:attention}played{} but {C:attention}not scored",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{C:inactive} Mult){}",
 				},
 			},
 			j_aij_cutesy_joker = {
@@ -7429,6 +7433,16 @@ return {
 				text = {
 					"Gives {X:mult,C:white}X#1#{} Mult per unique",
 					"{C:attention}Seal{} in your {C:attention}full deck",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
+				},
+			},
+			j_aij_saltabadil = {
+				name = "Saltabadil",
+				text = {
+					"When {C:attention}Boss Blind is",
+					"defeated, {C:red}destroy{} a",
+					"random {C:attention}rank{} in your deck",
+					"and gain {X:mult,C:white}X#1#{} Mult",
 					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
 				},
 			},
@@ -7912,7 +7926,9 @@ return {
 			j_aij_circus_elephant = {
 				name = "Circus Elephant",
 				text = {
-					"",
+					"Earn {C:money}$#1#{} at end of round",
+					"for each {C:attention}Joker{} held",
+					"{C:inactive}(Currently {C:money}$#2#{C:inactive})",
 				},
 			},
 			j_aij_judge = {
@@ -7988,6 +8004,14 @@ return {
 					"{C:attention}random point{} during scoring",
 				},
 			},
+			j_aij_boatmurdered = {
+				name = "Boatmurdered",
+				text = {
+					"{C:green}#1# in #2#{} chance for each",
+					"card {C:red}discarded{} to gain a",
+					"random {C:attention}enhancement{}",
+				},
+			},
 			j_aij_chromatic_aberrant = {
 				name = "Chromatic Aberrant",
 				text = {
@@ -8050,6 +8074,14 @@ return {
 					"Pay {C:money}$#1#{} to grant",
 					"this Joker {X:mult,C:white}X#3#{} Mult",
 					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
+				},
+			},
+			j_aij_economist = {
+				name = "Economist",
+				text = {
+					"Scoring {C:diamonds}Diamond{} suit",
+					"cards have a {C:green}#1# in #2#{}",
+					"chance to earn {C:money}$#3#"
 				},
 			},
 			j_aij_odd_rod = {
@@ -8132,6 +8164,15 @@ return {
 				text = {
 					"Copies ability of",
 					"{C:attention}Joker{} to the {C:attention}left",
+				},
+			},
+			j_aij_ribbon = {
+				name = "Ribbon",
+				text = {
+					"This Joker gains {X:mult,C:white}X#1#{}",
+					"Mult for every {C:attention}Mult Card",
+					"in your {C:attention}remaining deck",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
 				},
 			},
 			j_aij_wire_joker = {
@@ -8218,7 +8259,8 @@ return {
 			j_aij_cliff = {
 				name = "Cliff",
 				text = {
-					"",
+					"{X:mult,C:white}X#1#{} Mult for the first {C:attention}#2#{}",
+					"hands of round"
 				},
 			},
 			j_aij_pinup_poster = {
@@ -8602,7 +8644,9 @@ return {
 			j_aij_dizzy_lizzy = {
 				name = "Dizzy Lizzy",
 				text = {
-					"",
+					"Create a {C:attention}random",
+					"consumable when",
+					"leaving the shop"
 				},
 			},
 			j_aij_kaiju = {
@@ -8743,7 +8787,9 @@ return {
 			j_aij_loselose = {
 				name = "LOSE/LOSE",
 				text = {
-					"",
+					"{C:red}Destroy{} a random card in",
+					"your {C:attention}remaining deck{}",
+					"when hand is played"
 				},
 			},
 			j_aij_dolly = {
@@ -9369,7 +9415,10 @@ return {
 			j_aij_jelly_beans = {
 				name = "Jelly Beans",
 				text = {
-					"",
+					"Add a {c:attention}permanent copy{} of",
+					"all cards {C:attention}held in hand{} at",
+					"end of round to your deck",
+					"{C:red}Self-destructs{} after triggering"
 				},
 			},
 			j_aij_zebra = {

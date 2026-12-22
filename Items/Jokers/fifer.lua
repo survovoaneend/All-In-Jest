@@ -36,12 +36,17 @@ local fifer = {
 					pool[#pool + 1] = v
 				end
 			end
-			fifer.aij_fifer_cards = {}
-			for i = 1, math.min(card.ability.extra.cards, #pool) do
+			local chosen = {}
+			for _ = 1, math.min(card.ability.extra.cards, #pool) do
 				local _, index = pseudorandom_element(pool, pseudoseed("aij_fifer"))
-				local chosen = table.remove(pool, index)
-				fifer.aij_fifer_cards[i] = chosen
-				highlight_card(chosen, (i - 0.999) / card.ability.extra.cards)
+				chosen[table.remove(pool, index)] = true
+			end
+			fifer.aij_fifer_cards = {}
+			for _, v in ipairs(G.hand.cards) do
+				if chosen[v] then
+					fifer.aij_fifer_cards[#fifer.aij_fifer_cards + 1] = v
+					highlight_card(v, (#fifer.aij_fifer_cards - 0.999) / card.ability.extra.cards)
+				end
 			end
 		end
 
