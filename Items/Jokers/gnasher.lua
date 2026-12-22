@@ -23,12 +23,16 @@ local gnasher = {
 		can_use_ability = function(self, card, context)
 			local viable_options = {}
 			for i, v in ipairs(G.consumeables.cards) do
-				local area = G.consumeables.cards[i].area
-				G.consumeables.cards[i].area = nil
-				if G.consumeables.cards[i]:can_use_consumeable() then
-					viable_options[#viable_options + 1] = i
+				-- Gnasher hotfix: Jokers such as The Treachery of Jokers can live in
+				-- G.consumeables, but they are not consumables and cannot be copied/used.
+				if v.ability.set ~= "Joker" and v.ability.consumeable then
+					local area = v.area
+					v.area = nil
+					if v:can_use_consumeable() then
+						viable_options[#viable_options + 1] = i
+					end
+					v.area = area
 				end
-				G.consumeables.cards[i].area = area
 			end
 			if card.ability.extra.active and #viable_options > 0 then
 				return true
@@ -43,12 +47,15 @@ local gnasher = {
 
 			local viable_options = {}
 			for i, v in ipairs(G.consumeables.cards) do
-				local area = G.consumeables.cards[i].area
-				G.consumeables.cards[i].area = nil
-				if G.consumeables.cards[i]:can_use_consumeable(nil, true) then
-					viable_options[#viable_options + 1] = i
+				-- Same guard as can_use_ability: skip Jokers stored in the consumable area.
+				if v.ability.set ~= "Joker" and v.ability.consumeable then
+					local area = v.area
+					v.area = nil
+					if v:can_use_consumeable(nil, true) then
+						viable_options[#viable_options + 1] = i
+					end
+					v.area = area
 				end
-				G.consumeables.cards[i].area = area
 			end
 
 			if #viable_options > 0 then
