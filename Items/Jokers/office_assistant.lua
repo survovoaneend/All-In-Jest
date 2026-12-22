@@ -132,7 +132,7 @@ local office_assistant = {
 
 	in_pool = function(self, args)
 		if G.jokers and G.jokers.cards then
-			for k, v in pairs(G.jokers.cards) do
+			for _, v in pairs(G.jokers.cards) do
 				if v and v.ability then
 					if v.ability.perishable or v.ability.rental then
 						return true

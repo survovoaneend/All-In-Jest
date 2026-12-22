@@ -23,7 +23,7 @@ local chef = {
 	end,
 
 	in_pool = function(self, args)
-		return G.GAME.modifiers.enable_perishables_in_shop or false
+		return G.GAME.modifiers.enable_perishables_in_shop or next(SMODS.find_card("j_aij_perishable_joker")) or false
 	end,
 	calculate = function(self, card, context)
 		if context.open_booster and not context.blueprint then

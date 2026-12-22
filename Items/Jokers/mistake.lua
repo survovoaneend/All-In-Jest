@@ -16,7 +16,23 @@ local mistake = {
 	perishable_compat = true,
 
 	in_pool = function(self, args)
-		return G.GAME.modifiers.enable_eternals_in_shop or false
+		if G.GAME.modifiers.enable_eternals_in_shop then
+			return true
+		elseif not G.jokers or not G.jokers.cards then
+			return false
+		else
+			-- Check if you have any other eternal jokers in spite of them not being enabled
+			for _, area in ipairs(SMODS.get_card_areas("jokers")) do
+				if area.cards then
+					for _, v in pairs(area.cards) do
+						if v and type(v) == "table" and v.ability.eternal then
+							return true
+						end
+					end
+				end
+			end
+			return false
+		end
 	end,
 
 	calculate = function(self, card, context) end,

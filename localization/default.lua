@@ -8219,6 +8219,82 @@ return {
 					"{C:inactive}(Currently {C:attention}#3#{C:inactive})",
 				},
 			},
+			j_aij_eternal_joker = {
+				name = "Eternal Joker",
+				text = {
+					{
+						"{V:1}Eternal{} Jokers may appear",
+					},
+					{
+						"{V:1}Eternal{} Jokers are",
+						"much more common",
+					},
+				},
+			},
+			j_aij_eternal_joker_alt = {
+				name = "Eternal Joker",
+				text = {
+					"{V:1}Eternal{} Jokers are",
+					"much more common",
+				},
+			},
+			j_aij_perishable_joker = {
+				name = "Perishable Joker",
+				text = {
+					{
+						"{V:1}Perishable{} Jokers may appear",
+					},
+					{
+						"When a {V:1}Perishable{} Joker",
+						"{C:red}expires{}, add {C:money}$#1#{} to its",
+						"sell value",
+					},
+				},
+			},
+			j_aij_perishable_joker_alt = {
+				name = "Perishable Joker",
+				text = {
+					"When a {V:1}Perishable{} Joker",
+					"{C:red}expires{}, add {C:money}$#1#{} to its",
+					"sell value",
+				},
+			},
+			j_aij_rental_joker = {
+				name = "Rental Joker",
+				text = {
+					{
+						"{V:1}Rental{} Jokers may appear",
+					},
+					{
+						"This Joker gains {X:mult,C:white}X#1#{} Mult",
+						"for every {C:money}$1{} paid to",
+						"{V:1}Rental{} stickers",
+						"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
+						"{C:inactive,s:0.8}(Always Rental)",
+					},
+				},
+			},
+			j_aij_rental_joker_alt = {
+				name = "Rental Joker",
+				text = {
+					"This Joker gains {X:mult,C:white}X#1#{} Mult",
+					"for every {C:money}$1{} paid to",
+					"{V:1}Rental{} stickers",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
+					"{C:inactive,s:0.8}(Always Rental)",
+				},
+			},
+			j_aij_pinned_joker = {
+				name = "Pinned Joker",
+				text = {
+					{
+						"{V:1}Pinned{} Jokers may appear",
+					},
+					{
+						"{V:1}Pinned{} jokers give {X:mult,C:white}X#1#{} Mult",
+					},
+				},
+			},
 			j_aij_shock_collar = {
 				name = "Shock Collar",
 				text = {
