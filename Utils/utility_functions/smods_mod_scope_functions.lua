@@ -117,7 +117,7 @@ local function reset_the_journey_blind()
 			G.E_MANAGER:add_event(Event({
 				func = function()
 					G.GAME.current_round.aij_the_journey_blind =
-						{ selected_suit = selected_suit or "Spades", triggered = false }
+					{ selected_suit = selected_suit or "Spades", triggered = false }
 					return true
 				end,
 			}))
@@ -153,12 +153,31 @@ local function reset_jest_hangman_card()
 		G.GAME.current_round.aij_hangman_card.id = hangman_card.base.id
 	end
 end
+local function reset_conspiracy_theorist_card()
+	local target = { rank = "Ace", id = 14, mult = 7 }
+	local valid_cards = {}
+	for _, v in ipairs(G.playing_cards) do
+		if not SMODS.has_no_rank(v) then
+			valid_cards[#valid_cards + 1] = v
+		end
+	end
+	if #valid_cards > 0 then
+		local chosen =
+			pseudorandom_element(valid_cards, pseudoseed("aij_conspiracy_rank" .. G.GAME.round_resets.ante))
+		target.rank = chosen.base.value
+		target.id = chosen.base.id
+	end
+	target.mult = pseudorandom("aij_conspiracy_mult" .. G.GAME.round_resets.ante, 7, 20)
+	G.GAME.current_round.aij_conspiracy_theorist_card = target
+end
+
 function All_in_Jest.reset_game_globals(run_start)
 	-- Globals for a single blind (like Idol)
 	reset_jest_magick_joker_card()
 	reset_jest_you_broke_it_card()
 	reset_jest_lavatch_card()
 	reset_jest_hangman_card()
+	reset_conspiracy_theorist_card()
 	G.GAME.shop_galloping_dominoed = false
 	G.GAME.jest_shop_perma_free = false
 

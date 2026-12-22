@@ -8148,6 +8148,28 @@ return {
 					"and {C:red}-$#1#{} when scored",
 				},
 			},
+			j_aij_independent_space_warrior = {
+				name = "Independent Space Warrior",
+				text = {
+					"Gains {X:mult,C:white}X#1#{} Mult per",
+					"{C:attention}unused discard{} this run",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
+				},
+			},
+			j_aij_magic_thread = {
+				name = "Magic Thread",
+				text = {
+					{
+						"Create {C:attention}copies{} of the next",
+						"{C:attention}#1#{} scoring cards and add them",
+						"to deck"
+					},
+					{
+						"Increases by {C:attention}#2#{} when a Blind",
+						'is {C:attention}skipped'
+					},
+				},
+			},
 			j_aij_club_card = {
 				name = "Club Card",
 				text = {
@@ -8518,7 +8540,9 @@ return {
 			j_aij_conspiracy_theorist = {
 				name = "Conspiracy Theorist",
 				text = {
-					"",
+					"Scoring {C:attention}#2#s{} give {C:mult}+#1#{} Mult",
+					"{C:inactive,s:0.8}(Rank and Mult change",
+					"{C:inactive,s:0.8}at end of round)",
 				},
 			},
 			j_aij_train_conductor = {
@@ -8596,7 +8620,10 @@ return {
 			j_aij_unpardonable_sin = {
 				name = "Unpardonable Sin",
 				text = {
-					"",
+					"Gains {X:mult,C:white}X#1#{} Mult for each",
+					"{C:attention}poker hand{} that has been",
+					"played {C:attention}exactly once",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{} {C:inactive}Mult){}",
 				},
 			},
 			j_aij_esther = {
