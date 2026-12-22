@@ -117,7 +117,7 @@ local function reset_the_journey_blind()
 			G.E_MANAGER:add_event(Event({
 				func = function()
 					G.GAME.current_round.aij_the_journey_blind =
-					{ selected_suit = selected_suit or "Spades", triggered = false }
+						{ selected_suit = selected_suit or "Spades", triggered = false }
 					return true
 				end,
 			}))
@@ -162,8 +162,7 @@ local function reset_conspiracy_theorist_card()
 		end
 	end
 	if #valid_cards > 0 then
-		local chosen =
-			pseudorandom_element(valid_cards, pseudoseed("aij_conspiracy_rank" .. G.GAME.round_resets.ante))
+		local chosen = pseudorandom_element(valid_cards, pseudoseed("aij_conspiracy_rank" .. G.GAME.round_resets.ante))
 		target.rank = chosen.base.value
 		target.id = chosen.base.id
 	end

@@ -30,10 +30,7 @@ local boatmurdered = {
 	end,
 
 	calculate = function(self, card, context)
-		if
-			context.discard
-			and SMODS.pseudorandom_probability(card, "aij_boatmurdered", 1, card.ability.extra.odds)
-		then
+		if context.discard and SMODS.pseudorandom_probability(card, "aij_boatmurdered", 1, card.ability.extra.odds) then
 			local other_card = context.other_card
 			local enhancement = SMODS.poll_enhancement({ key = "aij_boatmurdered", guaranteed = true })
 			other_card:set_ability(G.P_CENTERS[enhancement], nil, true)

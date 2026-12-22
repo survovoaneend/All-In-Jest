@@ -20,7 +20,10 @@ local dizzy_lizzy = {
 	end,
 
 	calculate = function(self, card, context)
-		if context.ending_shop and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
+		if
+			context.ending_shop
+			and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit
+		then
 			G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
 			G.E_MANAGER:add_event(Event({
 				trigger = "before",

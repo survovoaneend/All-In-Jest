@@ -15,7 +15,6 @@ local conspiracy_theorist = {
 	eternal_compat = true,
 	perishable_compat = true,
 
-
 	loc_vars = function(self, info_queue, card)
 		local target = G.GAME.current_round.aij_conspiracy_theorist_card or { rank = "Ace", id = 14, mult = 7 }
 		return {
