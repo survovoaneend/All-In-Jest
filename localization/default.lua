@@ -9544,7 +9544,9 @@ return {
 			j_aij_fifer = {
 				name = "Fifer",
 				text = {
-					"",
+					"{C:attention}#1#{} random cards {C:attention}held in",
+					"{C:attention}hand{} are included in",
+					"scoring"
 				},
 			},
 			j_aij_cryovolcano = {
