@@ -7706,7 +7706,7 @@ return {
 				text = {
 					"{C:attention}Simulated Cards{} can return",
 					"to your hand an {C:attention}unlimited{}",
-					"number of times"
+					"number of times",
 				},
 			},
 			j_aij_akahachi = {
@@ -7955,7 +7955,7 @@ return {
 					"{C:attention}Wood Cards{} held in hand",
 					"at end of round",
 					"{C:attention}permanently{} increase",
-					"their scaling by {C:chips}+#2#{} Chips"
+					"their scaling by {C:chips}+#2#{} Chips",
 				},
 			},
 			j_aij_constable = {
