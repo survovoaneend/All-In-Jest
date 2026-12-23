@@ -4,7 +4,7 @@ local banana_for_scale = {
 
 	key = "banana_for_scale",
 	config = {},
-	attributes = {},
+	attributes = { "joker", "generation" },
 	rarity = 2,
 	pos = { x = 8, y = 33 },
 	atlas = "joker_atlas",

@@ -8,7 +8,7 @@ local marceau = {
 			repetitions = 2,
 		},
 	},
-	attributes = {},
+	attributes = { "retrigger" },
 	rarity = 4,
 	unlock_condition = { hidden = true },
 	pos = { x = 4, y = 18 },

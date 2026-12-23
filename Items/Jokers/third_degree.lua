@@ -9,7 +9,7 @@ local third_degree = {
 			xmult_mod = 0.3,
 		},
 	},
-	attributes = {},
+	attributes = { "enhancements", "scaling", "xmult" },
 	rarity = 2,
 	pos = { x = 0, y = 30 },
 	atlas = "joker_atlas",

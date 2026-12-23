@@ -6,7 +6,7 @@ local servillus = {
 	config = {
 		extra = {},
 	},
-	attributes = {},
+	attributes = { "boss_blind", "generation", "tag" },
 	rarity = 4,
 	unlock_condition = { hidden = true },
 	pos = { x = 7, y = 18 },

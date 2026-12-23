@@ -7,6 +7,7 @@ local over_the_counter = {
 			cards_to_draw = 1,
 		},
 	},
+	attributes = { "booster" },
 	rarity = 2,
 	pos = { x = 19, y = 25 },
 	atlas = "joker_atlas",

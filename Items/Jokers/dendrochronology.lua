@@ -8,7 +8,7 @@ local dendrochronology = {
 			scaling = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "enhancements", "scaling", "modify_card", "chips", "perma_bonus" },
 	rarity = 1,
 	pos = { x = 16, y = 30 },
 	atlas = "joker_atlas",

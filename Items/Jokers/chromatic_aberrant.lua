@@ -12,7 +12,7 @@ local chromatic_aberrant = {
 			temp_odds_mod = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "mod_chance", "hand_type", "scaling" },
 	rarity = 2,
 	pos = { x = 17, y = 32 },
 	atlas = "joker_atlas",

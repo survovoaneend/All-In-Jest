@@ -9,7 +9,7 @@ local zealot = {
 			card_req = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "destroy_card", "chips", "enhancements", "scaling" },
 	rarity = 1,
 	pos = { x = 11, y = 28 },
 	atlas = "joker_atlas",

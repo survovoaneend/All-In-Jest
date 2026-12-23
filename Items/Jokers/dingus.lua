@@ -46,7 +46,7 @@ local dingus = {
 			odds = 3,
 		},
 	},
-	attributes = {},
+	attributes = { "xmult", "chance", "face", "scaling" },
 	rarity = 2,
 	pos = { x = 23, y = 28 },
 	atlas = "joker_atlas",

@@ -9,7 +9,7 @@ local pengelding = {
 			xmult_gain = 0.25,
 		},
 	},
-	attributes = {},
+	attributes = { "xmult", "joker", "sell_value" },
 	rarity = 4,
 	unlock_condition = { hidden = true },
 	pos = { x = 4, y = 16 },

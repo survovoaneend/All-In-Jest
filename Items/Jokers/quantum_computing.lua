@@ -5,7 +5,7 @@ local quantum_computing = {
 	config = {
 		extra = {},
 	},
-	attributes = {},
+	attributes = { "enhancements" },
 	rarity = 1,
 	pos = { x = 4, y = 29 },
 	atlas = "joker_atlas",

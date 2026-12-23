@@ -5,7 +5,7 @@ local psalmanazar = {
 	config = {
 		extra = {},
 	},
-	attributes = {},
+	attributes = { "passive" },
 	rarity = 2,
 	pos = { x = 17, y = 26 },
 	atlas = "joker_atlas",

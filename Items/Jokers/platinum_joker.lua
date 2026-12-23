@@ -8,7 +8,7 @@ local platinum_joker = {
 			money = 2,
 		},
 	},
-	attributes = {},
+	attributes = { "money", "joker", "enhancements" },
 	rarity = 1,
 	pos = { x = 5, y = 47 },
 	soul_pos = { x = 6, y = 47 },
