@@ -96,7 +96,7 @@ local conspiracy_board = {
 							G.jokers.cards[i - 1].ability.aij_consid_joker = G.jokers.cards[i + 1].ability.aij_consid_joker
 								or {}
 							G.jokers.cards[i - 1].ability.aij_consid_joker[#G.jokers.cards[i - 1].ability.aij_consid_joker + 1] =
-								{ key = G.jokers.cards[i + 1].config.center.key, index = i + 1 }
+								{ key = G.jokers.cards[i + 1].config.center.key, index = i + 1, c_index = i }
 						end
 					end
 				end

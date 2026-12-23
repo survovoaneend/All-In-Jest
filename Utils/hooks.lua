@@ -429,9 +429,11 @@ function SMODS.blueprint_effect(copier, copied_card, context)
 	if copied_card and copied_card.ability and copied_card.ability.aij_consid_joker then
 		for _k, _v in pairs(copied_card.ability.aij_consid_joker) do
 			local other_copied_card = G.jokers.cards[_v.index]
+			local true_copier = G.jokers.cards[_v.c_index]
 			if
 				not other_copied_card
 				or other_copied_card == copier
+				or other_copied_card == true_copier
 				or other_copied_card.debuff
 				or context.no_blueprint
 				or not other_copied_card.config.center.blueprint_compat
