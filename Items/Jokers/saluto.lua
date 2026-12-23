@@ -25,8 +25,6 @@ local saluto = {
 					local prev = G.GAME.aij_rare_packs_rate
 					G.GAME.aij_rare_packs_rate = 1
 					local new_booster = SMODS.add_booster_to_shop(get_pack("saluto", "aij_rare").key)
-					new_booster.ability.couponed = true
-					new_booster:set_cost()
 					G.GAME.aij_rare_packs_rate = prev
 					card:juice_up()
 					return true
@@ -44,8 +42,7 @@ local saluto = {
 					local prev = G.GAME.aij_rare_packs_rate
 					G.GAME.aij_rare_packs_rate = 1
 					local new_booster = SMODS.add_booster_to_shop(get_pack("saluto", "aij_rare").key)
-					new_booster.ability.couponed = true
-					new_booster:set_cost()
+					G.GAME.aij_rare_packs_rate = prev
 					card:juice_up()
 					return true
 				end,
