@@ -30,7 +30,8 @@ local richie_rich = {
 
 	calculate = function(self, card, context)
 		if context.end_of_round and context.main_eval then
-			card.ability.extra.dollars = math.floor(G.GAME.dollars * card.ability.extra.xdollars)
+			card.ability.extra.dollars =
+				math.floor((G.GAME.dollars + (G.GAME.dollar_buffer or 0)) * card.ability.extra.xdollars)
 			G.GAME.dollar_buffer = (G.GAME.dollar_buffer or 0) + card.ability.extra.dollars
 			return {
 				dollars = card.ability.extra.dollars,
