@@ -12084,7 +12084,7 @@ return {
 					"Convert {C:attention}#1#{} selected",
 					"card into a copy of the",
 					"last card that a {C:attention}tarot{}",
-					"card was used on.",
+					"card was used on",
 				},
 			},
 			c_aij_broken_fate = {

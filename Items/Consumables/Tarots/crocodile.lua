@@ -24,7 +24,12 @@ local crocodile_tarot = {
 			and G.deck ~= nil
 			and cardd
 			and cardd.area
-			and cardd.area.config.type == "joker"
+			and (
+				cardd.area.config.type == "joker"
+				or cardd.area.config.type == "hand"
+				or cardd.area.config.type == "consumeable"
+				or cardd.area.config.type == "shop"
+			)
 		then
 			local temporary_card = Card(X, Y, G.CARD_W, G.CARD_H, G.P_CENTERS.j_joker, G.P_CENTERS.c_base)
 			temporary_card:load(G.GAME.all_in_jest.last_taroted_card)
