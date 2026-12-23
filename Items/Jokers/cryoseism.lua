@@ -1,6 +1,7 @@
 local cryoseism = {
 	object_type = "Joker",
 	order = 733,
+	ignore = true,
 
 	key = "cryoseism",
 	config = {

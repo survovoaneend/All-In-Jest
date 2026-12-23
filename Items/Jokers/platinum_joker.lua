@@ -1,7 +1,6 @@
 local platinum_joker = {
 	object_type = "Joker",
 	order = 1025,
-	ignore = true,
 
 	key = "platinum_joker",
 	config = {
