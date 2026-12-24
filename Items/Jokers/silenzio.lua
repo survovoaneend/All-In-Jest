@@ -5,7 +5,7 @@ local silenzio = {
 	key = "silenzio",
 	config = {
 		extra = {
-			joker_slots = 1
+			joker_slots = 1,
 		},
 	},
 	attributes = {},
@@ -20,12 +20,12 @@ local silenzio = {
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		return { 
+		return {
 			vars = { card.ability.extra.joker_slots },
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.ending_shop then
 			local card_to_destroy = G.jokers.cards[#G.jokers.cards]
 			local dollars = card_to_destroy.sell_cost

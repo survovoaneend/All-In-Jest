@@ -5,7 +5,7 @@ local value_drift = {
 	key = "value_drift",
 	config = {
 		extra = {
-			price_reduc = 1
+			price_reduc = 1,
 		},
 	},
 	attributes = {},
@@ -20,7 +20,7 @@ local value_drift = {
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		return { 
+		return {
 			vars = { card.ability.extra.price_reduc },
 		}
 	end,

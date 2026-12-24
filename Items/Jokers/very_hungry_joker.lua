@@ -19,7 +19,7 @@ local very_hungry_joker = {
 		return {}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.using_consumeable then
 			G.GAME.dollar_buffer = (G.GAME.dollar_buffer or 0) + context.consumeable.sell_cost
 			return {

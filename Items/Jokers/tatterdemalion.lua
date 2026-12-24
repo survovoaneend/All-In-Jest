@@ -22,7 +22,7 @@ local tatterdemalion = {
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		return { 
+		return {
 			vars = { card.ability.extra.pack_size, card.ability.extra.pack_mod },
 		}
 	end,

@@ -5,10 +5,10 @@ local mjolnir = {
 	key = "mjolnir",
 	config = {
 		extra = {
-			blind_reduction = 5
+			blind_reduction = 5,
 		},
 	},
-	attributes = { },
+	attributes = {},
 	rarity = 2,
 	pos = { x = 24, y = 31 },
 	atlas = "joker_atlas",
@@ -34,12 +34,12 @@ local mjolnir = {
 
 	loc_vars = function(self, info_queue, card)
 		info_queue[#info_queue + 1] = G.P_CENTERS.m_aij_charged
-		return { 
+		return {
 			vars = { card.ability.extra.blind_reduction },
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.individual and context.cardarea == G.play then
 			if SMODS.has_enhancement(context.other_card, "m_aij_charged") then
 				All_in_Jest.ease_blind_requirement(
