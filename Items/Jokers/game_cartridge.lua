@@ -18,13 +18,15 @@ local game_cartridge = {
 
 	loc_vars = function(self, info_queue, card)
 		return {
-			vars = { card.ability.extra.x_mult+1, card.ability.extra.x_mult_gain },
+			vars = { card.ability.extra.x_mult + 1, card.ability.extra.x_mult_gain },
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.poker_hand_changed and not context.blueprint then
-			if context.old_level < context.new_level and not (context.card and context.card.ability.set == "Planet") then
+			if
+				context.old_level < context.new_level and not (context.card and context.card.ability.set == "Planet")
+			then
 				card.ability.extra.x_mult = card.ability.extra.x_mult + card.ability.extra.x_mult_gain
 				card_eval_status_text(card, "extra", nil, nil, nil, {
 					message = localize("k_upgrade_ex"),
@@ -35,7 +37,7 @@ local game_cartridge = {
 		end
 		if context.joker_main and card.ability.extra.x_mult > 0 then
 			return {
-				xmult = card.ability.extra.x_mult+1,
+				xmult = card.ability.extra.x_mult + 1,
 			}
 		end
 	end,

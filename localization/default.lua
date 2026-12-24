@@ -7743,15 +7743,15 @@ return {
 				text = {
 					{
 						"Cards {C:attention}held in hand{} give",
-						"{C:money}$#1#{} at end of round"
+						"{C:money}$#1#{} at end of round",
 					},
 					{
 						"Increases by {C:money}$#2#{} per",
 						"{C:attention}consecutive{} round won",
 						"with less than {C:attention}#3#{} cards",
 						"held in hand",
-						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}"
-					}
+						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}",
+					},
 				},
 			},
 			j_aij_gummy = {

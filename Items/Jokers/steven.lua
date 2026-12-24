@@ -22,8 +22,6 @@ local steven = {
 		}
 	end,
 
-	calculate = function(self, card, context) 
-		
-	end,
+	calculate = function(self, card, context) end,
 }
 return { name = { "Jokers" }, items = { steven } }

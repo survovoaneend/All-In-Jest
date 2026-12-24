@@ -5,7 +5,7 @@ local shrinkflation = {
 	config = {
 		extra = { c_dollers = 0, s_dollers = 1, c_rounds = 0, card_amt = 4 },
 	},
-	attributes = { },
+	attributes = {},
 	rarity = 2,
 	pos = { x = 9, y = 29 },
 	atlas = "joker_atlas",
@@ -18,11 +18,16 @@ local shrinkflation = {
 
 	loc_vars = function(self, info_queue, card)
 		return {
-			vars = { card.ability.extra.c_dollers, card.ability.extra.s_dollers, card.ability.extra.card_amt, card.ability.extra.c_rounds },
+			vars = {
+				card.ability.extra.c_dollers,
+				card.ability.extra.s_dollers,
+				card.ability.extra.card_amt,
+				card.ability.extra.c_rounds,
+			},
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.end_of_round and context.main_eval and not context.blueprint then
 			if #G.hand.cards < card.ability.extra.card_amt then
 				card.ability.extra.c_rounds = card.ability.extra.c_rounds + 1
@@ -41,7 +46,8 @@ local shrinkflation = {
 				})
 			end
 			if card.ability.extra.c_rounds > 0 then
-				card.ability.extra.c_dollers = card.ability.extra.c_dollers + (card.ability.extra.s_dollers * card.ability.extra.c_rounds)
+				card.ability.extra.c_dollers = card.ability.extra.c_dollers
+					+ (card.ability.extra.s_dollers * card.ability.extra.c_rounds)
 			end
 		end
 		if context.individual and context.cardarea == G.hand and context.end_of_round then
@@ -68,8 +74,8 @@ local shrinkflation = {
 		local H = G.CARD_H
 		local W = G.CARD_W
 		if mult > 0 then
-			H = H*(0.3 + 0.7*math.exp(-0.2*(mult/3)))
-			W = W*(0.3 + 0.7*math.exp(-0.2*(mult/3)))
+			H = H * (0.3 + 0.7 * math.exp(-0.2 * (mult / 3)))
+			W = W * (0.3 + 0.7 * math.exp(-0.2 * (mult / 3)))
 		end
 		if card.T.h ~= H or card.T.w ~= W then
 			card.T.h = H
@@ -77,6 +83,6 @@ local shrinkflation = {
 			card.VT.h = card.T.h
 			card.VT.w = card.T.w
 		end
-	end
+	end,
 }
 return { name = { "Jokers" }, items = { shrinkflation } }

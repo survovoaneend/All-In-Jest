@@ -22,11 +22,17 @@ local polyphemus = {
 		}
 	end,
 
-	calculate = function(self, card, context) 
-		if context.main_eval and context.cardarea == G.play and context.scoring_name == "High Card" and not context.repetition then
+	calculate = function(self, card, context)
+		if
+			context.main_eval
+			and context.cardarea == G.play
+			and context.scoring_name == "High Card"
+			and not context.repetition
+		then
 			for k, v in pairs(context.scoring_hand) do
 				v.ability.perma_bonus = v.ability.perma_bonus or 0
-				v.ability.perma_bonus = v.ability.perma_bonus + math.floor(v:get_chip_bonus() * (card.ability.extra.percent / 100))
+				v.ability.perma_bonus = v.ability.perma_bonus
+					+ math.floor(v:get_chip_bonus() * (card.ability.extra.percent / 100))
 				card_eval_status_text(v, "extra", nil, nil, nil, {
 					message = localize("k_upgrade_ex"),
 					colour = G.C.CHIPS,
