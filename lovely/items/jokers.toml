@@ -499,6 +499,9 @@ pattern = "self.cost = math.max(1, math.floor((self.base_cost + self.extra_cost 
 position = "after"
 match_indent = true
 payload = '''
+if next(SMODS.find_card("j_aij_steven")) and self.ability.set == 'Joker' and G.jokers.cards[1].config.center.key == self.config.center.key then
+    self.cost = math.max(1, math.floor(self.cost+(3^(0.5*#SMODS.find_card(self.config.center.key)))))
+end
 if next(SMODS.find_card("j_aij_pace")) and self.ability.set == 'Joker' then
     self.cost = math.max(1, math.floor((SMODS.find_card("j_aij_pace")[1].ability.extra.price + self.extra_cost + 0.5)*(100-G.GAME.discount_percent)/100))
 end

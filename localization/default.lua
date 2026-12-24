@@ -7726,7 +7726,10 @@ return {
 			j_aij_polyphemus = {
 				name = "Polyphemus",
 				text = {
-					"",
+					"If hand is {C:attention}High Card",
+					"permanently increase the",
+					"{C:chips}Chips{} of all scoring cards",
+					"by {C:attention}#1#%",
 				},
 			},
 			j_aij_rounding_error = {
@@ -7738,7 +7741,17 @@ return {
 			j_aij_shrinkflation = {
 				name = "Shrinkflation",
 				text = {
-					"",
+					{
+						"Cards {C:attention}held in hand{} give",
+						"{C:money}$#1#{} at end of round"
+					},
+					{
+						"Increases by {C:money}$#2#{} per",
+						"{C:attention}consecutive{} round won",
+						"with less than {C:attention}#3#{} cards",
+						"held in hand",
+						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}"
+					}
 				},
 			},
 			j_aij_gummy = {
@@ -7758,19 +7771,30 @@ return {
 			j_aij_game_cartridge = {
 				name = "Game Cartridge",
 				text = {
-					"",
+					"This Joker gains {X:mult,C:white}X#2#",
+					"Mult when a hand is",
+					"{C:attention}leveled up{} from anything",
+					"{C:attention}other than{} a {C:planet}Planet Card",
+					"{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult){}",
 				},
 			},
 			j_aij_steven = {
 				name = "Steven",
 				text = {
-					"",
+					"Copies of your {C:attention}leftmost",
+					"{C:attention}Joker{} are very likely to",
+					"appear in the shop but",
+					"cost {C:attention}exponentially{} more",
+					"{C:money}money{} the more copies",
+					"of that {C:attention}Joker{} are owned",
 				},
 			},
 			j_aij_super_meat_joker = {
 				name = "Super Meat Joker",
 				text = {
-					"",
+					"Scoring {C:hearts}Heart{} suit cards",
+					"reduce the {C:attention}Blind",
+					"{C:attention}Requirement{} by {C:aij_plasma}#1#%",
 				},
 			},
 			j_aij_the_mark = {

@@ -2,19 +2,18 @@ local steven = {
 	object_type = "Joker",
 	order = 656,
 	key = "steven",
-	ignore = true,
 	config = {
 		extra = {},
 	},
 	attributes = {},
-	rarity = 1,
+	rarity = 3,
 	pos = { x = 13, y = 29 },
 	atlas = "joker_atlas",
-	cost = 4,
+	cost = 8,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = false,
-	eternal_compat = false,
+	eternal_compat = true,
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
@@ -23,6 +22,8 @@ local steven = {
 		}
 	end,
 
-	calculate = function(self, card, context) end,
+	calculate = function(self, card, context) 
+		
+	end,
 }
 return { name = { "Jokers" }, items = { steven } }
