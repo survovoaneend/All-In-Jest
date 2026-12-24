@@ -12,8 +12,8 @@ local super_meat_joker = {
 	cost = 6,
 	unlocked = true,
 	discovered = false,
-	blueprint_compat = false,
-	eternal_compat = false,
+	blueprint_compat = true,
+	eternal_compat = true,
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
@@ -22,7 +22,7 @@ local super_meat_joker = {
 		}
 	end,
 
-	calculate = function(self, card, context)
+	calculate = function(self, card, context) 
 		if context.individual and context.cardarea == G.play then
 			if context.other_card:is_suit("Hearts") then
 				All_in_Jest.ease_blind_requirement(

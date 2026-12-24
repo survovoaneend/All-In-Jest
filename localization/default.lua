@@ -7743,15 +7743,15 @@ return {
 				text = {
 					{
 						"Cards {C:attention}held in hand{} give",
-						"{C:money}$#1#{} at end of round",
+						"{C:money}$#1#{} at end of round"
 					},
 					{
 						"Increases by {C:money}$#2#{} per",
 						"{C:attention}consecutive{} round won",
 						"with less than {C:attention}#3#{} cards",
 						"held in hand",
-						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}",
-					},
+						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}"
+					}
 				},
 			},
 			j_aij_gummy = {
@@ -7824,7 +7824,7 @@ return {
 			j_aij_value_drift = {
 				name = "Value Drift",
 				text = {
-					"",
+					"Reduce all prices by {C:money}$#1#",
 				},
 			},
 			j_aij_masquerade = {
@@ -8023,11 +8023,52 @@ return {
 					"less expensive",
 				},
 			},
+			j_aij_silenzio = {
+				name = "Silenzio",
+				text = {
+					{
+						"If Joker slots are {C:attention}full",
+						"when leaving the {C:money}Shop",
+						"{C:red}destroy{} the rightmost",
+						"{C:attention}Joker{} and {C:money}earn{} its",
+						"{C:attention}sell value"
+					},
+					{
+						"{C:dark_edition}+#1#{} Joker Slot"
+					}
+				},
+			},
+			j_aij_mjolnir = {
+				name = "Mjolnir",
+				text = {
+					"Playing a {C:attention}Charged{} card",
+					"reduces the {C:attention}score",
+					"{C:attention}requirement{} of the",
+					"current blind by {C:attention}#1#%"
+				},
+			},
 			j_aij_vanha_erkki = {
 				name = "Vanha Erkki",
 				text = {
 					"{X:mult,C:white}X#1#{} Mult, triggers at a",
 					"{C:attention}random point{} during scoring",
+				},
+			},
+			j_aij_tatterdemalion = {
+				name = "Tatterdemalion",
+				text = {
+					"{C:attention}Booster Packs{} contain {C:attention}#2#",
+					"extra option for each",
+					"{C:attention}Rental Sticker{} held",
+					"{C:inactive}(Currently {C:attention}#1#{C:inactive} Options)"
+				},
+			},
+			j_aij_very_hungry_joker = {
+				name = "Very Hungry Joker",
+				text = {
+					"Using a {C:attention}consumable",
+					"gives {C:money}money{} equal to",
+					"its {C:attention}sell value"
 				},
 			},
 			j_aij_boatmurdered = {

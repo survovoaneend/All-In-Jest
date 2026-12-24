@@ -1,10 +1,13 @@
 local value_drift = {
 	object_type = "Joker",
 	order = 662,
-	ignore = true,
 
 	key = "value_drift",
-	config = {},
+	config = {
+		extra = {
+			price_reduc = 1
+		},
+	},
 	attributes = {},
 	rarity = 1,
 	pos = { x = 19, y = 29 },
@@ -12,12 +15,14 @@ local value_drift = {
 	cost = 4,
 	unlocked = true,
 	discovered = false,
-	blueprint_compat = true,
+	blueprint_compat = false,
 	eternal_compat = true,
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
-		return {}
+		return { 
+			vars = { card.ability.extra.price_reduc },
+		}
 	end,
 
 	calculate = function(self, card, context) end,

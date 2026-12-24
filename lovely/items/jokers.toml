@@ -511,6 +511,11 @@ if next(SMODS.find_card("j_aij_barcode")) and self.ability.set == 'Booster' then
     end
 end
 if self.ability.aij_mint_condition then self.cost = self.cost + G.GAME.all_in_jest.sticker_effects["aij_mint_condition"].markup end
+if next(SMODS.find_card("j_aij_value_drift")) then
+    for k, v in pairs(SMODS.find_card("j_aij_value_drift")) do
+        self.cost = math.max(0, math.floor(self.cost - v.ability.extra.price_reduc))
+    end
+end
 '''
 
 # Circuit Diagram (1/1)
