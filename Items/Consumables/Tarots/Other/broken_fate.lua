@@ -54,15 +54,18 @@ local broken_fate = {
 			return
 		end
 
-		if not target.aij_reset_state then
+		if not target.ability.aij_broken_fate_reset_state then
 			target.ability = copy_table(target.ability)
-			target.aij_reset_state = copy_table(target.ability)
+			target.ability.aij_broken_fate_reset_state = copy_table(target.ability)
 		end
 
-		target.ability = copy_table(target.aij_reset_state)
+		local reset_state = target.ability.aij_broken_fate_reset_state
+		target.ability = copy_table(target.ability.aij_broken_fate_reset_state)
+		target.ability.aij_broken_fate_reset_state = reset_state
 
 		local ran_amount = 0.75 + (pseudorandom("aij_broken_fate", 0, math.floor(((2.5 - 0.75) / 0.05) + 0.5)) * 0.05)
 		jest_ability_calculate(target, "*", ran_amount, {
+			aij_broken_fate_reset_state = true,
 			card_limit = true,
 			h_x_chips = 1,
 			x_chips = 1,
