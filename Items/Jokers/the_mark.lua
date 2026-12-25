@@ -22,7 +22,7 @@ local the_mark = {
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.after and context.full_hand and #context.full_hand == card.ability.extra.sixes then
 			local sixes = 0
 			for k, v in ipairs(context.full_hand) do
@@ -56,7 +56,7 @@ local the_mark = {
 							suit = pseudorandom_element(
 								SMODS.Suits,
 								pseudoseed("jest_the_mark" .. G.GAME.round_resets.ante)
-							).card_key
+							).card_key,
 						})
 						G.playing_card = (G.playing_card and G.playing_card + 1) or 1
 						cur_card:add_to_deck()

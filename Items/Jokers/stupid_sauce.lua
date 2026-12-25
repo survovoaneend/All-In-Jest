@@ -21,7 +21,7 @@ local stupid_sauce = {
 		}
 	end,
 
-	calculate = function(self, card, context) 
+	calculate = function(self, card, context)
 		if context.before and not context.blueprint then
 			if #context.full_hand == 1 and G.GAME.current_round.hands_played == 0 then
 				local o_card = context.full_hand[1]
