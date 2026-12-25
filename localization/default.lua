@@ -7743,15 +7743,15 @@ return {
 				text = {
 					{
 						"Cards {C:attention}held in hand{} give",
-						"{C:money}$#1#{} at end of round",
+						"{C:money}$#1#{} at end of round"
 					},
 					{
 						"Increases by {C:money}$#2#{} per",
 						"{C:attention}consecutive{} round won",
 						"with less than {C:attention}#3#{} cards",
 						"held in hand",
-						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}",
-					},
+						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}"
+					}
 				},
 			},
 			j_aij_gummy = {
@@ -7800,7 +7800,10 @@ return {
 			j_aij_the_mark = {
 				name = "The Mark",
 				text = {
-					"",
+					"If played hand is exactly",
+					"{C:attention}#1# 6s{}, {C:red}destroy{} them and",
+					"create a {C:dark_edition}Negative {C:attention}Joker{},",
+					"{C:tarot}Tarot{}, and {C:attention}playing card",
 				},
 			},
 			j_aij_creative_commons = {
@@ -7818,7 +7821,15 @@ return {
 			j_aij_stupid_sauce = {
 				name = "Stupid Sauce",
 				text = {
-					"",
+					{
+						"If {C:attention}first hand{} of round is",
+						"exactly {C:attention}one{} card apply",
+						"{C:aij_plasma}Glimmer{} to it"
+					},
+					{
+						"{C:red}Self-destructs{} after",
+						"applying {C:attention}#1#{} editions"
+					}
 				},
 			},
 			j_aij_value_drift = {
@@ -8031,11 +8042,11 @@ return {
 						"when leaving the {C:money}Shop",
 						"{C:red}destroy{} the rightmost",
 						"{C:attention}Joker{} and {C:money}earn{} its",
-						"{C:attention}sell value",
+						"{C:attention}sell value"
 					},
 					{
-						"{C:dark_edition}+#1#{} Joker Slot",
-					},
+						"{C:dark_edition}+#1#{} Joker Slot"
+					}
 				},
 			},
 			j_aij_mjolnir = {
@@ -8044,7 +8055,7 @@ return {
 					"Playing a {C:attention}Charged{} card",
 					"reduces the {C:attention}score",
 					"{C:attention}requirement{} of the",
-					"current blind by {C:attention}#1#%",
+					"current blind by {C:attention}#1#%"
 				},
 			},
 			j_aij_vanha_erkki = {
@@ -8060,7 +8071,7 @@ return {
 					"{C:attention}Booster Packs{} contain {C:attention}#2#",
 					"extra option for each",
 					"{C:attention}Rental Sticker{} held",
-					"{C:inactive}(Currently {C:attention}#1#{C:inactive} Options)",
+					"{C:inactive}(Currently {C:attention}#1#{C:inactive} Options)"
 				},
 			},
 			j_aij_very_hungry_joker = {
@@ -8068,7 +8079,7 @@ return {
 				text = {
 					"Using a {C:attention}consumable",
 					"gives {C:money}money{} equal to",
-					"its {C:attention}sell value",
+					"its {C:attention}sell value"
 				},
 			},
 			j_aij_boatmurdered = {
