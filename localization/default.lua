@@ -5329,7 +5329,15 @@ return {
 					"{C:inactive}(Max of {C:attention}+#3#{}{C:inactive})",
 				},
 			},
-			j_aij_stargazer = { name = "Stargazer", text = { "" } },
+			j_aij_stargazer = {
+				name = "Stargazer",
+				text = {
+					"This Joker gives {X:mult,C:white}X#1#{} Mult",
+					"for every {C:aij_astral}Astral{} {C:attention}aligned{}",
+					"to played {C:attention}Poker Hand{}",
+					"{C:inactive}(Currently {X:mult,C:white}X#2#{C:inactive} Mult)",
+				},
+			},
 			j_aij_skald = { name = "Skald", text = { "" } },
 			j_aij_sky_trees = {
 				name = "Sky Trees",
@@ -10009,7 +10017,10 @@ return {
 			j_aij_falling_star = {
 				name = "Falling Star",
 				text = {
-					"",
+					"If discarded hand has",
+					"an {C:aij_astral}astral{} {C:attention}aligned{} to it,",
+					"{C:red}unalign{} the {C:attention}rightmost{}",
+					"astral and earn {C:money}$10{}",
 				},
 			},
 			j_aij_bloody_nora = {
@@ -11282,7 +11293,7 @@ return {
 				name = "Ketu",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:legendary,E:1}Ketu",
+						"Align {C:legendary,E:1}Ketu{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:legendary,E:1}Ketu:{} Retrigger your",
@@ -11294,7 +11305,7 @@ return {
 				name = "Rahu",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:legendary,E:1}Rahu",
+						"Align {C:legendary,E:1}Rahu{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:legendary,E:1}Rahu:{} Retrigger all",
@@ -11308,7 +11319,7 @@ return {
 				name = "Algol",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Algol",
+						"Align {C:attention}Algol{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Algol:{} Earn {C:money}$#2#{} after",
@@ -11327,7 +11338,7 @@ return {
 				name = "Alcyone",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Alcyone",
+						"Align {C:attention}Alcyone{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Alcyone:{} Draw {C:attention}#2#{} additional card",
@@ -11346,7 +11357,7 @@ return {
 				name = "Aldebaran",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Aldebaran",
+						"Align {C:attention}Aldebaran{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Aldebaran: {C:aij_plasma}Balance {C:attention}base {C:chips}Chips",
@@ -11365,7 +11376,7 @@ return {
 				name = "Capella",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Capella",
+						"Align {C:attention}Capella{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Capella:{} {C:green}#2# in #3#{} chance to create a",
@@ -11384,7 +11395,7 @@ return {
 				name = "Sirius",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Sirius",
+						"Align {C:attention}Sirius{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Sirius:{} Retrigger {C:attention}#2#{}",
@@ -11403,7 +11414,7 @@ return {
 				name = "Procyon",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Procyon",
+						"Align {C:attention}Procyon{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Procyon:{} Add {C:money}$#2#{} of sell value",
@@ -11422,7 +11433,7 @@ return {
 				name = "Regulus",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Regulus",
+						"Align {C:attention}Regulus{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Regulus:{} {C:green}#2# in #3#{} chance to {C:attention}level up",
@@ -11441,7 +11452,7 @@ return {
 				name = "Alkaid",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Alkaid",
+						"Align {C:attention}Alkaid{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Alkaid:{} Enhance {C:attention}#2#{} random",
@@ -11462,7 +11473,7 @@ return {
 				name = "Algorab",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Algorab",
+						"Align {C:attention}Algorab{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Algorab:{} {C:green}#2# in #3#{} chance to create a",
@@ -11481,7 +11492,7 @@ return {
 				name = "Spica",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Spica",
+						"Align {C:attention}Spica{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Spica:{} Disable the current {C:attention}Boss Blind{},",
@@ -11501,7 +11512,7 @@ return {
 				name = "Arcturus",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Arcturus",
+						"Align {C:attention}Arcturus{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Arcturus:{} +#2# {C:red}Discard{}",
@@ -11518,7 +11529,7 @@ return {
 				name = "Alphecca",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Alphecca",
+						"Align {C:attention}Alphecca{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Alphecca:{} Scored cards {C:attention}permanently",
@@ -11537,7 +11548,7 @@ return {
 				name = "Antares",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Antares",
+						"Align {C:attention}Antares{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Antares:{} {C:red}Destroy{} a random card",
@@ -11556,7 +11567,7 @@ return {
 				name = "Vega",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Vega",
+						"Align {C:attention}Vega{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Vega:{} Retrigger the {C:attention}first",
@@ -11575,7 +11586,7 @@ return {
 				name = "Deneb Algedi",
 				text = {
 					{
-						"Align {C:attention}#1#{} to {C:attention}Deneb Algedi",
+						"Align {C:attention}Deneb Algedi{} to {C:attention}#1#{}",
 					},
 					{
 						"{C:attention}Deneb Algedi:{} {C:blue}+#2#{} Hand the {C:attention}first{}",
@@ -12452,7 +12463,7 @@ return {
 			},
 			c_aij_astral_alignment = {
 				text = {
-					"Align {C:attention}#1#{} to {C:attention}#2#{}",
+					"Align {C:attention}#2#{} to {C:attention}#1#{}",
 				},
 			},
 			astral_grade_aij_prograde = {

@@ -99,9 +99,9 @@ All_in_Jest.aij_astral_use = function(use_ref)
 		then
 			if G.aij_astral_pin_area and #G.aij_astral_pin_area.cards > 0 then
 				All_in_Jest.astral_visuals(G.aij_cur_astral_hand, "only_remove", All_in_Jest.old_colours or nil, true)
-				for _, v in pairs(G.aij_astral_pin_area.cards) do
-					v:remove()
-				end
+				-- for _, v in pairs(G.aij_astral_pin_area.cards) do
+				-- 	v:remove()
+				-- end
 			end
 			All_in_Jest.astral_visuals(G.aij_cur_astral_hand, "no_remove")
 		end
@@ -221,9 +221,9 @@ function All_in_Jest.use_astral_card(card)
 	then
 		if G.GAME.Astral_pins and G.aij_astral_pin_area and #G.aij_astral_pin_area.cards > 0 then
 			All_in_Jest.astral_visuals(card.ability.astral_hand, "only_remove", All_in_Jest.old_colours or nil, true)
-			for _, v in pairs(G.aij_astral_pin_area.cards) do
-				v:remove()
-			end
+			-- for _, v in pairs(G.aij_astral_pin_area.cards) do
+			-- 	v:remove()
+			-- end
 		end
 		if G.GAME.Astral_pins then
 			All_in_Jest.astral_visuals(card.ability.astral_hand, "no_remove")
@@ -274,11 +274,11 @@ function All_in_Jest.use_astral_card(card)
 						All_in_Jest.old_colours or nil,
 						true
 					)
-					if G.aij_astral_pin_area then
-						for _, v in pairs(G.aij_astral_pin_area.cards) do
-							v:remove()
-						end
-					end
+					-- if G.aij_astral_pin_area then
+					-- 	for _, v in pairs(G.aij_astral_pin_area.cards) do
+					-- 		v:remove()
+					-- 	end
+					-- end
 				end
 				return true
 			end,
@@ -479,7 +479,6 @@ function All_in_Jest.astral_visuals(hand, extra, old_colours, immediate, colours
 		if not immediate then
 			G.E_MANAGER:add_event(Event({
 				trigger = "after",
-				delay = 1,
 				func = function()
 					All_in_Jest.astral_background(nil, {
 						background = {
@@ -599,13 +598,19 @@ function Game:update(dt)
 		and G.STATE ~= G.STATES.HAND_PLAYED
 		and G.STATE ~= G.STATES.DRAW_TO_HAND
 	then
-		All_in_Jest.astral_visuals(text, "only_remove", All_in_Jest.old_colours or nil, true)
 		G.aij_cur_astral_hand = nil
-		if G.aij_astral_pin_area then
-			for _, v in pairs(G.aij_astral_pin_area.cards) do
-				v:remove()
-			end
-		end
+		G.E_MANAGER:add_event(Event({
+			trigger = "immediate",
+			func = function()
+				All_in_Jest.astral_visuals(text, "only_remove", All_in_Jest.old_colours or nil, true)
+				-- if G.aij_astral_pin_area then
+				-- 	for _, v in pairs(G.aij_astral_pin_area.cards) do
+				-- 		v:remove()
+				-- 	end
+				-- end
+				return true
+			end,
+		}))
 	end
 	return ref
 end

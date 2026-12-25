@@ -106,11 +106,11 @@ function aij_update_hand_text(area)
 			if text == "NULL" then
 				G.aij_cur_astral_hand = nil
 			end
-			if G.aij_astral_pin_area then
-				for _, v in pairs(G.aij_astral_pin_area.cards) do
-					v:remove()
-				end
-			end
+			-- if G.aij_astral_pin_area then
+			-- 	for _, v in pairs(G.aij_astral_pin_area.cards) do
+			-- 		v:remove()
+			-- 	end
+			-- end
 		end
 		if G.GAME.Astral_pins then
 			if text ~= G.aij_cur_astral_hand then
