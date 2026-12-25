@@ -1,7 +1,7 @@
 local identity_thief = {
 	object_type = "Joker",
 	order = 516,
-	ignore = true,
+
 	key = "identity_thief",
 	config = {
 		extra = {},

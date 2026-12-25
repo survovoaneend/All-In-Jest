@@ -83,7 +83,9 @@ local canvas = {
 						end
 						if next(SMODS.find_card("j_aij_identity_thief")) and k > 0 then
 							local left_card = G.play.cards[k - 1]
-							if left_card.ability.set == "Enhanced" then
+							if not left_card then
+								new_id_thief_enhancement = "c_base"
+							elseif left_card.ability.set == "Enhanced" then
 								if left_card.config.center.key ~= "m_aij_canvas" then
 									new_id_thief_enhancement = left_card.config.center.key
 								else
@@ -162,7 +164,9 @@ local canvas = {
 								-- So using 'not not' to force correct boolean value
 								if both_highlighted(card, G.hand.cards[k2]) then
 									local left_card = G.hand.cards[k2]
-									if left_card.ability.set == "Enhanced" then
+									if not left_card then
+										new_id_thief_enhancement = "c_base"
+									elseif left_card.ability.set == "Enhanced" then
 										if left_card.config.center.key ~= "m_aij_canvas" then
 											new_id_thief_enhancement = left_card.config.center.key
 										else
@@ -184,6 +188,9 @@ local canvas = {
 								else
 									k2 = k2 - 1
 								end
+							end
+							if k2 == 0 then
+								new_id_thief_enhancement = "c_base"
 							end
 						end
 					end
