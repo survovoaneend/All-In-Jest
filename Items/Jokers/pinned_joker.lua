@@ -1,7 +1,6 @@
 local pinned_joker = {
 	object_type = "Joker",
 	order = 818,
-	ignore = true,
 
 	key = "pinned_joker",
 	config = { extra = { xmult = 1.5 } },

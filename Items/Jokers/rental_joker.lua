@@ -1,7 +1,6 @@
 local rental_joker = {
 	object_type = "Joker",
 	order = 817,
-	ignore = true,
 
 	key = "rental_joker",
 	config = { extra = {
@@ -12,7 +11,7 @@ local rental_joker = {
 	rarity = 2,
 	pos = { x = 22, y = 36 },
 	atlas = "joker_atlas",
-	cost = 999,
+	cost = 99,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = true,

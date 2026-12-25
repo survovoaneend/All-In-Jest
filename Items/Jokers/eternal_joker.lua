@@ -1,7 +1,6 @@
 local eternal_joker = {
 	object_type = "Joker",
 	order = 815,
-	ignore = true,
 
 	key = "eternal_joker",
 	config = {},
