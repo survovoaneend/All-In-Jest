@@ -119,7 +119,7 @@ local elder = {
 			}
 		end
 
-		return { vars = { "None" } }
+		return { vars = { localize("k_none") } }
 	end,
 
 	update = function(self, card, dt)

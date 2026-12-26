@@ -32,7 +32,7 @@ local circumplanetary_tag = {
 		return {
 			vars = {
 				tag.config.extra and tag.config.extra.times or self.config.extra.times,
-				_hand or (tag.config.extra and tag.config.extra._tag_hand or self.config.extra._tag_hand),
+				 All_in_Jest.localize_display( _hand or (tag.config.extra and tag.config.extra._tag_hand or self.config.extra._tag_hand ), 'poker_hands', 'k_aij_most_played_hand_placeholder' ),
 			},
 		}
 	end,

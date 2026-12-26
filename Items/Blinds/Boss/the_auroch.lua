@@ -13,17 +13,18 @@ local the_auroch = {
 	dollars = 5,
 
 	loc_vars = function(self)
+		local target = G.GAME.current_round.aij_the_auroch or {}
 		return {
 			vars = {
-				localize(G.GAME.current_round.aij_the_auroch.suit, "suits_plural"),
-				localize(G.GAME.current_round.aij_the_auroch.rank, "ranks"),
+				All_in_Jest.localize_display(target.suit, "suits_plural", "k_aij_most_common_suit_placeholder"),
+				All_in_Jest.localize_display(target.rank, "ranks", "k_aij_most_common_rank_placeholder"),
 			},
 		}
 	end,
 
 	collection_loc_vars = function(self)
 		return {
-			vars = { "(Most common suit)", "(Most common rank)" },
+			vars = { localize("k_aij_most_common_suit_placeholder"), localize("k_aij_most_common_rank_placeholder") },
 		}
 	end,
 

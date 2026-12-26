@@ -50,7 +50,7 @@ local krampus = {
 			end
 			if enhanced_a_card then
 				return {
-					message = "Stone",
+					message = localize('k_aij_stone'),
 					colour = G.C.JOKER_GREY,
 				}
 			end

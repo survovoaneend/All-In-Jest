@@ -33,8 +33,9 @@ local mute_joker = {
 		end
 		return {
 			vars = {
-				card.ability.extra.poker_hand,
-			},
+				 All_in_Jest.localize_display( card.ability.extra.poker_hand,
+
+			  'poker_hands', 'k_aij_hand_placeholder') },
 		}
 	end,
 

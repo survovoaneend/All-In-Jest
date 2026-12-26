@@ -41,7 +41,7 @@ local lucky_seven = {
 
 			if enhanced_a_card then
 				return {
-					message = "Lucky!",
+					message = localize('k_aij_lucky_ex'),
 					card = card,
 				}
 			end

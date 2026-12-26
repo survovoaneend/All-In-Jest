@@ -24,7 +24,8 @@ local majordomo = {
 		return {
 			vars = {
 				card.ability.extra.more_than,
-			},
+
+                card.ability.extra.rental_reduce },
 		}
 	end,
 

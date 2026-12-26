@@ -49,7 +49,8 @@ local master_of_pegs = {
 				card.ability.extra.xmult_gain,
 				card.ability.extra.xmult + card.ability.extra.xmult_gain * enhancement_tally_full,
 				active_text,
-			},
+
+                card.ability.extra.xmult },
 		}
 	end,
 

@@ -60,12 +60,13 @@ local trophy_kill = {
 
 	loc_vars = function(self, info_queue, card)
 		local card_center = card.ability.extra
-		if card_center.rank == "" then
-			card_center.rank = "[rank]"
-		end
-		if card_center.suit == "" then
-			card_center.suit = "[suit]"
-		end
+		local rank_text = ( card_center.rank and
+			card_center.rank  ~= '' and card_center.rank ~= '[rank]')
+            and localize(card_center.rank, 'ranks') or localize('k_aij_rank_placeholder')
+        local suit_text = ( card_center.suit and
+			card_center.suit ~= '' and card_center.suit ~= "[suit]"
+		)
+            and localize(card_center.suit, 'suits_plural') or localize('k_aij_suit_placeholder')
 		local active_text = ""
 		if not card.ability.extra.triggered then
 			active_text = "(" .. localize("k_inactive") .. ")"
@@ -75,8 +76,8 @@ local trophy_kill = {
 		return {
 			vars = {
 				card.ability.extra.xmult,
-				card_center.rank,
-				card_center.suit,
+				rank_text,
+				suit_text,
 				active_text,
 			},
 		}

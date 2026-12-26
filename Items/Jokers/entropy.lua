@@ -34,7 +34,7 @@ local entropy = {
 			card:juice_up(0.4, 0.4)
 			play_sound("tarot1")
 			card_eval_status_text(card, "extra", nil, nil, nil, {
-				message = "Chaos!",
+				message = localize('k_aij_chaos_ex'),
 			})
 			return nil, true
 		end

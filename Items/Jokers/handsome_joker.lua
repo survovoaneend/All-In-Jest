@@ -38,7 +38,7 @@ local handsome_joker = {
 
 	loc_vars = function(self, info_queue, card)
 		local handsome_card = G.GAME.current_round.jest_handsome_joker_card
-		local card_text = "[enhancement] [card]"
+		local card_text = localize('k_aij_enhancement_placeholder') .. ' ' .. localize('k_aij_rank_placeholder')
 		local xmult = handsome_joker_calc_mult(card.ability.extra.xmult_mod)
 		if G.playing_cards then
 			if handsome_card and handsome_card.rank and handsome_card.enhancement then
@@ -52,7 +52,7 @@ local handsome_joker = {
 		return {
 			vars = {
 				card.ability.extra.xmult_mod,
-				card_text or "[enhancement] [rank]",
+				card_text ,
 				xmult,
 			},
 		}

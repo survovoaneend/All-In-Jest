@@ -43,7 +43,7 @@ local heavy_sixer = {
 
 			if enhanced_a_card then
 				return {
-					message = "Holographic!",
+					message = localize('k_aij_holographic_ex'),
 					card = card,
 				}
 			end
