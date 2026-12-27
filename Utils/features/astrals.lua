@@ -98,12 +98,15 @@ All_in_Jest.aij_astral_use = function(use_ref)
 			and G.GAME.Astral_pins
 		then
 			if G.aij_astral_pin_area and #G.aij_astral_pin_area.cards > 0 then
-				All_in_Jest.astral_visuals(G.aij_cur_astral_hand, "only_remove", All_in_Jest.old_colours or nil, true)
+				All_in_Jest.astral_visuals(
+					G.aij_cur_astral_hand,
+					{ only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or nil }
+				)
 				-- for _, v in pairs(G.aij_astral_pin_area.cards) do
 				-- 	v:remove()
 				-- end
 			end
-			All_in_Jest.astral_visuals(G.aij_cur_astral_hand, "no_remove")
+			All_in_Jest.astral_visuals(G.aij_cur_astral_hand, { no_remove = true })
 		end
 	end
 end
@@ -220,13 +223,16 @@ function All_in_Jest.use_astral_card(card)
 		and #G.GAME.Astral_pins[card.ability.astral_hand] >= G.GAME.all_in_jest.astral_pin_per_hand
 	then
 		if G.GAME.Astral_pins and G.aij_astral_pin_area and #G.aij_astral_pin_area.cards > 0 then
-			All_in_Jest.astral_visuals(card.ability.astral_hand, "only_remove", All_in_Jest.old_colours or nil, true)
+			All_in_Jest.astral_visuals(
+				card.ability.astral_hand,
+				{ only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or nil }
+			)
 			-- for _, v in pairs(G.aij_astral_pin_area.cards) do
 			-- 	v:remove()
 			-- end
 		end
 		if G.GAME.Astral_pins then
-			All_in_Jest.astral_visuals(card.ability.astral_hand, "no_remove")
+			All_in_Jest.astral_visuals(card.ability.astral_hand, { no_remove = true })
 		end
 		G.E_MANAGER:add_event(Event({
 			func = function()
@@ -270,9 +276,7 @@ function All_in_Jest.use_astral_card(card)
 				if G.GAME.Astral_pins then
 					All_in_Jest.astral_visuals(
 						card.ability.astral_hand,
-						"only_remove",
-						All_in_Jest.old_colours or nil,
-						true
+						{ only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or nil }
 					)
 					-- if G.aij_astral_pin_area then
 					-- 	for _, v in pairs(G.aij_astral_pin_area.cards) do
@@ -383,132 +387,130 @@ function All_in_Jest.astral_background(_type, colours)
 	end
 end
 
-function All_in_Jest.astral_visuals(hand, extra, old_colours, immediate, colours)
-	local old_colours = old_colours
+-- args = {
+--   only_colour = true | false
+--   only_remove = true | false
+--   no_remove = true | false
+--   old_colours = {special_colour, tertiary_colour, new_colour, contrast}
+--   colours = {special_colour, tertiary_colour, new_colour, contrast}
+--   immediate = true | false
+-- }
+-- function All_in_Jest.astral_visuals(hand, extra, old_colours, immediate, colours)
+function All_in_Jest.astral_visuals(hand, args)
+	local old_colours = args.old_colours
 		or {
 			special_colour = copy_table(G.C.BACKGROUND.C),
 			tertiary_colour = copy_table(G.C.BACKGROUND.D),
 			new_colour = copy_table(G.C.BACKGROUND.L),
 			contrast = 1,
 		}
-	colours = colours or {}
-	if extra == "only_color" then
+	local colours = args.colours or {}
+	local immediate = args.immediate
+	if args.only_color then
+		local func = function()
+			All_in_Jest.astral_background(nil, {
+				background = {
+					old_colours.special_colour,
+					old_colours.tertiary_colour,
+					old_colours.new_colour,
+					old_colours.contrast,
+				},
+			})
+			return true
+		end
 		if not immediate then
 			G.E_MANAGER:add_event(Event({
 				trigger = "after",
 				delay = 1,
-				func = function()
-					All_in_Jest.astral_background(nil, {
-						background = {
-							old_colours.special_colour,
-							old_colours.tertiary_colour,
-							old_colours.new_colour,
-							old_colours.contrast,
-						},
-					})
-					return true
-				end,
+				func = func,
 			}))
 		else
-			All_in_Jest.astral_background(nil, {
-				background = {
-					old_colours.special_colour,
-					old_colours.tertiary_colour,
-					old_colours.new_colour,
-					old_colours.contrast,
-				},
-			})
+			func()
 		end
-		return
-	end
-	if extra ~= "only_remove" then
-		-- Add astral pins
-		local astrals = 0
-		if G.GAME.Astral_pins[hand] then
-			for _, _ in pairs(G.GAME.Astral_pins[hand]) do
-				astrals = astrals + 1
+	else
+		if not args.only_remove then
+			-- Add astral pins
+			local astrals = 0
+			if G.GAME.Astral_pins[hand] then
+				for _, _ in pairs(G.GAME.Astral_pins[hand]) do
+					astrals = astrals + 1
+				end
 			end
-		end
-		if astrals == 0 then
-			All_in_Jest.astral_visuals(hand, "only_remove", All_in_Jest.old_colours or old_colours, true)
-			return
-		end
-		if G.GAME.Astral_pins[hand] then
-			local k = hand
-			local v = G.GAME.Astral_pins[hand]
-			for _, i in pairs(v) do
-				local center = G.Astral[i.pin]
-				local card = Card(
-					G.aij_astral_pin_area.T.x + G.aij_astral_pin_area.T.w / 2,
-					G.aij_astral_pin_area.T.y,
-					G.CARD_W,
-					G.CARD_H,
-					G.P_CARDS.empty,
-					center,
-					{ bypass_discovery_center = true, bypass_discovery_ui = true }
+			if astrals == 0 then
+				All_in_Jest.astral_visuals(
+					hand,
+					{ only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or old_colours }
 				)
-				card.config.center_key = i.pin
-				for k_, vi in pairs(card.config.center.config) do
-					card.ability[k_] = vi
-				end
-				for k_, vi in pairs(G.GAME.Astral_pins[k][_].ability) do
-					card.ability[k_] = vi
-				end
-				card.ability.extra.hand = k
-				card.config.center.set_card_type_badge = function(self, card, badges)
-					badges = {}
-				end
-				G.aij_astral_pin_area:emplace(card)
-				card:start_materialize()
-				-- We shouldn't need to do this but we have to anyway
-				-- This is to make a couple pins juice when active
-				local obj = card.config.center
-				if obj and obj.add_to_deck and type(obj.add_to_deck) == "function" then
-					obj:add_to_deck(card, from_debuff)
+				return
+			end
+			if G.GAME.Astral_pins[hand] then
+				local k = hand
+				local v = G.GAME.Astral_pins[hand]
+				for _, i in pairs(v) do
+					local center = G.Astral[i.pin]
+					local card = Card(
+						G.aij_astral_pin_area.T.x + G.aij_astral_pin_area.T.w / 2,
+						G.aij_astral_pin_area.T.y,
+						G.CARD_W,
+						G.CARD_H,
+						G.P_CARDS.empty,
+						center,
+						{ bypass_discovery_center = true, bypass_discovery_ui = true }
+					)
+					card.config.center_key = i.pin
+					for k_, vi in pairs(card.config.center.config) do
+						card.ability[k_] = vi
+					end
+					for k_, vi in pairs(G.GAME.Astral_pins[k][_].ability) do
+						card.ability[k_] = vi
+					end
+					card.ability.extra.hand = k
+					card.config.center.set_card_type_badge = function(self, card, badges)
+						badges = {}
+					end
+					G.aij_astral_pin_area:emplace(card)
+					card:start_materialize()
+					-- We shouldn't need to do this but we have to anyway
+					-- This is to make a couple pins juice when active
+					local obj = card.config.center
+					if obj and obj.add_to_deck and type(obj.add_to_deck) == "function" then
+						obj:add_to_deck(card, from_debuff)
+					end
 				end
 			end
-		end
-		-- Change background colour
-		All_in_Jest.astral_background(true, {
-			background = colours.background or { HEX("d1e2f6"), HEX("87a5c9"), HEX("d1e2f6") },
-			stars = colours.stars or { G.C.WHITE, HEX("d1e2f6"), HEX("9ec5d7") },
-		})
-		delay(0.4)
-	end
-	if extra ~= "no_remove" then
-		if not immediate then
-			G.E_MANAGER:add_event(Event({
-				trigger = "after",
-				func = function()
-					All_in_Jest.astral_background(nil, {
-						background = {
-							old_colours.special_colour,
-							old_colours.tertiary_colour,
-							old_colours.new_colour,
-							old_colours.contrast,
-						},
-					})
-					if G.aij_astral_pin_area then
-						for _, v in pairs(G.aij_astral_pin_area.cards) do
-							v:remove()
-						end
-					end
-					return true
-				end,
-			}))
-		else
-			All_in_Jest.astral_background(nil, {
-				background = {
-					old_colours.special_colour,
-					old_colours.tertiary_colour,
-					old_colours.new_colour,
-					old_colours.contrast,
-				},
+
+			-- Change background colour
+			All_in_Jest.astral_background(true, {
+				background = colours.background or { HEX("d1e2f6"), HEX("87a5c9"), HEX("d1e2f6") },
+				stars = colours.stars or { G.C.WHITE, HEX("d1e2f6"), HEX("9ec5d7") },
 			})
-			if G.aij_astral_pin_area then
-				for _, v in pairs(G.aij_astral_pin_area.cards) do
-					v:remove()
+			delay(0.4)
+		end
+		if not args.no_remove then
+			local func = function()
+				All_in_Jest.astral_background(nil, {
+					background = {
+						old_colours.special_colour,
+						old_colours.tertiary_colour,
+						old_colours.new_colour,
+						old_colours.contrast,
+					},
+				})
+				if G.aij_astral_pin_area then
+					for _, v in pairs(G.aij_astral_pin_area.cards) do
+						v:remove()
+					end
 				end
+				return true
+			end
+
+			if not immediate then
+				G.E_MANAGER:add_event(Event({
+					trigger = "after",
+					func = func,
+				}))
+			else
+				func()
 			end
 		end
 	end
@@ -602,7 +604,10 @@ function Game:update(dt)
 		G.E_MANAGER:add_event(Event({
 			trigger = "immediate",
 			func = function()
-				All_in_Jest.astral_visuals(text, "only_remove", All_in_Jest.old_colours or nil, true)
+				All_in_Jest.astral_visuals(
+					text,
+					{ only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or nil }
+				)
 				-- if G.aij_astral_pin_area then
 				-- 	for _, v in pairs(G.aij_astral_pin_area.cards) do
 				-- 		v:remove()

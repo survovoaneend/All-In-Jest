@@ -16,7 +16,7 @@ update_hand_text({immediate = true, nopulse = nil, delay = 0}, {handname=disp_te
 payload = '''
 if G.GAME.Astral_pins then
     if text ~= G.aij_cur_astral_hand then
-        All_in_Jest.astral_visuals(text, 'no_remove')
+        All_in_Jest.astral_visuals(text, {no_remove = true})
     end
     if text then
         G.aij_cur_astral_hand = text
@@ -39,7 +39,7 @@ if G.GAME.Astral_pins and G.aij_cur_astral_hand ~= text then
             v:remove()
         end
     end
-    All_in_Jest.astral_visuals(text, 'no_remove')
+    All_in_Jest.astral_visuals(text, {no_remove = true})
     G.aij_cur_astral_hand = text
 end
 '''
@@ -71,7 +71,7 @@ local text,disp_text,poker_hands = G.FUNCS.get_poker_hand_info(self.highlighted)
 payload = '''
 if G.GAME.Astral_pins and text ~= G.aij_cur_astral_hand then
     if text ~= "NULL" then
-        All_in_Jest.astral_visuals(text, 'only_remove', All_in_Jest.old_colours or nil, true)
+        All_in_Jest.astral_visuals(text, {only_remove = true, immediate = true, old_colours = All_in_Jest.old_colours or nil})
     end
     --[[
     if G.aij_astral_pin_area then
@@ -130,7 +130,7 @@ match_indent = true
 payload = '''
 if not hook then  
     G.aij_cur_astral_hand = nil
-    All_in_Jest.astral_visuals(text, 'only_remove', All_in_Jest.old_colours or nil)
+    All_in_Jest.astral_visuals(text, {only_remove = true, old_colours = All_in_Jest.old_colours or nil})
 end
 '''
 
