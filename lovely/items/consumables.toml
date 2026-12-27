@@ -1,0 +1,35 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 214748364
+
+# Crocodile
+# Save the last card that a tarot was used on
+# set_consumeable_usage()
+[[patches]]
+[patches.pattern]
+target = "functions/misc_functions.lua"
+pattern = "if card.config.center.set == 'Tarot' or card.config.center.set == 'Planet' then"
+position = "before"
+match_indent = true
+payload = '''
+if card.config.center.set == 'Tarot' and card.ability.max_highlighted then 
+    if #G.hand.highlighted > 0 then
+        local affected_card = G.hand.highlighted[#G.hand.highlighted]
+        G.E_MANAGER:add_event(Event({
+            trigger = 'immediate',
+            func = function()
+                G.E_MANAGER:add_event(Event({
+                    trigger = 'immediate',
+                    func = function()
+                        G.GAME.all_in_jest.last_taroted_card = affected_card:save()
+                        G.GAME.all_in_jest.last_taroted_card.facing = "front"
+                        return true
+                    end
+                }))
+                return true
+            end
+        }))
+    end
+end
+'''
