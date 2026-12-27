@@ -8245,6 +8245,14 @@ return {
 					"{C:attention}+#1#{} Shop Slot",
 				},
 			},
+			j_aij_narrenspeigel = {
+				name = "Narrenspeigel",
+				text = {
+					"Copies the abilities of",
+					"{C:attention}both{} adjacent Jokers, all",
+					"other Jokers are {C:red}debuffed{}",
+				},
+			},
 			j_aij_first_draft = {
 				name = "First Draft",
 				text = {
