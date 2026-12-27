@@ -1513,7 +1513,7 @@ return {
 				name = "Fallen Falcon",
 				text = {
 					"On first draw of round, play",
-					"highest level poker hand",
+					"the highest tier poker hand",
 					"available and add it to the",
 					"score requirement",
 				},
