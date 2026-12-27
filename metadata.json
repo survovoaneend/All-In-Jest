@@ -20,7 +20,7 @@
   "icon_path": "modicon.png",
   "icon_width": 32,
   "dependencies": [
-    "Steamodded (>=26.1002.*)",
+    "Steamodded (>=26.1223.*)",
     "Lovely (>=0.10.0)"
   ],
   "conflicts": [

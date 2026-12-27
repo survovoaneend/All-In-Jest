@@ -89,7 +89,7 @@ delay(0.1)
 SMODS.destroy_cards(destroyed_cards) -- AIJ Override
 '''
 
-# Remove what would otherwise be an unecessary context call (1/2)
+# Remove what would otherwise be an unecessary context call (1/3)
 # This is for hanged man and immolate
 # Card.use_consumeable()
 [[patches]]
@@ -145,7 +145,7 @@ delay(0.1)
 SMODS.destroy_cards(destroyed_cards) -- AIJ Override
 '''
 
-# Remove what would otherwise be an unecessary context call (2/2)
+# Remove what would otherwise be an unecessary context call (2/3)
 # This one is for Grim, Incantation, & Familiar
 # SMODs overrides
 [[patches]]
@@ -233,7 +233,7 @@ end
 SMODS.destroy_cards(G.hand.highlighted[i], {immediate = true}) -- AIJ Override
 '''
 
-# Remove what would otherwise be an unecessary context call (3/4)
+# Remove what would otherwise be an unecessary context call (3/3)
 # This one is for Trading Card
 # G.FUNCS.discard_cards_from_highlighted()
 [[patches]]
@@ -241,41 +241,6 @@ SMODS.destroy_cards(G.hand.highlighted[i], {immediate = true}) -- AIJ Override
 target = "functions/state_events.lua"
 position = "at"
 pattern = '''(SMODS\.calculate_context\(\{remove_playing_cards = true, removed = destroyed_cards.*)'''
-payload = '''-- AIJ Override -- $1'''
-
-# Glass Cards (and other post-hand destruction effects)
-# Card.calculate()
-[[patches]]
-[patches.pattern]
-target = "functions/state_events.lua"
-match_indent = true
-position = "at"
-pattern = '''
-if cards_destroyed[i].shattered then
-    cards_destroyed[i]:shatter()
-else
-    cards_destroyed[i]:start_dissolve()
-end
-'''
-payload = '''
---[[
-if cards_destroyed[i].shattered then
-    cards_destroyed[i]:shatter()
-else
-    cards_destroyed[i]:start_dissolve()
-end
-]]--
-SMODS.destroy_cards(cards_destroyed[i], {immediate = true}) -- AIJ Override
-'''
-
-# Remove what would otherwise be an unecessary context call (4/4)
-# This one is for glass cards and similar after hand destruction effects
-# G.FUNCS.discard_cards_from_highlighted()
-[[patches]]
-[patches.regex]
-target = "functions/state_events.lua"
-position = "at"
-pattern = '''(SMODS\.calculate_context\(\{scoring_hand = scoring_hand, remove_playing_cards = true, removed = cards_destroyed.*)'''
 payload = '''-- AIJ Override -- $1'''
 
 # Glass Joker
