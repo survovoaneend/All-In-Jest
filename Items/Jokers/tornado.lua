@@ -6,7 +6,7 @@ local tornado = {
 		extra = {
 			x_mult_mod = 0.5,
 			cur_x_mult = 1,
-			to_play_ranks = {},
+			ranks_to_play = {},
 		},
 	},
 	attributes = { "xmult", "scaling", "rank" },
@@ -22,67 +22,87 @@ local tornado = {
 
 	loc_vars = function(self, info_queue, card)
 		local temp_list = {}
-		local ranks = ""
-		local ranks2 = ""
-		if next(card.ability.extra.to_play_ranks) == nil then
-			for k, v in pairs(SMODS.Ranks) do
-				temp_list[v.id] = v.card_key
+		local reminder_line_1 = ""
+		local reminder_line_2 = ""
+		if next(card.ability.extra.ranks_to_play) == nil then
+			for _, rank in pairs(SMODS.Ranks) do
+				local in_pool = true
+				if rank.in_pool and type(rank.in_pool) == "function" then
+					in_pool = rank:in_pool({ initial_deck = true })
+				end
+				if in_pool then
+					temp_list[rank.id] = rank.key
+				end
 			end
 		else
-			temp_list = card.ability.extra.to_play_ranks
+			temp_list = card.ability.extra.ranks_to_play
 		end
 		local index = 0
-		for k, v in pairs(temp_list) do
+		for _, key in pairs(temp_list) do
+			shorthand = SMODS.Ranks[key].shorthand
 			index = index + 1
-			if ranks == "" then
-				ranks = v
+			if reminder_line_1 == "" then
+				reminder_line_1 = shorthand
 			else
 				if index > 5 then
-					if ranks2 == "" then
-						ranks2 = v
+					if reminder_line_2 == "" then
+						reminder_line_2 = shorthand
 					else
-						ranks2 = ranks2 .. ", " .. v
+						reminder_line_2 = reminder_line_2 .. ", " .. shorthand
 					end
 				else
-					ranks = ranks .. ", " .. v
+					reminder_line_1 = reminder_line_1 .. ", " .. shorthand
 				end
 			end
 		end
-		if ranks2 ~= "" then
-			ranks2 = ranks2 .. ")"
+		if reminder_line_2 ~= "" then
+			reminder_line_2 = reminder_line_2 .. ")"
+			reminder_line_1 = reminder_line_1 .. ","
 		else
-			ranks = ranks .. ")"
+			reminder_line_1 = reminder_line_1 .. ")"
 		end
 		return {
 			vars = {
 				card.ability.extra.x_mult_mod,
 				card.ability.extra.cur_x_mult,
-				ranks,
-				ranks2,
+				reminder_line_1,
+				reminder_line_2,
 			},
 		}
 	end,
 
 	add_to_deck = function(self, card, from_debuff)
-		for k, v in pairs(SMODS.Ranks) do
-			card.ability.extra.to_play_ranks[v.id] = v.card_key
+		for _, rank in pairs(SMODS.Ranks) do
+			local in_pool = true
+			if rank.in_pool and type(rank.in_pool) == "function" then
+				in_pool = rank:in_pool({ initial_deck = true })
+			end
+			if in_pool then
+				card.ability.extra.ranks_to_play[rank.id] = rank.key
+			end
 		end
 	end,
 
 	calculate = function(self, card, context)
 		if context.individual and context.cardarea == G.play then
 			for k, v in pairs(SMODS.Ranks) do
-				for _, i in pairs(card.ability.extra.to_play_ranks) do
-					if v.card_key == i then
+				for _, key in pairs(card.ability.extra.ranks_to_play) do
+					if v.key == key then
 						if context.other_card:get_id() == v.id then
-							card.ability.extra.to_play_ranks[v.id] = nil
+							card.ability.extra.ranks_to_play[v.id] = nil
 						end
 					end
 				end
 			end
-			if next(card.ability.extra.to_play_ranks) == nil then
-				for k, v in pairs(SMODS.Ranks) do
-					card.ability.extra.to_play_ranks[v.id] = v.card_key
+			if next(card.ability.extra.ranks_to_play) == nil then
+				for _, rank in pairs(SMODS.Ranks) do
+					local in_pool = true
+					if rank.in_pool and type(rank.in_pool) == "function" then
+						in_pool = rank:in_pool({ initial_deck = true })
+					end
+					if in_pool then
+						card.ability.extra.ranks_to_play[rank.id] = rank.key
+					end
 				end
 				SMODS.scale_card(card, {
 					ref_table = card.ability.extra,
