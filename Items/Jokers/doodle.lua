@@ -28,12 +28,76 @@ local doodle = {
 		else
 			active_text = "(" .. localize("k_inactive") .. ")"
 		end
+
+		local left_joker_compatibility = false
+		local right_joker_compatibility = false
+		local num_jokers = #G.jokers.cards
+		local my_index = card.rank
+
+		if my_index then
+			if my_index > 1 then
+				local left_joker = G.jokers.cards[my_index - 1]
+				if left_joker ~= card then
+					left_joker_compatibility = left_joker.config.center.blueprint_compat
+				end
+			end
+			if my_index < num_jokers then
+				local right_joker = G.jokers.cards[my_index + 1]
+				if right_joker ~= card then
+					right_joker_compatibility = right_joker.config.center.blueprint_compat
+				end
+			end
+		end
+
+		local compatible_colour = mix_colours(G.C.GREEN, G.C.JOKER_GREY, 0.8)
+		local incompatible_colour = mix_colours(G.C.RED, G.C.JOKER_GREY, 0.8)
+
+		local main_end = nil
+
+		if card.area and card.area == G.jokers then
+			local main_end_nodes = {}
+
+			for i, compatibility in ipairs({ left_joker_compatibility, right_joker_compatibility }) do
+				main_end_nodes[i] = {
+					n = G.UIT.C,
+					config = {
+						ref_table = card,
+						align = "m",
+						colour = compatibility and compatible_colour or incompatible_colour,
+						r = 0.05,
+						padding = 0.06,
+						func = "blueprint_compat",
+					},
+					nodes = {
+						{
+							n = G.UIT.T,
+							config = {
+								text = (i == 1 and " < " or " ")
+									.. (compatibility and localize("k_compatible") or localize("k_incompatible"))
+									.. (i == 2 and " > " or " "),
+								colour = G.C.UI.TEXT_LIGHT,
+								scale = 0.32 * 0.8,
+							},
+						},
+					},
+				}
+			end
+
+			main_end = {
+				{
+					n = G.UIT.C,
+					config = { align = "bm", minh = 0.4 },
+					nodes = main_end_nodes,
+				},
+			}
+		end
 		return {
 			vars = {
 				numerator,
 				denominator,
 				active_text,
 			},
+			main_end = main_end,
 		}
 	end,
 	--thank you unstable
