@@ -3,7 +3,7 @@ version = "1.0.0"
 dump_lua = true
 priority = 214748365
 ########################################
-    # GENERAL BLIND FUNCTIONALITY #
+# GENERAL BLIND FUNCTIONALITY #
 ########################################
 
 # AiJ Blind Functionality (1/5)
@@ -206,7 +206,7 @@ match_indent = true
 [[patches]]
 [patches.pattern]
 target = "functions/UI_definitions.lua"
-pattern = "{n=G.UIT.T, config={text = number_format(blind_amt)*"
+pattern = "{n=G.UIT.T, config={text =*number_format(blind_amt)*"
 position = "before"
 match_indent = true
 payload = '''((blind_choice.config.name == "bl_aij_the_clay" or blind_choice.config.name == "bl_aij_the_clay_GL") and not aij_has_blind_drawn and {n=G.UIT.O, config={object = DynaText({string = getRandomClayBlindReqs(blind_amt), colours = {disabled and G.C.UI.TEXT_INACTIVE or blind_state_text_colour or G.C.RED},pop_in_rate = 9999999, silent = true, random_element = true, pop_delay = 0.5, scale = score_number_scale(blind_state_text_colour and 0.47 or 0.9, blind_amt), shadow = not disabled, min_cycle_time = 0})}}) or'''
