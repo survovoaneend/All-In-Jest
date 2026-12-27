@@ -271,23 +271,24 @@ function SMODS.get_weight_of_object(obj, opt_weight, args)
 	w, m = aij_smods_get_weight_of_object_ref(obj, opt_weight, args)
 
 	if
-		G.jokers
+		obj
+		and next(SMODS.find_card("j_aij_steven"))
+		and G.jokers
 		and G.jokers.cards[1]
 		and obj.key == G.jokers.cards[1].config.center.key
-		and next(SMODS.find_card("j_aij_steven"))
 		and args
 		and args.append == "sho"
 	then
 		m = (m + 10) * 5000000
 	end
-	if
-		G.jokers
-		and G.jokers.cards[1]
-		and obj.key == G.jokers.cards[1].config.center.key
-		and args
-		and args.append == "sho"
-	then
-	end
+	-- if
+	-- 	G.jokers
+	-- 	and G.jokers.cards[1]
+	-- 	and obj.key == G.jokers.cards[1].config.center.key
+	-- 	and args
+	-- 	and args.append == "sho"
+	-- then
+	-- end
 
 	return w, m
 end
