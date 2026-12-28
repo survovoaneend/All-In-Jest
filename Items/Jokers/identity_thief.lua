@@ -6,7 +6,7 @@ local identity_thief = {
 	config = {
 		extra = {},
 	},
-	attributes = {},
+	attributes = { "enhancements" },
 	rarity = 2,
 	pos = { x = 9, y = 24 },
 	atlas = "joker_atlas",

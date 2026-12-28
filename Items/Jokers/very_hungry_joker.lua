@@ -4,7 +4,7 @@ local very_hungry_joker = {
 
 	key = "very_hungry_joker",
 	config = {},
-	attributes = {},
+	attributes = { "sell_value", "economy" },
 	rarity = 1,
 	pos = { x = 4, y = 32 },
 	atlas = "joker_atlas",

@@ -8,7 +8,7 @@ local mjolnir = {
 			blind_reduction = 5,
 		},
 	},
-	attributes = {},
+	attributes = { "enhancements", "xblindsize" },
 	rarity = 2,
 	pos = { x = 24, y = 31 },
 	atlas = "joker_atlas",

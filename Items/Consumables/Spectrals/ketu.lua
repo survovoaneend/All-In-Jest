@@ -13,6 +13,7 @@ local ketu = {
 	discovered = false,
 	order = 110,
 	config = { pin = "Ketu", extra = {} },
+	attributes = { "hand_type", "retrigger", "joker", "position" },
 	-- no attributes yet, soulable objects not yet supported by SMODS
 	loc_vars = function(self, info_queue, card)
 		-- Rest of loc_vars is defined in the ConsumableType in hooks.lua

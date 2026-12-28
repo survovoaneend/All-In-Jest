@@ -8,7 +8,7 @@ local value_drift = {
 			price_reduc = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "shop", "economy", "sell_value" },
 	rarity = 1,
 	pos = { x = 19, y = 29 },
 	atlas = "joker_atlas",

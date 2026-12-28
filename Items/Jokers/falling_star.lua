@@ -6,7 +6,7 @@ local falling_star = {
 	config = {
 		extra = {},
 	},
-	attributes = {},
+	attributes = { "space", "astral", "economy" },
 	rarity = 1,
 	-- unlock_condition = { hidden = true },
 	pos = { x = 15, y = 49 },

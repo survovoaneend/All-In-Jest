@@ -5,7 +5,7 @@ local the_mark = {
 	config = {
 		extra = { sixes = 3 },
 	},
-	attributes = {},
+	attributes = { "six", "generation", "rank", "consumable", "joker" },
 	rarity = 3,
 	pos = { x = 15, y = 29 },
 	atlas = "joker_atlas",

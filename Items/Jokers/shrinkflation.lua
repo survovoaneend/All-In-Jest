@@ -5,7 +5,7 @@ local shrinkflation = {
 	config = {
 		extra = { c_dollers = 0, s_dollers = 1, c_rounds = 0, card_amt = 4 },
 	},
-	attributes = {},
+	attributes = { "econmomy", "scaling" },
 	rarity = 2,
 	pos = { x = 9, y = 29 },
 	atlas = "joker_atlas",

@@ -4,7 +4,7 @@ local stupid_sauce = {
 
 	key = "stupid_sauce",
 	config = { extra = { ed_ta = 5 } },
-	attributes = {},
+	attributes = { "food", "edition", "scaling" },
 	rarity = 2,
 	pos = { x = 18, y = 29 },
 	atlas = "joker_atlas",
@@ -12,7 +12,7 @@ local stupid_sauce = {
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = false,
-	eternal_compat = true,
+	eternal_compat = false,
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)

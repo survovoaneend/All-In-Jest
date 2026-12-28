@@ -13,7 +13,7 @@ local narrenspeigel = {
 
 	key = "narrenspeigel",
 	config = {},
-	attributes = {},
+	attributes = { "copying", "debuff", "joker" },
 	rarity = 3,
 	pos = { x = 10, y = 35 },
 	atlas = "joker_atlas",

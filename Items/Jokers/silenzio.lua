@@ -8,7 +8,7 @@ local silenzio = {
 			joker_slots = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "economy", "sell_value", "position", "destroy_card", "joker_slot" },
 	rarity = 2,
 	pos = { x = 20, y = 31 },
 	atlas = "joker_atlas",

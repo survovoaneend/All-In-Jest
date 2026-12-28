@@ -5,7 +5,7 @@ local super_meat_joker = {
 	config = {
 		extra = { blind_reduction = 2 },
 	},
-	attributes = {},
+	attributes = { "hearts", "xblindsize" },
 	rarity = 2,
 	pos = { x = 14, y = 29 },
 	atlas = "joker_atlas",

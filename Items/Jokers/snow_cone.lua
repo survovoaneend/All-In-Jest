@@ -4,7 +4,7 @@ local snow_cone = {
 
 	key = "snow_cone",
 	config = { extra = { odds = 10 } },
-	attributes = {},
+	attributes = { "modify_card", "enhancements", "food" },
 	rarity = 2,
 	pos = { x = 24, y = 39 },
 	atlas = "joker_atlas",

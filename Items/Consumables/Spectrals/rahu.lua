@@ -13,6 +13,7 @@ local rahu = {
 	discovered = false,
 	order = 111,
 	config = { pin = "Rahu", extra = {} },
+	attributes = { "hand_type", "retrigger" },
 	-- no attributes yet, soulable objects not yet supported by SMODS
 	loc_vars = function(self, info_queue, card)
 		-- Rest of loc_vars is defined in the ConsumableType in hooks.lua

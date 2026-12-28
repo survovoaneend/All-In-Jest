@@ -5,7 +5,7 @@ local game_cartridge = {
 	config = {
 		extra = { x_mult = 0, x_mult_gain = 0.25 },
 	},
-	attributes = {},
+	attributes = { "xmult", "scaling", "hand_level" },
 	rarity = 2,
 	pos = { x = 12, y = 29 },
 	atlas = "joker_atlas",

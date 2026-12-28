@@ -7,7 +7,7 @@ local stargazer = {
 			xmult_mod = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "space", "xmult", "scaling", "astral" },
 	rarity = 3,
 	pos = { x = 8, y = 50 },
 	soul_pos = { x = 9, y = 50 },

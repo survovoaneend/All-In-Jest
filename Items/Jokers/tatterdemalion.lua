@@ -10,7 +10,7 @@ local tatterdemalion = {
 			pack_mod = 1,
 		},
 	},
-	attributes = {},
+	attributes = { "stickers", "booster" },
 	rarity = 2,
 	pos = { x = 1, y = 32 },
 	atlas = "joker_atlas",
@@ -30,8 +30,14 @@ local tatterdemalion = {
 	calculate = function(self, card, context) end,
 
 	in_pool = function(self, args)
-		if G.GAME.modifiers.enable_rentals_in_shop then
-			return true
+		if G.jokers and G.jokers.cards then
+			for _, v in pairs(G.jokers.cards) do
+				if v and v.ability then
+					if v.ability.rental then
+						return true
+					end
+				end
+			end
 		end
 		return false
 	end,

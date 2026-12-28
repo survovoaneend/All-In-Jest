@@ -45,6 +45,7 @@ local uncommon_jumbo_1 = {
 	cost = 6,
 	weight = 0.6,
 	config = { extra = 5, choose = 1 },
+	attributes = { "joker", "rarity" },
 	discovered = false,
 	unlocked = true,
 	loc_vars = function(self, info_queue, card)
@@ -81,6 +82,7 @@ local uncommon_mega_1 = {
 	cost = 8,
 	weight = 0.15,
 	config = { extra = 5, choose = 2 },
+	attributes = { "joker", "rarity" },
 	discovered = false,
 	unlocked = true,
 	loc_vars = function(self, info_queue, card)
