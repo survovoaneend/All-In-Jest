@@ -10,7 +10,6 @@ end
 local narrenspeigel = {
 	object_type = "Joker",
 	order = 778,
-	ignore = true,
 
 	key = "narrenspeigel",
 	config = {},
