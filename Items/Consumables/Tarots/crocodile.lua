@@ -33,9 +33,9 @@ local crocodile_tarot = {
 		then
 			local temporary_card = Card(X, Y, G.CARD_W, G.CARD_H, G.P_CENTERS.j_joker, G.P_CENTERS.c_base)
 			temporary_card:load(G.GAME.all_in_jest.last_taroted_card)
-			-- Re-adds negative to preview if it was stripped by the mod
+			-- Strips negative to preview if the no negative copy config is on
 			if temporary_card.edition and temporary_card.edition.negative and not All_in_Jest.config.no_copy_neg then
-				temporary_card:set_edition({ negative = true }, nil, true)
+				temporary_card:set_edition({}, nil, true)
 			end
 
 			temporary_card.facing = "front"
@@ -85,10 +85,13 @@ local crocodile_tarot = {
 				func = function()
 					local facing = G.hand.highlighted[i].facing
 					local highlighted = G.hand.highlighted[i].highlighted
-					G.hand.highlighted[i]:load(G.GAME.all_in_jest.last_taroted_card)
-					G.hand.highlighted[i].facing = facing
-					G.hand.highlighted[i].sprite_facing = facing
-					G.hand.highlighted[i].highlighted = highlighted
+					local temporary_card = Card(X, Y, G.CARD_W, G.CARD_H, G.P_CENTERS.j_joker, G.P_CENTERS.c_base)
+					temporary_card:load(G.GAME.all_in_jest.last_taroted_card)
+					temporary_card.facing = facing
+					temporary_card.sprite_facing = facing
+					temporary_card.highlighted = highlighted
+					copy_card(temporary_card, G.hand.highlighted[i])
+					temporary_card:remove()
 					return true
 				end,
 			}))
