@@ -75,7 +75,7 @@ end
 G.FUNCS.your_collection_jokers_dev_attributes = function(e)
 	G.SETTINGS.paused = true
 	local pool = {}
-	for _, center in ipairs(G.P_CENTER_POOLS.Joker) do
+	for _, center in pairs(G.P_CENTERS) do
 		if center.mod and center.mod.id == "allinjest" then
 			if not center.attributes or #center.attributes == 0 then
 				table.insert(pool, center)
