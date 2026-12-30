@@ -26,7 +26,7 @@ SMODS.Booster:take_ownership_by_kind("Celestial", {
 			}
 		else
 			_card =
-				{ set = "Planet", area = G.pack_cards, skip_materialize = true, soulable = true, key_append = "pl1" }
+			{ set = "Planet", area = G.pack_cards, skip_materialize = true, soulable = true, key_append = "pl1" }
 		end
 		return _card
 	end,
@@ -120,14 +120,14 @@ function get_front_spriteinfo(_front)
 						end
 					end
 					return SMODS.get_atlas(
-						G.SETTINGS.colour_palettes[_front.suit] == "hc" and _front.hc_atlas or _front.lc_atlas or {}
-					) or SMODS.get_atlas(_front.atlas) or SMODS.get_atlas(
-						"cards_" .. (G.SETTINGS.colour_palettes[_front.suit] == "hc" and 2 or 1)
-					),
+							G.SETTINGS.colour_palettes[_front.suit] == "hc" and _front.hc_atlas or _front.lc_atlas or {}
+						) or SMODS.get_atlas(_front.atlas) or SMODS.get_atlas(
+							"cards_" .. (G.SETTINGS.colour_palettes[_front.suit] == "hc" and 2 or 1)
+						),
 						_front.pos
 				else
 					local palette = deckSkin.palette_map
-							and deckSkin.palette_map[G.SETTINGS.colour_palettes[_front.suit] or ""]
+						and deckSkin.palette_map[G.SETTINGS.colour_palettes[_front.suit] or ""]
 						or (deckSkin.palettes or {})[1]
 					local hasRank = false
 					for i = 1, #palette.ranks do
@@ -279,7 +279,7 @@ function SMODS.get_weight_of_object(obj, opt_weight, args)
 		and args
 		and args.append == "sho"
 	then
-		m = (m + 10) * 5000000
+		m = (m + 10) * 500000
 	end
 	-- if
 	-- 	G.jokers
@@ -812,14 +812,16 @@ function Card:set_sprites(_center, _front)
 		for k, v in pairs(_center.all_in_jest.soul_layers) do
 			if _center.all_in_jest.soul_layers[k] and not self.children[k] then
 				local scale_mod = _center.all_in_jest.soul_layers[k].moving
-						and 0.07 + 0.02 * math.cos(1.8 * G.TIMERS.REAL) + 0.00 * math.cos(
-							(G.TIMERS.REAL - math.floor(G.TIMERS.REAL)) * math.pi * 14
-						) * (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 3
+					and 0.07 + 0.02 * math.cos(1.8 * G.TIMERS.REAL) + 0.00 * math.cos(
+						(G.TIMERS.REAL - math.floor(G.TIMERS.REAL)) * math.pi * 14
+					) * (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 3
 					or 0.07
 				local rotate_mod = _center.all_in_jest.soul_layers[k].moving
-						and 0.05 * math.cos(1.219 * G.TIMERS.REAL) + 0.00 * math.cos(G.TIMERS.REAL * math.pi * 5) * (1 - (G.TIMERS.REAL - math.floor(
-							G.TIMERS.REAL
-						))) ^ 2
+					and
+					0.05 * math.cos(1.219 * G.TIMERS.REAL) +
+					0.00 * math.cos(G.TIMERS.REAL * math.pi * 5) * (1 - (G.TIMERS.REAL - math.floor(
+						G.TIMERS.REAL
+					))) ^ 2
 					or 0
 				self.children[k] = SMODS.create_sprite(
 					self.T.x,
@@ -913,12 +915,12 @@ SMODS.DrawSteps["floating_sprite"].func = function(self)
 			local scale_mod = 0.07
 				+ 0.02 * math.sin(1.8 * G.TIMERS.REAL)
 				+ 0.00
-					* math.sin((G.TIMERS.REAL - math.floor(G.TIMERS.REAL)) * math.pi * 14)
-					* (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 3
+				* math.sin((G.TIMERS.REAL - math.floor(G.TIMERS.REAL)) * math.pi * 14)
+				* (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 3
 			local rotate_mod = 0.05 * math.sin(1.219 * G.TIMERS.REAL)
 				+ 0.00
-					* math.sin(G.TIMERS.REAL * math.pi * 5)
-					* (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 2
+				* math.sin(G.TIMERS.REAL * math.pi * 5)
+				* (1 - (G.TIMERS.REAL - math.floor(G.TIMERS.REAL))) ^ 2
 
 			G.all_in_jest.extra_card_sprites["Jimbo_Soul_Wink"].role.draw_major = self
 			G.all_in_jest.extra_card_sprites["Jimbo_Soul_Wink"]:draw_shader(
