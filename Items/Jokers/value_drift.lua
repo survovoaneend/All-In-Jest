@@ -31,20 +31,24 @@ local value_drift = {
 		G.E_MANAGER:add_event(Event({
 			func = function()
 				for _, other_card in pairs(G.I.CARD) do
-					if other_card.set_cost then other_card:set_cost() end
+					if other_card.set_cost then
+						other_card:set_cost()
+					end
 				end
 				return true
-			end
+			end,
 		}))
 	end,
 	remove_from_deck = function(self, card, from_debuff)
 		G.E_MANAGER:add_event(Event({
 			func = function()
 				for _, other_card in pairs(G.I.CARD) do
-					if other_card.set_cost then other_card:set_cost() end
+					if other_card.set_cost then
+						other_card:set_cost()
+					end
 				end
 				return true
-			end
+			end,
 		}))
 	end,
 }
