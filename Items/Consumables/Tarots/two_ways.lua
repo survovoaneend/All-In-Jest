@@ -21,6 +21,7 @@ local two_ways = {
 					G.hand.highlighted[i].base.id == 2
 					or G.hand.highlighted[i].base.id == 3
 					or SMODS.has_enhancement(G.hand.highlighted[i], "m_aij_canvas")
+					or SMODS.has_no_rank(G.hand.highlighted[i])
 				then
 					return false
 				end
