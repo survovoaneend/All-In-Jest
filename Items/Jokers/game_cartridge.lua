@@ -25,8 +25,10 @@ local game_cartridge = {
 	calculate = function(self, card, context)
 		if context.poker_hand_changed and not context.blueprint then
 			if
-				context.old_level and context.new_level and
-				context.old_level < context.new_level and not (context.card and context.card.ability.set == "Planet")
+				context.old_level
+				and context.new_level
+				and context.old_level < context.new_level
+				and not (context.card and context.card.ability.set == "Planet")
 			then
 				card.ability.extra.x_mult = card.ability.extra.x_mult + card.ability.extra.x_mult_gain
 				card_eval_status_text(card, "extra", nil, nil, nil, {
