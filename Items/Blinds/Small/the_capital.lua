@@ -27,7 +27,7 @@ function gbn(num)
 end
 
 --Literally just a really big number
-local rbn = gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(gbn(99999999999999999999999999999999999999999999999999)))))))))
+local rbn = 1e300
 local the_capital = {
 	object_type = "Blind",
 	key = "the_capital",

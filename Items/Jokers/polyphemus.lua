@@ -23,12 +23,7 @@ local polyphemus = {
 	end,
 
 	calculate = function(self, card, context)
-		if
-			context.main_eval
-			and context.cardarea == G.play
-			and context.scoring_name == "High Card"
-			and not context.repetition
-		then
+		if context.after and context.scoring_name == "High Card" then
 			for k, v in pairs(context.scoring_hand) do
 				v.ability.perma_bonus = v.ability.perma_bonus or 0
 				v.ability.perma_bonus = v.ability.perma_bonus

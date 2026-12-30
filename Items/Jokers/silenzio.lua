@@ -12,7 +12,7 @@ local silenzio = {
 	rarity = 2,
 	pos = { x = 20, y = 31 },
 	atlas = "joker_atlas",
-	cost = 6,
+	cost = 4,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = false,
@@ -27,9 +27,21 @@ local silenzio = {
 
 	calculate = function(self, card, context)
 		if context.ending_shop then
-			local card_to_destroy = G.jokers.cards[#G.jokers.cards]
+			local live = {}
+			for _, joker in ipairs(G.jokers.cards) do
+				if not joker.getting_sliced then
+					live[#live + 1] = joker
+				end
+			end
+			if #live < G.jokers.config.card_limit then
+				return
+			end
+			local card_to_destroy = live[#live]
 			local dollars = card_to_destroy.sell_cost
-			SMODS.destroy_cards(card_to_destroy)
+			local destroyed = SMODS.destroy_cards(card_to_destroy)
+			if not (destroyed and destroyed[1]) then
+				return
+			end
 			G.GAME.dollar_buffer = (G.GAME.dollar_buffer or 0) + dollars
 			return {
 				dollars = dollars,

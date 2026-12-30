@@ -5,7 +5,7 @@ local shrinkflation = {
 	config = {
 		extra = { c_dollers = 0, s_dollers = 1, c_rounds = 0, card_amt = 4 },
 	},
-	attributes = { "econmomy", "scaling" },
+	attributes = { "economy", "scaling" },
 	rarity = 2,
 	pos = { x = 9, y = 29 },
 	atlas = "joker_atlas",
@@ -45,10 +45,7 @@ local shrinkflation = {
 					delay = 0.3,
 				})
 			end
-			if card.ability.extra.c_rounds > 0 then
-				card.ability.extra.c_dollers = card.ability.extra.c_dollers
-					+ (card.ability.extra.s_dollers * card.ability.extra.c_rounds)
-			end
+			card.ability.extra.c_dollers = card.ability.extra.s_dollers * card.ability.extra.c_rounds
 		end
 		if context.individual and context.cardarea == G.hand and context.end_of_round then
 			if card.ability.extra.c_dollers > 0 then
