@@ -105,12 +105,7 @@ end
 
 local set_sell_value_ref = Card.set_sell_value
 function Card:set_sell_value()
-	local shop_cost = self.cost
-	if self.aij_steven_markup then
-		self.cost = math.max(0, self.cost - self.aij_steven_markup)
-	end
 	set_sell_value_ref(self)
-	self.cost = shop_cost
 	if self.aij_no_cost then
 		self.sell_cost = self.ability.extra_value or 0
 	end

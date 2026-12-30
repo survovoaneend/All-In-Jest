@@ -55,7 +55,7 @@ function Card:set_cost()
 	card_set_cost_ref(self)
 	if next(SMODS.find_card("j_aij_requiem")) then
 		if self.ability.set == "Joker" or (self.ability.set == "Booster" and self.config.center.kind == "Buffoon") then
-			self.cost = math.min(self.cost, self.aij_steven_markup or 0)
+			self.cost = 0
 		end
 		self.sell_cost = math.max(1, math.floor(self.cost / 2)) + (self.ability.extra_value or 0)
 		self.sell_cost_label = self.facing == "back" and "?" or self.sell_cost
