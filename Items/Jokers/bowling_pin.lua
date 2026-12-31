@@ -5,7 +5,7 @@ local bowling_pin = {
 	key = "bowling_pin",
 	config = {
 		extra = {
-			mult = 2,
+			mult = 3,
 		},
 	},
 	attributes = { "mult" },
