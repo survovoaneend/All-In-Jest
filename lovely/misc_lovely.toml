@@ -234,6 +234,26 @@ end
 '''
 match_indent = true
 
+# Adding booster slots in the shop will only add a booster if there's space
+# SMODS.change_booster_limit()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/utils.lua"]'
+pattern = "for i = 1, mod do"
+position = "at"
+match_indent = true
+payload = "for i = #G.shop_booster.cards, (G.GAME.starting_params.boosters_in_shop or 2) + (G.GAME.modifiers.extra_boosters or 0) - 1 do -- AIJ Override"
+
+# Adding Voucher slots in the shop will only add a voucher if there's space
+# SMODS.change_voucher_limit()
+[[patches]]
+[patches.pattern]
+target = '=[SMODS _ "src/utils.lua"]'
+pattern = "for i=1, mod do"
+position = "at"
+match_indent = true
+payload = "for i=#G.shop_vouchers.cards, (G.GAME.starting_params.vouchers_in_shop or 1) + (G.GAME.modifiers.extra_vouchers or 0) - 1 do -- AIJ Override"
+
 # Fix destroyed cards being played and softlocking the game
 # G.FUNCS.play_cards_from_highlighted
 [[patches]]
