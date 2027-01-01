@@ -1,6 +1,7 @@
 local steven = {
 	object_type = "Joker",
 	order = 656,
+	ignore = true,
 	key = "steven",
 	config = {
 		extra = {},
