@@ -160,8 +160,8 @@ local narrenspeigel = {
 						not contains(narrenspeigels, G.jokers.cards[i])
 						and not (G.jokers.cards[i].ability.aij_narrenspeigel_debuff and G.jokers.cards[i].debuff)
 					then
-						G.jokers.cards[i].debuff = true
 						G.jokers.cards[i].ability.aij_narrenspeigel_debuff = true
+						G.jokers.cards[i]:set_debuff(true)
 					end
 				end
 			elseif #narrenspeigels == 1 then
@@ -180,13 +180,13 @@ local narrenspeigel = {
 							if
 								not (G.jokers.cards[i].ability.aij_narrenspeigel_debuff and G.jokers.cards[i].debuff)
 							then
-								G.jokers.cards[i].debuff = true
 								G.jokers.cards[i].ability.aij_narrenspeigel_debuff = true
+								G.jokers.cards[i]:set_debuff(true)
 							end
 						else
 							if G.jokers.cards[i].ability.aij_narrenspeigel_debuff or G.jokers.cards[i].debuff then
-								G.jokers.cards[i].debuff = false
 								G.jokers.cards[i].ability.aij_narrenspeigel_debuff = false
+								G.jokers.cards[i]:set_debuff(false)
 							end
 						end
 					end
@@ -194,8 +194,8 @@ local narrenspeigel = {
 			else
 				for i = 1, #G.jokers.cards do
 					if G.jokers.cards[i].ability.aij_narrenspeigel_debuff and G.jokers.cards[i].debuff then
-						G.jokers.cards[i].debuff = false
 						G.jokers.cards[i].ability.aij_narrenspeigel_debuff = false
+						G.jokers.cards[i]:set_debuff(false)
 					end
 				end
 			end
@@ -205,8 +205,8 @@ local narrenspeigel = {
 	remove_from_deck = function(self, card, from_debuff)
 		for i = 1, #G.jokers.cards do
 			if G.jokers.cards[i].ability.aij_narrenspeigel_debuff and G.jokers.cards[i].debuff then
-				G.jokers.cards[i].debuff = false
 				G.jokers.cards[i].ability.aij_narrenspeigel_debuff = false
+				G.jokers.cards[i]:set_debuff(false)
 			end
 		end
 	end,

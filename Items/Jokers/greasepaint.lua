@@ -43,12 +43,12 @@ local greasepaint = {
 				for i = 1, #G.jokers.cards do
 					if G.jokers.cards[i] == card and not G.jokers.cards[i].debuff then
 						if G.jokers.cards[i - 1] and not G.jokers.cards[i - 1].debuff then
-							G.jokers.cards[i - 1].debuff = true
 							G.jokers.cards[i - 1].ability.aij_greasepaint_debuff = true
+							G.jokers.cards[i - 1]:set_debuff(true)
 						end
 						if G.jokers.cards[i + 1] and not G.jokers.cards[i + 1].debuff then
-							G.jokers.cards[i + 1].debuff = true
 							G.jokers.cards[i + 1].ability.aij_greasepaint_debuff = true
+							G.jokers.cards[i + 1]:set_debuff(true)
 						end
 					end
 				end
@@ -61,8 +61,8 @@ local greasepaint = {
 								and G.jokers.cards[i].ability.aij_greasepaint_debuff
 							then
 								if G.jokers.cards[i].debuff then
-									G.jokers.cards[i].debuff = false
 									G.jokers.cards[i].ability.aij_greasepaint_debuff = false
+									G.jokers.cards[i]:set_debuff(false)
 								end
 							end
 						else
@@ -72,8 +72,8 @@ local greasepaint = {
 								and G.jokers.cards[i].ability.aij_greasepaint_debuff
 							then
 								if G.jokers.cards[i].debuff then
-									G.jokers.cards[i].debuff = false
 									G.jokers.cards[i].ability.aij_greasepaint_debuff = false
+									G.jokers.cards[i]:set_debuff(false)
 								end
 							end
 							if
@@ -82,8 +82,8 @@ local greasepaint = {
 								and G.jokers.cards[i].ability.aij_greasepaint_debuff
 							then
 								if G.jokers.cards[i].debuff then
-									G.jokers.cards[i].debuff = false
 									G.jokers.cards[i].ability.aij_greasepaint_debuff = false
+									G.jokers.cards[i]:set_debuff(false)
 								end
 							end
 						end
@@ -93,8 +93,8 @@ local greasepaint = {
 				for i = 1, #G.jokers.cards do
 					if G.jokers.cards[i].ability.aij_greasepaint_debuff then
 						if G.jokers.cards[i].debuff then
-							G.jokers.cards[i].debuff = false
 							G.jokers.cards[i].ability.aij_greasepaint_debuff = false
+							G.jokers.cards[i]:set_debuff(false)
 						end
 					end
 				end
@@ -106,8 +106,8 @@ local greasepaint = {
 		for i = 1, #G.jokers.cards do
 			if G.jokers.cards[i].ability.aij_greasepaint_debuff then
 				if G.jokers.cards[i].debuff then
-					G.jokers.cards[i].debuff = false
 					G.jokers.cards[i].ability.aij_greasepaint_debuff = false
+					G.jokers.cards[i]:set_debuff(false)
 				end
 			end
 		end
