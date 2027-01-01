@@ -64,7 +64,7 @@ SMODS.Stickers["rental"].calculate = function(self, card, context)
 		if SMODS.dollars_changed < 0 and next(SMODS.find_card("j_aij_rental_joker")) then
 			for _, joker in ipairs(SMODS.find_card("j_aij_rental_joker")) do
 				SMODS.scale_card(joker, {
-					ref_table = card.ability.extra,
+					ref_table = joker.ability.extra,
 					ref_value = "xmult",
 					scalar_value = "xmult_mod",
 					operation = function(ref_table, ref_value, initial, change)
