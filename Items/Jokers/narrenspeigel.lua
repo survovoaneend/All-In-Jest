@@ -211,4 +211,13 @@ local narrenspeigel = {
 		end
 	end,
 }
+
+local aij_blind_debuff_card_ref = Blind.debuff_card
+function Blind:debuff_card(card, from_blind)
+	if card.ability.aij_narrenspeigel_debuff then
+		return
+	end
+	return aij_blind_debuff_card_ref(self, card, from_blind)
+end
+
 return { name = { "Jokers" }, items = { narrenspeigel } }
