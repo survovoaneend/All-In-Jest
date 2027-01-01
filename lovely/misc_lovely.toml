@@ -198,11 +198,11 @@ pattern = '''
 '''
 position = "at"
 line_prepend = "$indent"
-payload = '$pre and false$post -- AIJ Override \n'
+payload = '''$pre and false$post -- AIJ Override
+'''
 
-# Set rerolls to zero cost if reroll cost would be below zero
-# Needed now that there are multiple stacking effects that can reduce reroll costs
-# calculate_reroll_cost()
+# Increase width of shop area when shop slots are added
+# change_shop_size()
 [[patches]]
 [patches.pattern]
 target = "functions/common_events.lua"
@@ -211,12 +211,13 @@ G.shop:recalculate()'''
 position = "at"
 match_indent = true
 payload = '''
--- AIJ Override
+-- AIJ Override start
 if mod > 0 then
-    G.shop_jokers.T.w = math.min(G.GAME.shop.joker_max*1.02*G.CARD_W,4.08*G.CARD_W)
+    -- Using math.max so that it can never get smaller without a reroll
+    G.shop_jokers.T.w = math.max(G.shop_jokers.T.w, math.min(G.GAME.shop.joker_max*1.02*G.CARD_W,4.08*G.CARD_W))
     G.shop:recalculate()
 end
--- AIJ Override
+-- AIJ Override end
 '''
 
 # Recalculate G.shop area on reroll
