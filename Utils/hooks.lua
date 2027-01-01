@@ -279,7 +279,7 @@ function SMODS.get_weight_of_object(obj, opt_weight, args)
 		and args
 		and args.append == "sho"
 	then
-		m = (m + 10) * 5000000
+		m = (m + 10) * 500000
 	end
 	-- if
 	-- 	G.jokers

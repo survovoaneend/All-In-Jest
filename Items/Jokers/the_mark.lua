@@ -42,27 +42,14 @@ local the_mark = {
 							silent = true,
 						})
 						j_card:start_materialize()
-						create_consumable("Consumeables", nil, nil, { edition = { negative = true } })
-						local cur_card = SMODS.create_card({
+						create_consumable("Tarot", nil, nil, { edition = { negative = true } })
+						local new_card = SMODS.add_card({
 							set = "Base",
-							area = G.hand,
+							area = G.deck,
 							edition = { negative = true },
-							skip_materialize = true,
-							key_append = "nonsta",
-							rank = pseudorandom_element(
-								SMODS.Ranks,
-								pseudoseed("jest_the_mark" .. G.GAME.round_resets.ante)
-							).card_key,
-							suit = pseudorandom_element(
-								SMODS.Suits,
-								pseudoseed("jest_the_mark" .. G.GAME.round_resets.ante)
-							).card_key,
+							key_append = "jest_the_mark",
 						})
-						G.playing_card = (G.playing_card and G.playing_card + 1) or 1
-						cur_card:add_to_deck()
-						G.deck:emplace(cur_card)
-						table.insert(G.playing_cards, cur_card)
-						G.deck.config.card_limit = G.deck.config.card_limit + 1
+						playing_card_joker_effects({ new_card })
 						return true
 					end,
 				}))

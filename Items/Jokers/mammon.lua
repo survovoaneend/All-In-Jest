@@ -9,10 +9,10 @@ local mammon = {
 		},
 	},
 	attributes = { "economy", "scaling", "enhancements" },
-	rarity = 2,
+	rarity = 1,
 	pos = { x = 7, y = 26 },
 	atlas = "joker_atlas",
-	cost = 6,
+	cost = 5,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = true,
@@ -54,23 +54,25 @@ local mammon = {
 	end,
 
 	calculate = function(self, card, context)
-		if context.individual and context.cardarea == G.play then
-			if SMODS.has_enhancement(context.other_card, "m_gold") then
-				card.ability.extra.payout_increase_total = card.ability.extra.payout_increase_total
-					+ card.ability.extra.payout_increase_mod
-				G.GAME.all_in_jest.gold_card_amt = G.GAME.all_in_jest.gold_card_amt
-					+ card.ability.extra.payout_increase_mod
-				card_eval_status_text(
-					card,
-					"extra",
-					nil,
-					nil,
-					nil,
-					{ message = localize("k_val_up"), colour = G.C.MONEY }
-				)
+		if context.before then
+			local has_gold = false
+			for _, played_card in ipairs(context.full_hand) do
+				if SMODS.has_enhancement(played_card, "m_gold") and not played_card.debuff then
+					has_gold = true
+					break
+				end
+			end
+			if has_gold then
+				local gain = card.ability.extra.payout_increase_mod
+				card.ability.extra.payout_increase_total = card.ability.extra.payout_increase_total + gain
+				G.GAME.all_in_jest.gold_card_amt = G.GAME.all_in_jest.gold_card_amt + gain
+				return {
+					message = localize("k_val_up"),
+					colour = G.C.MONEY,
+				}
 			end
 		end
-		if context.setting_blind then
+		if context.setting_blind and not context.blueprint then
 			G.GAME.all_in_jest.gold_card_amt = G.GAME.all_in_jest.gold_card_amt
 				- card.ability.extra.payout_increase_total
 			card.ability.extra.payout_increase_total = 0

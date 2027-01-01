@@ -26,5 +26,30 @@ local value_drift = {
 	end,
 
 	calculate = function(self, card, context) end,
+
+	add_to_deck = function(self, card, from_debuff)
+		G.E_MANAGER:add_event(Event({
+			func = function()
+				for _, other_card in pairs(G.I.CARD) do
+					if other_card.set_cost then
+						other_card:set_cost()
+					end
+				end
+				return true
+			end,
+		}))
+	end,
+	remove_from_deck = function(self, card, from_debuff)
+		G.E_MANAGER:add_event(Event({
+			func = function()
+				for _, other_card in pairs(G.I.CARD) do
+					if other_card.set_cost then
+						other_card:set_cost()
+					end
+				end
+				return true
+			end,
+		}))
+	end,
 }
 return { name = { "Jokers" }, items = { value_drift } }

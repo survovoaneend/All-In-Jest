@@ -7139,8 +7139,9 @@ return {
 				name = "Mammon",
 				text = {
 					"{C:attention}Increase{} the payout of",
-					"{C:money}Gold{} cards by {C:money}$#1#{} per {C:money}Gold",
-					"card scored this {C:attention}round",
+					"{C:money}Gold{} cards by {C:money}$#1#{} if played",
+					"hand contains a {C:money}Gold{} card,",
+					"{C:attention}resets{} each round",
 					"{C:inactive}(Currently {C:money}+$#2#{C:inactive})",
 				},
 			},

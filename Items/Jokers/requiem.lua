@@ -61,4 +61,5 @@ function Card:set_cost()
 		self.sell_cost_label = self.facing == "back" and "?" or self.sell_cost
 	end
 end
+
 return { name = { "Jokers" }, items = { requiem } }

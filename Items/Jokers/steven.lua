@@ -9,7 +9,7 @@ local steven = {
 	rarity = 3,
 	pos = { x = 13, y = 29 },
 	atlas = "joker_atlas",
-	cost = 8,
+	cost = 10,
 	unlocked = true,
 	discovered = false,
 	blueprint_compat = false,
