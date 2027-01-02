@@ -15,7 +15,7 @@ local fifer = {
 	cost = 7,
 	unlocked = true,
 	discovered = false,
-	blueprint_compat = true,
+	blueprint_compat = false,
 	eternal_compat = true,
 	perishable_compat = true,
 
@@ -28,7 +28,7 @@ local fifer = {
 	end,
 
 	calculate = function(self, card, context)
-		local fifer = context.blueprint_card or card
+		local fifer = card
 		if context.before then
 			local pool = {}
 			for _, v in ipairs(G.hand.cards) do
