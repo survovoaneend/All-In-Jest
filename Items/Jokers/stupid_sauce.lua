@@ -16,6 +16,9 @@ local stupid_sauce = {
 	perishable_compat = true,
 
 	loc_vars = function(self, info_queue, card)
+		if not card.edition or (card.edition and not card.edition.key == "e_aij_glimmer") then
+			info_queue[#info_queue + 1] = G.P_CENTERS.e_aij_glimmer
+		end
 		return {
 			vars = { card.ability.extra.ed_ta },
 		}
