@@ -7759,7 +7759,6 @@ return {
 						"{C:attention}consecutive{} round won",
 						"with less than {C:attention}#3#{} cards",
 						"held in hand",
-						"{C:inactive}(Currently {C:attention}#4#{C:inactive} rounds){}",
 					},
 				},
 			},
