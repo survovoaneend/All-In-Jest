@@ -30,7 +30,7 @@ function create_UIBox_rummikub()
 		suit_pool[i] = localize(suit_key, "suits_singular")
 	end
 	local suits_option_cycle = create_option_cycle({
-		label = "Set Suit",
+		label = localize('k_aij_set_suit_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -50,7 +50,7 @@ function create_UIBox_rummikub()
 		rank_pool[i] = localize(rank_key, "ranks")
 	end
 	local ranks_option_cycle = create_option_cycle({
-		label = "Set Rank",
+		label = localize('k_aij_set_rank_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -66,7 +66,7 @@ function create_UIBox_rummikub()
 		end
 	end
 	local enhancements_option_cycle = create_option_cycle({
-		label = "Enhancement",
+		label = localize('k_aij_enhancement_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,

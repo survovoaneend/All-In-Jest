@@ -15,7 +15,7 @@ local antares = {
 		-- Rest of loc_vars is defined in the ConsumableType in hooks.lua
 		return {
 			vars = {
-				card.ability.astral_hand or "(hand)",
+				All_in_Jest.localize_display(card.ability.astral_hand, "poker_hands", "k_aij_hand_placeholder"),
 			},
 		}
 	end,
@@ -35,7 +35,7 @@ local antares_pin = {
 	loc_vars = function(self, info_queue, card)
 		return {
 			vars = {
-				card.ability.extra.hand,
+				All_in_Jest.localize_display(card.ability.extra.hand, "poker_hands", "k_aij_hand_placeholder"),
 			},
 		}
 	end,

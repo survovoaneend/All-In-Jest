@@ -229,7 +229,7 @@ function create_UIBox_nonstandard(create_func)
 		suit_pool[i] = localize(suit_key, "suits_singular")
 	end
 	local suits_option_cycle = create_option_cycle({
-		label = "Set Suit",
+		label = localize('k_aij_set_suit_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -249,7 +249,7 @@ function create_UIBox_nonstandard(create_func)
 		rank_pool[i] = localize(rank_key, "ranks")
 	end
 	local ranks_option_cycle = create_option_cycle({
-		label = "Set Rank",
+		label = localize('k_aij_set_rank_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -264,7 +264,7 @@ function create_UIBox_nonstandard(create_func)
 		table.insert(enhancement_pool, localize({ key = enhancement_key, set = "Enhanced", type = "name_text" }))
 	end
 	local enhancements_option_cycle = create_option_cycle({
-		label = "Enhancement",
+		label = localize('k_aij_enhancement_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -276,7 +276,7 @@ function create_UIBox_nonstandard(create_func)
 	local other_enhancements_option_cycle = nil
 	if G.GAME.selected_back and G.GAME.all_in_jest.fusion_enhancements then
 		other_enhancements_option_cycle = create_option_cycle({
-			label = "Enhancement",
+			label = localize('k_aij_enhancement_label'),
 			text_scale = 0.4,
 			scale = 0.8,
 			w = 3,
@@ -293,7 +293,7 @@ function create_UIBox_nonstandard(create_func)
 		end
 	end
 	local editions_option_cycle = create_option_cycle({
-		label = "Edition",
+		label = localize('k_aij_edition_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -308,7 +308,7 @@ function create_UIBox_nonstandard(create_func)
 		table.insert(seal_pool, localize({ key = seal_key, set = "Other", type = "name_text" }))
 	end
 	local seals_option_cycle = create_option_cycle({
-		label = "Seal",
+		label = localize('k_aij_seal_label'),
 		text_scale = 0.4,
 		scale = 0.8,
 		w = 3,
@@ -345,7 +345,7 @@ function create_UIBox_nonstandard(create_func)
 		table.insert(paperback_clip_pool, 1, localize("k_none"))
 
 		paperback_clip_option_cycle = create_option_cycle({
-			label = "Paperclips",
+			label = localize('k_aij_paperclips_label'),
 			text_scale = 0.4,
 			scale = 0.8,
 			w = 3,

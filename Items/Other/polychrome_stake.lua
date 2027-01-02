@@ -360,7 +360,7 @@ function G.UIDEF.SMODS_current_stake()
 					n = G.UIT.R,
 					config = { align = "cm", padding = 0.05 },
 					nodes = {
-						{ n = G.UIT.T, config = { text = "Applied stakes", scale = 0.65, colour = G.C.WHITE } },
+						{ n = G.UIT.T, config = { text = localize("k_aij_applied_rules"), scale = 0.65, colour = G.C.WHITE } },
 					},
 				},
 				{ n = G.UIT.R, config = { align = "cm", padding = 0.2 }, nodes = current_col },

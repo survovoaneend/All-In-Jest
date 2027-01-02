@@ -45,7 +45,7 @@ local tin_man = {
 			end
 			if enhanced_a_card then
 				return {
-					message = "Steel!",
+					message = localize('k_aij_steel_ex'),
 					card = card,
 				}
 			end

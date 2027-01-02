@@ -25,8 +25,8 @@ local hand_drawn = {
 		end
 		return {
 			vars = {
-				_hand,
-			},
+				 All_in_Jest.localize_display( _hand,
+			  'poker_hands') },
 		}
 	end,
 

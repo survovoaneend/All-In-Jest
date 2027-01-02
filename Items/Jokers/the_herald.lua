@@ -28,7 +28,7 @@ local the_herald = {
 		end
 		return {
 			vars = {
-				most_played_hand or "Hand",
+				 All_in_Jest.localize_display( most_played_hand , 'poker_hands'),
 			},
 		}
 	end,

@@ -65,7 +65,7 @@ local fortunato = {
 
 			if card.ability.extra.activated then
 				return {
-					message = "Stone",
+					message = localize('k_aij_stone'),
 					card = card,
 				}
 			end

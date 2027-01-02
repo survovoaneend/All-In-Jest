@@ -29,7 +29,7 @@ local event_horizon = {
 				card.ability.extra.last_hand and card.ability.extra.last_hand ~= "" and localize(
 					card.ability.extra.last_hand,
 					"poker_hands"
-				) or "None",
+				) or localize('k_none'),
 			},
 		}
 	end,

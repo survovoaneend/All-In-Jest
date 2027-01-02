@@ -34,8 +34,8 @@ local scaramouche = {
 		end
 		return {
 			vars = {
-				card.ability.extra.scaramouche_poker_hand,
-			},
+				 All_in_Jest.localize_display( card.ability.extra.scaramouche_poker_hand,
+			  'poker_hands', 'k_aij_hand_placeholder') },
 		}
 	end,
 
